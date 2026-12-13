@@ -1,6 +1,6 @@
 # Research landscape for Causal Solid
 
-Date: 2026-12-13  
+Date: 2026-12-13
 Status: initial literature map, not an exhaustive review
 
 ## Executive answer
@@ -151,7 +151,7 @@ The term **causal geometry** is already used elsewhere, including an abstract fr
 - evaluation returns both field value and provenance expression;
 - material/appearance attributes travel alongside geometry.
 
-**Strength:** closest to “equations evaluated into geometry” and repoussé-like deformation.  
+**Strength:** closest to “equations evaluated into geometry” and repoussé-like deformation.
 **Risk:** robust feature identity after blending and topology change remains difficult.
 
 ### C. Narrow-band level set plus event DAG
@@ -161,7 +161,7 @@ The term **causal geometry** is already used elsewhere, including an abstract fr
 - deposition/dissolution velocity is multiplied by compatibility;
 - event DAG records accepted interface changes and object-level relations.
 
-**Strength:** natural growth, dissolution, merging, perforation.  
+**Strength:** natural growth, dissolution, merging, perforation.
 **Risk:** mapping a later smooth surface patch back to earlier interface events requires deliberate lineage transport.
 
 ### D. Graph grammar with embedded geometry
@@ -170,12 +170,12 @@ The term **causal geometry** is already used elsewhere, including an abstract fr
 - rewrite rules produce new nodes, relations, and spatial embeddings;
 - the derivation graph is inherently explicit.
 
-**Strength:** excellent causal readability and nested-rule expression.  
+**Strength:** excellent causal readability and nested-rule expression.
 **Risk:** less natural for continuous surfaces, diffusion, and fine-grained erosion.
 
 ### E. Phase-field or phase-field-crystal model with provenance sampling
 
-**Strength:** strongest route toward real crystallographic physics.  
+**Strength:** strongest route toward real crystallographic physics.
 **Risk:** excessive for the first milestone; extracting discrete, honest event lineage from continuous fields is an unsolved design problem rather than a free property.
 
 ## Recommended vocabulary
