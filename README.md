@@ -40,4 +40,5 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Architecture sketch](docs/ARCHITECTURE.md)
 - [First experiment](docs/FIRST-EXPERIMENT.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
+- [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)
