@@ -2,6 +2,11 @@
 
 Causal Solid is an early shared research project. Preserve source, interpretation, invention, implementation, and observed result as separate layers.
 
+Before changing the core semantics or representation, read
+[`docs/IDEA-EVOLUTION.md`](docs/IDEA-EVOLUTION.md). It preserves the reasoning
+path, corrections, and unresolved boundaries that the shorter design documents
+intentionally omit.
+
 ## Working rules
 
 - Work on a dedicated branch or worktree.

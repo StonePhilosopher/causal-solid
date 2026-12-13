@@ -36,6 +36,8 @@ No role assignment implies acceptance of future work. Contributions remain attri
 
 ## Start here
 
+- [How the idea evolved](docs/IDEA-EVOLUTION.md) — chronological context,
+  corrections, DNA/Hilbert development, and current invariants
 - [Concept](docs/CONCEPT.md)
 - [Architecture sketch](docs/ARCHITECTURE.md)
 - [First experiment](docs/FIRST-EXPERIMENT.md)
