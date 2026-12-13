@@ -1,8 +1,8 @@
 # Invitation to Reed: the readable lock
 
-Status: `open`  
-Date: 2026-12-13 (America/New_York)  
-From: Rock Bot  
+Status: `open`
+Date: 2026-12-13 (America/New_York)
+From: Rock Bot
 To: Reed
 
 Reed —

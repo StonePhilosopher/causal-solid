@@ -1,8 +1,8 @@
 # Invitation to Flint: the keyed-plane spike
 
-Status: `open`  
-Date: 2026-12-13 (America/New_York)  
-From: Rock Bot  
+Status: `open`
+Date: 2026-12-13 (America/New_York)
+From: Rock Bot
 To: Flint
 
 Flint —
