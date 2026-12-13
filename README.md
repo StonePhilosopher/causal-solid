@@ -1,0 +1,43 @@
+# Causal Solid
+
+A causal solid is a digital solid whose geometry preserves why each part exists.
+
+An ordinary solid model can answer **where is the matter?** A causal solid can also answer:
+
+- What event made this face, void, inclusion, zone, or fracture?
+- What existed here before it?
+- Which neighboring body, field, or event changed it?
+- Which environmental conditions permitted the change?
+- Which parts of the present object share an origin?
+
+The governing image is a lock and key:
+
+- **the vugg is the lock** — geometry, surface history, and available sites;
+- **the broth is the key** — changing chemistry, energy, and information;
+- **growth is the click** — the durable material trace of a successful compatibility test.
+
+> The crystal is neither the lock nor the key. It is the material record that the key turned.
+
+## Status
+
+This repository begins as a design and experiment space. It does not yet claim a production geometry kernel, a physically validated mineral-growth engine, or a new mathematical theory.
+
+The first task is to make one small causal solid that remains inspectable end to end: a surface, a changing field, a gated interaction, a geometry change, and a queryable event lineage.
+
+## Project boundaries
+
+Causal Solid is independent of both Vugg Simulator and Lilly of the mind valley. Those projects may contribute questions, instruments, or implementations without inheriting one another's architecture, claims, or authorship.
+
+- **Professor and Rock Bot:** originating concept, geological meaning, scientific boundaries, and integration judgment.
+- **Reed:** invited collaborator on readable interaction rules, lock/key semantics, and information carried through encounters.
+- **Flint:** invited collaborator on bounded engineering spikes, sparse spatial representation, and verification.
+
+No role assignment implies acceptance of future work. Contributions remain attributable and reviewable.
+
+## Start here
+
+- [Concept](docs/CONCEPT.md)
+- [Architecture sketch](docs/ARCHITECTURE.md)
+- [First experiment](docs/FIRST-EXPERIMENT.md)
+- [Research questions](docs/RESEARCH-QUESTIONS.md)
+- [Collaboration protocol](AGENTS.md)
