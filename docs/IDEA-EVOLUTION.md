@@ -563,3 +563,261 @@ The shortest reliable summary is:
 > another conservatively, and leave a replayable lineage. A Hilbert-ordered,
 > measure-bearing hierarchy may let that area-written heredity be stored and
 > read as a compact line.
+
+---
+
+## 15. 2026-12-13 model-review correction layer
+
+**Evidence class: external technical critique followed by invented model
+revision.**
+
+After the first evolution record was published, Professor passed it to Claude
+for a model-and-document review. The reviewer had read only this file—not
+`CONCEPT.md`, `ARCHITECTURE.md`, or `FIRST-EXPERIMENT.md`—and explicitly did not
+review the geology in Section 1.
+
+This section is appended rather than rewriting the earlier conversation. The
+original sections remain evidence of how the model developed. Where this layer
+conflicts with Sections 4, 6, 7, 9, 10, 11, or the earlier closing summary,
+**this dated layer is the current design**.
+
+### 15.1 Why the first notation was insufficient
+
+The review identified three errors that change what the first kernel computes:
+
+1. The additive notation in Section 7 cannot express phase, orientation,
+   topology, graph, identity, or refinement changes. Broth transport between
+   cells was also absent.
+2. Total mass balance was too weak. Conservation must be checked per conserved
+   component over all cells, including boundary exchange.
+3. The event schema accidentally stored `before` and `after` states, contradicting
+   the event-sourced claim. It also lacked parent events, affected regions, and
+   evidence level.
+
+The review also found symbol drift, unsigned growth gates, an unresolved
+intrinsic/world-coordinate conflict, redundant interval fields, and an early
+nested expression that made successive broth states appear unrelated.
+
+Those criticisms are accepted.
+
+### 15.2 Fixed symbol convention
+
+From this layer onward, symbols have one meaning:
+
+```text
+C : (A, B, neighbors, rule_version) -> H
+T : (H, A, B, measure, dt)          -> (dA, dB)
+```
+
+- `A` is solid/material state.
+- `B` is broth/environmental state.
+- `H` is the signed, possibly multichannel activity field.
+- `T` proposes reaction deltas.
+- `apply` performs numeric or structural state changes.
+- `transport` moves broth between cells and across boundaries.
+- `I_i` is an interval record; the earlier use of `H_i` for that record is
+  retired so `H` remains reserved for activity.
+
+### 15.3 Versioned update order
+
+The first kernel chooses **reaction then transport** as an operator-splitting
+scheme:
+
+```text
+H_t                    = C(A_t, B_t, neighbors, rule_version)
+(dA_t, dB_t)           = T(H_t, A_t, B_t, measure, dt)
+A_(t+1)                = apply(A_t, dA_t)
+(B_(t+1), E_t)         = transport(
+                           apply(B_t, dB_t),
+                           boundary_conditions,
+                           dt)
+```
+
+This ordering is not mathematically inevitable. Transport-then-reaction, Strang
+splitting, and fully coupled integration are valid alternatives and may produce
+different results. Therefore the architecture names this choice:
+
+```text
+step_order_id = reaction-then-transport/v1
+```
+
+Every event records `step_order_id`. Replay must use the same ordering and
+version. A future ordering is a new version, not a silent implementation change.
+
+`apply` is deliberately not addition. A delta may change phase, orientation,
+topology, object membership, graph edges, or adaptive resolution. `transport`
+operates even in broth cells that never meet solid and returns net boundary
+exchange `E_t`.
+
+This explicit descendant update also supersedes the unrelated `fluid_1`,
+`fluid_2`, and `fluid_3` appearance in Section 2. Each broth state descends from
+the previous reaction and transport step.
+
+### 15.4 Signed channels and competition
+
+For process channel `m`:
+
+```text
+rate_m = k_m
+       * drive_m(saturation, ...)
+       * chemical_gate_m
+       * surface_gate_m
+       * causal_gate_m
+```
+
+`drive_m` is signed: positive favors growth and negative favors dissolution.
+Gates lie in `[0, 1]`. The first kernel has one mineral channel, so the sign
+selects growth or dissolution. A later multichannel kernel must evaluate all
+candidates from the same pre-state and use a documented deterministic or
+stochastic conflict resolver; iteration order must never choose the winner by
+accident.
+
+### 15.5 Component-wise conservation
+
+For every conserved component `k`—at minimum each chemical element and
+charge—with `E_k` positive for net amount leaving the domain:
+
+```text
+sum_i [ n_k(dA_i) + n_k(dB_i) ] + E_k = 0
+```
+
+Internal transport cancels globally. A numerical implementation declares a
+tolerance and checks this identity at every step. A closed domain has
+`E_k = 0`; an open domain records every nonzero boundary exchange.
+
+### 15.6 Corrected event schema
+
+Ordinary events contain deltas and lineage, not full state snapshots:
+
+```text
+event = {
+  id,
+  parents: [event_id, ...],
+  affected: [hilbert_range, ...],
+  rule_id,
+  rule_version,
+  step_order_id,
+  inputs_hash,
+  delta: {dA, dB, E},
+  outputs_hash,
+  boundary_conditions,
+  sim_time,
+  dt,
+  seed,
+  rng_stream,
+  evidence_level,
+  confidence
+}
+```
+
+An active interval stores only its `latest_event`; earlier history is recovered
+through `parents`. Content-addressed initial state plus replay reconstructs the
+run. Full states may exist as derived checkpoints for performance, but they are
+not ordinary event payloads or the source of truth.
+
+### 15.7 Address frames and interval records
+
+The adaptive hierarchy is fixed in the **specimen frame**, not the world frame.
+Crystallographic predicates use the parent crystal's lattice frame. Moving the
+whole specimen in world space cannot change an intrinsic gate.
+
+Hilbert keys may change if a root cell expands. The implementation must reserve
+a root domain large enough for the experiment or include a versioned root
+identity in the address.
+
+The corrected interval record is:
+
+```text
+I_i = {
+  hilbert_range,
+  dimension,
+  tree_level,
+  patch_id,
+  bounds_cache,
+  measure,
+  solid_state,
+  broth_state,
+  latest_event
+}
+```
+
+On a flat grid, range and tree level determine bounds and nominal measure, so
+stored bounds are caches. A 2-D surface embedded in 3-D requires a patch or
+chart identifier and its own measured area.
+
+### 15.8 Evidence labels and prior-art boundary
+
+The reviewer correctly noted that defining evidence levels at the beginning was
+not enough. Sections 2–11 are predominantly **invented**. Section 1 mixes
+observation with interpretation. Future edits should tag substantive claims as
+`[observed]`, `[interpretive]`, or `[invented]` at the section or claim level.
+
+For the preserved historical layer, use this status map:
+
+| Earlier section | Current evidence class |
+|---|---|
+| 1.1 | observed label, UV response, photographs, and microscopy; proposed aperture origin is interpretive |
+| 1.2–1.3 | interpretive geology followed by an invented modeling demand |
+| 2–7 | invented concept, architecture, and process notation |
+| 8 | invented and deliberately limited analogy |
+| 9–11 | invented representation proposal and synthesis |
+| 12–14 | invented implementation invariants, questions, and agent guidance |
+
+The reviewer also required a clearer prior-art boundary. Causal Solid combines
+established fields:
+
+- [PFLOTRAN's reactive-transport model](https://pflotran.org/documentation-release/theory_guide/mode_reactive_transport.html)
+  already couples transport, chemistry, mineral reaction, and component-wise
+  conservation, including operator-splitting methods.
+- Level-set, phase-field, and phase-field-crystal models already evolve
+  interfaces, grains, orientations, and defects.
+- [`p4est` and related space-filling-curve AMR](https://p4est.github.io/papers/BursteddeWilcoxGhattas11.pdf)
+  already serialize and partition adaptive quadtree/octree leaves.
+- [Event sourcing](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/event-sourcing-pattern.html),
+  W3C PROV, and provenance semirings already supply immutable histories,
+  materialized views, and derivation logic.
+- History-based CAD's persistent/topological naming problem already asks what
+  feature identity survives edits, splits, merges, and replay.
+
+The detailed cited map is in
+[`RESEARCH-LANDSCAPE.md`](RESEARCH-LANDSCAPE.md). The potentially distinctive
+claim is only the integration of coupled reactive spatial evolution, adaptive
+measure-bearing representation, and compact feature lineage. That remains a
+research hypothesis until a baseline experiment demonstrates a real capability
+or tradeoff.
+
+### 15.9 Revised first-kernel pass/fail contract
+
+The first kernel is a bounded 2-D experiment with one mineral, one neutral
+mineral-forming dissolved formula unit with declared elemental stoichiometry,
+a deterministic broth transport rule, a specimen-frame substrate, and a fixed
+root domain. The schedule first drives growth and then reverses the signed drive
+to produce dissolution.
+
+It passes only if:
+
+1. replay from identical initial state, rule versions, timestep schedule,
+   `step_order_id`, and random stream reproduces an identical final state hash;
+2. every tracked element and charge satisfies component-wise conservation at
+   each step within a declared tolerance, including boundary exchange;
+3. `why(cell)` returns the latest event and a traversable parent chain to the
+   initial substrate, including rule version, step order, affected interval,
+   hashes, and evidence class;
+4. storage size, update cost, replay cost, and `why(cell)` query cost are
+   reported against a uniform voxel grid with a conventional append-only event
+   log.
+
+A visually interesting pattern is not a pass. The experiment must show what the
+adaptive shared-lineage representation buys—or show honestly that the simpler
+baseline is better at this scale.
+
+### 15.10 Current plain-language summary
+
+The DNA and heredity metaphors remain useful records of discovery, but they are
+not needed for the technical definition:
+
+> A causal solid is an adaptive spatial object whose local solid and
+> environmental states meet through compatibility fields, transform one
+> another under component-wise conservation, and leave a replayable feature
+> lineage. Hilbert-ordered, measure-bearing intervals are one representation to
+> test against a plain spatial grid and event log.

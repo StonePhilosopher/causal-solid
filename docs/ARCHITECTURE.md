@@ -1,18 +1,76 @@
 # Architecture sketch
 
-The first architecture separates four kinds of state so that every point does not carry the entire world.
+This architecture separates spatial state, reaction, transport, and lineage so that every point does not carry the entire world. It is an invented design candidate, not implemented behavior.
+
+The symbol convention is fixed throughout the project:
+
+```text
+C : (A, B, neighbors, rule_version) -> H
+T : (H, A, B, measure, dt)          -> (dA, dB)
+```
+
+- `A` is solid/material state.
+- `B` is broth/environmental state.
+- `H` is a signed, possibly multichannel activity field.
+- `T` proposes reaction deltas.
+- `apply` performs numeric or structural state changes.
+- `transport` moves broth between cells and across boundaries.
 
 ## 1. Cartesian fields
 
 Dense or chunked arrays hold environmental values such as temperature, pressure, pH, species activities, flow, or experimental information channels. Local neighborhoods are implicit in grid coordinates rather than stored as per-cell lists.
 
+The update is operator-split explicitly:
+
+```text
+H_t                    = C(A_t, B_t, neighbors, rule_version)
+(dA_t, dB_t)           = T(H_t, A_t, B_t, measure, dt)
+A_(t+1)                = apply(A_t, dA_t)
+(B_(t+1), E_t)         = transport(
+                           apply(B_t, dB_t),
+                           boundary_conditions,
+                           dt)
+```
+
+The first kernel names this ordering
+`reaction-then-transport/v1`. Reaction-then-transport is a design choice, not a
+mathematical necessity; transport-then-reaction, Strang splitting, or a fully
+coupled solver may produce different results. Every event records the
+`step_order_id`, and replay uses the identical ordering and version.
+
+`apply` is not arithmetic addition: it may change phase, orientation, topology, graph relations, or refinement. `transport` operates even in cells that never meet solid and returns boundary exchange `E_t`.
+
 ## 2. Sparse material/interface state
 
-Detailed state exists only where matter or an active interface requires it. A cell or surface element may hold compact identifiers for phase, orientation, composition, birth event, and object membership.
+Detailed state exists only where matter or an active interface requires it. A cell or surface element may hold compact identifiers for phase, orientation, composition, latest event, object membership, and surface patch.
 
 Uniform interiors and empty space should be chunked, run-length encoded, or represented by an adaptive tree rather than expanded point by point.
 
-## 3. Object/contact graph
+A candidate leaf record is:
+
+```text
+I_i = {
+  hilbert_range,
+  dimension,
+  tree_level,
+  patch_id,
+  bounds_cache,
+  measure,
+  solid_state,
+  broth_state,
+  latest_event
+}
+```
+
+On a flat lattice, range and level determine bounds and nominal measure, so stored copies are caches. A 2-D surface embedded in 3-D requires a patch/chart identity and its own measured area.
+
+## 3. Spatial frames and ordering
+
+The adaptive Cartesian hierarchy is fixed in the **specimen frame**, not the world frame. Crystallographic predicates use the parent crystal's lattice frame. Translating a specimen in the world must not change an intrinsic compatibility result.
+
+Hilbert or Morton ordering may serialize adaptive leaves, but ordering is not topology. Face, edge, and corner neighbors are recovered from spatial coordinates and hierarchy. Because a Hilbert key may change if the root expands, the implementation must reserve a root domain or include a versioned root identity in every address.
+
+## 4. Object/contact graph
 
 Persistent geological relationships live at the object level:
 
@@ -25,25 +83,58 @@ Persistent geological relationships live at the object level:
 
 Ephemeral proximity is calculated spatially. Only relationships that carry meaning through time become graph edges.
 
-## 4. Shared event DAG
+## 5. Compatibility and channel competition
 
-Many cells may point to one immutable event record. A million sites produced by one growth pulse do not duplicate its chemistry or ancestry.
+For process channel `m`:
 
-An event minimally records:
+```text
+rate_m = k_m
+       * drive_m(saturation, ...)
+       * chemical_gate_m
+       * surface_gate_m
+       * causal_gate_m
+```
 
-- operation and rule version;
-- time or interval;
-- inputs and parent events;
-- environmental field reference;
-- affected region or selection rule;
-- output object or phase identifiers;
-- uncertainty and evidence class.
+`drive_m` is signed: positive grows and negative dissolves. Gates lie in `[0, 1]`. A multichannel implementation evaluates every candidate from the same pre-state and uses a documented conflict resolver; loop order may not decide site ownership accidentally.
 
-The history is a directed acyclic graph rather than an expanded expression copied into every point.
+## 6. Component-wise conservation
 
-## Intrinsic addresses
+For every conserved component `k`—at minimum each chemical element and charge—with `E_k` positive for net amount leaving the modeled domain:
 
-Informational predicates should normally use coordinates intrinsic to the parent surface, lattice, object, or event graph. A specimen translated one voxel in world space should not change its mineralogy unless an external world field intentionally makes position causal.
+```text
+sum_i [ n_k(dA_i) + n_k(dB_i) ] + E_k = 0
+```
+
+Internal transport cancels globally. Each implementation declares its numerical tolerance and checks the balance at every step.
+
+## 7. Shared event DAG
+
+Many intervals may point to one immutable event. A million sites produced by one growth pulse do not duplicate its chemistry or ancestry.
+
+A minimal event record is:
+
+```text
+event = {
+  id,
+  parents: [event_id, ...],
+  affected: [hilbert_range, ...],
+  rule_id,
+  rule_version,
+  step_order_id,
+  inputs_hash,
+  delta: {dA, dB, E},
+  outputs_hash,
+  boundary_conditions,
+  sim_time,
+  dt,
+  seed,
+  rng_stream,
+  evidence_level,
+  confidence
+}
+```
+
+A cell points to its latest event; history is recovered through `parents`. Full states may exist as derived checkpoints for replay performance, but ordinary event records do not embed `before` and `after` snapshots.
 
 ## Query contract
 

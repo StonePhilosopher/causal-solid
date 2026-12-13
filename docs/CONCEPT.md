@@ -36,13 +36,24 @@ Deposition moves the surface outward; dissolution moves it inward. Contact, perf
 Let a surface patch expose a derived lock signature `L(p,t)`, and let the local environment carry a key signature `K(p,t)`. Growth is permitted when their compatibility predicate opens:
 
 ```text
-growth_rate(p,t) = physical_rate(p,t)
-                 * compatibility(L(p,t), K(p,t))
+rate_m(p,t) = k_m
+            * drive_m(saturation, ...)
+            * compatibility_m(L(p,t), K(p,t))
 ```
 
-The compatibility term can be continuous, probabilistic, or Boolean. Ordinary physical examples include saturation, acidity, temperature, and epitaxial fit. Deliberately informational experiments may use symmetry class, modular arithmetic, topology, or causal ancestry.
+The signed `drive_m` is positive for growth and negative for dissolution. The
+compatibility term lies in `[0, 1]` and can be continuous, probabilistic, or
+Boolean. Ordinary physical examples include acidity, temperature, and epitaxial
+fit. Deliberately informational experiments may use symmetry class, modular
+arithmetic, topology, or causal ancestry. Multichannel models must define an
+explicit conflict resolver rather than allowing iteration order to choose a
+winner.
 
-Agreement means rule-governed complementarity, not necessarily equality.
+Agreement means rule-governed complementarity, not necessarily equality. The
+current process model is coupled and transport-aware: `C` computes an activity
+field, `T` proposes solid and broth reaction deltas, `apply` performs structural
+changes, and `transport` advances the broth and records boundary exchange. See
+[Architecture](ARCHITECTURE.md) for the fixed notation.
 
 ## The resulting object
 

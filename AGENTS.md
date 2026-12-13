@@ -28,4 +28,7 @@ These are invitations, not obligations or ownership claims.
 
 ## First milestone
 
-Implement only the keyed-plane experiment in `docs/FIRST-EXPERIMENT.md`. The first review should compare at least two representations before choosing a production direction.
+Implement only the conserved keyed-plane experiment in
+`docs/FIRST-EXPERIMENT.md`. Preserve its versioned operator order and pass/fail
+contract. The first review should compare the candidate representation against
+the plain voxel-grid baseline before choosing a production direction.

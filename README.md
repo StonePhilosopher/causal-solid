@@ -22,7 +22,10 @@ The governing image is a lock and key:
 
 This repository begins as a design and experiment space. It does not yet claim a production geometry kernel, a physically validated mineral-growth engine, or a new mathematical theory.
 
-The first task is to make one small causal solid that remains inspectable end to end: a surface, a changing field, a gated interaction, a geometry change, and a queryable event lineage.
+The first task is a conserved 2-D keyed-plane experiment: one mineral, one
+transported mineral-forming component, signed growth then dissolution,
+component-wise balance, deterministic replay, and queryable event lineage. It
+must be measured against a plain voxel-grid baseline.
 
 ## Project boundaries
 
