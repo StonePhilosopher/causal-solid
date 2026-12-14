@@ -45,6 +45,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Architecture sketch](docs/ARCHITECTURE.md)
 - [First experiment](docs/FIRST-EXPERIMENT.md)
 - [Four-node correctness fixture and replay](experiments/four-node/README.md)
+- [Interior donor, competing requests and two kinds of ancestry](experiments/interior-donor/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

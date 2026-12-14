@@ -151,3 +151,25 @@ why(feature_id) -> event lineage + governing predicates + source state
 ```
 
 The answer must distinguish stored evidence from derived interpretation and unavailable history.
+
+### Material ancestry and influence ancestry
+
+**Invariant.** Include a reaction in a packet's material path only when that
+reaction actually moved the packet between phases. Include a transport step
+only when that packet crossed the named edge. Sharing a site, batch or donor
+does not establish material descent.
+
+An influence record explains what constrained supply. Keep the donor's stock
+before and after reaction, its prior broth reference, the edge request, grant
+and shortfall, and the competing claims when a limit binds. One influence
+record may explain many packets or a refused delivery with no packets at all.
+A missing receipt must remain distinguishable from a recorded zero grant.
+
+In the first fixture, `A.3` moves from A's broth to B's broth and grows at B.
+A's growth consumes `A.1` and `A.2`. It constrains the supply to B and belongs
+only in B's influence history. The two answers share an event ID for step 1.
+The operation and the packet membership within that event distinguish them.
+
+The [interior-donor fixture](../experiments/interior-donor/README.md)
+applies this invariant to simultaneous competing demands. Its invented
+allocation policy uses specimen-owned edge identities for integer ties.

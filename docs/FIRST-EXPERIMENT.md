@@ -54,6 +54,25 @@ The experiment fixes `step_order_id = reaction-then-transport/v1`. That choice
 is recorded in every event because a different operator ordering may change the
 result and therefore constitutes a different replay semantics.
 
+### Transport at an interior donor
+
+The [4 × 4 fixture](../experiments/interior-donor/README.md) tests
+`half-difference-limited/v1` with `largest-remainder-intrinsic-edge/v1`.
+The original four sites retain `half-difference/v1` and their replay hash.
+
+Read every edge from the same reacted field. Resolve all outgoing requests
+at each donor against its available stock. Grant full demand when possible.
+Otherwise assign each edge the integer floor of its proportional quota, then
+one additional unit in descending fractional-remainder order until the stock
+is allocated. Break exact ties by the intrinsic undirected edge ID. Fix all
+grants before selecting packets. Record requested units, granted units and
+shortfall on every physical edge. An arrival cannot fund another request in
+the same step.
+
+The [two ancestry queries](ARCHITECTURE.md#material-ancestry-and-influence-ancestry)
+must agree under storage permutations and rigid motions of the labeled
+specimen. This is a correctness condition before comparing representations.
+
 ## Required outputs
 
 1. rendered solid and broth field after each step;
