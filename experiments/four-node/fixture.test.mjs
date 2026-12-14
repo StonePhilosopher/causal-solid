@@ -87,10 +87,13 @@ test('why(B) traces the surviving packet and the separate constraint on its supp
   }
   assert.deepEqual(b.material,[{packet:'A.3', origin:2, path:[
     {event:0,kind:'initial_broth',site:'A'},
-    {event:1,kind:'transport',from:'A',to:'B',amount:1,donor_before:4,
-      donor_reaction:'growth',donor_dA:2,donor_after:2,donor_broth_parent:0},
+    {event:1,kind:'transport',from:'A',to:'B',amount:1},
     {event:2,kind:'growth',site:'B',delta:1},
   ]}])
+  assert.deepEqual(b.influence,[{
+    event:1,from:'A',to:'B',donor_before:4,donor_reaction:'growth',
+    donor_dA:2,donor_after:2,donor_broth_parent:0,requested:1,granted:1,shortfall:0,
+  }])
   assert.equal(why(base,'C').material[0].packet,'A.4')
   assert.deepEqual(base.events[0].checks.A.packet_ids,['A.1','A.2'])
 })

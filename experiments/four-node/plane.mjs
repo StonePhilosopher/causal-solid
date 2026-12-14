@@ -11,7 +11,7 @@ const versions = {
   transport: 'half-difference/v1', mixing: 'packet-id/v1',
   root_id: 'square-2x2/v1', address_version: 'intrinsic-uv/v1',
 }
-const components = { Ca:1, C:1, O:3, charge:0 }
+export const components = Object.freeze({ Ca:1, C:1, O:3, charge:0 })
 const records = (ids, fn) => Object.fromEntries([...ids].map(id => [id, fn(id)]))
 const packets = pool => Object.keys(pool.packets).sort()
 const count = pool => packets(pool).length
@@ -52,6 +52,16 @@ function neighbors(sites) {
   return edges
 }
 
+export function patch(u,v,dissolved={}) {
+  return {
+    u, v, length:1, width:1, transform:'flat',
+    solid:{phase:'M', packets:{}},
+    broth:{species:'M', volume:1, packets:dissolved},
+    latest_encounter_event:null, material_origin_event:null,
+    last_material_edit:0, broth_event:0,
+  }
+}
+
 export function initial({control='normal', layout=grid, world=[0,0]}={}) {
   assert(controls.includes(control))
   assert.equal([...layout].sort().join(''),grid)
@@ -62,13 +72,7 @@ export function initial({control='normal', layout=grid, world=[0,0]}={}) {
   const sites = records(layout,id => {
     const index = grid.indexOf(id)
     const x = world[0] + index%2, y = world[1] + Math.floor(index/2)
-    return {
-      u:x-world[0], v:y-world[1], length:1, width:1, transform:'flat',
-      solid:{phase:'M', packets:{}},
-      broth:{species:'M', volume:1, packets:id==='A'?{'A.1':0,'A.2':0,'A.3':0,'A.4':0}:{}},
-      latest_encounter_event:null, material_origin_event:null,
-      last_material_edit:0, broth_event:0,
-    }
+    return patch(x-world[0],y-world[1],id==='A'?{'A.1':0,'A.2':0,'A.3':0,'A.4':0}:{})
   })
   return immutable({model, t:0, sites, edges:neighbors(sites)})
 }
@@ -103,7 +107,7 @@ export function check(site, t, model) {
   }
 }
 
-function reaction(site, id, t, model) {
+export function reaction(site, id, t, model) {
   const result = check(site,t,model)
   const suppressed = model.control === 'suppress-first-A' && t === 0 && id === 'A'
   const override = result.predicate_bypassed && result.drive_permitted === true
@@ -195,7 +199,7 @@ function move(id,from,to,list) {
 export function apply(state,event) {
   const next = structuredClone(state)
   const {sites} = next
-  for (const id of grid) {
+  for (const id of Object.keys(sites)) {
     const site = sites[id], c = event.checks[id]
     if (c.predicate_aligned || c.predicate_bypassed) site.latest_encounter_event = event.id
     assert.equal(c.packet_ids.length,Math.abs(c.dA))
@@ -207,8 +211,9 @@ export function apply(state,event) {
     site.broth_event = site.last_material_edit = event.id
     site.material_origin_event = count(solid) ? Math.max(...Object.values(solid.packets)) : null
   }
-  for (const {from,to,amount,packet_ids} of event.transfers) {
+  for (const {from,to,granted,amount=granted,packet_ids} of event.transfers) {
     assert.equal(packet_ids.length,amount)
+    if (!amount) continue
     move(event.id,sites[from].broth,sites[to].broth,packet_ids)
     sites[from].broth_event = sites[to].broth_event = event.id
   }
