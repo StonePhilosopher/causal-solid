@@ -22,11 +22,19 @@ Use a deliberately legible intrinsic rule:
 ```text
 surface_class(u,v) = (u + 2*v) mod 4
 key_class(t)       = t mod 4
-gate(u,v,t)        = 1 if surface_class(u,v) == key_class(t) else 0
-rate(u,v,t)        = k * signed_drive(t) * gate(u,v,t)
+predicate_aligned  = surface_class(u,v) == key_class(t)
+key_fit            = predicate_aligned AND chemistry_compatible
+                     AND inventory_sufficient AND drive_permitted
+rate(u,v,t)        = k * signed_drive(t) if key_fit else 0
 ```
 
 The schedule first makes `signed_drive` positive to grow the mineral, then negative to dissolve part of it. One mineral channel means the sign selects growth or dissolution; there is no unresolved multichannel conflict.
+
+The [four-node correctness fixture](../proposals/2026-12-13-four-node-keyed-plane.md)
+requires at least one transferable unit in the direction of the drive. An
+aligned but exhausted site fails compatibility. Preserve that decision with
+zero reaction and a distinct reason. The negative control bypasses only the
+surface predicate. Chemistry, stock and drive checks still apply.
 
 ## Step contract
 

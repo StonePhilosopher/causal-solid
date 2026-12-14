@@ -134,7 +134,13 @@ event = {
 }
 ```
 
-A cell points to its latest event; history is recovered through `parents`. Full states may exist as derived checkpoints for replay performance, but ordinary event records do not embed `before` and `after` snapshots.
+The [first fixture](../proposals/2026-12-13-four-node-keyed-plane.md) separates
+`latest_encounter_event` from `material_origin_event`. A rejected encounter
+can advance the former without creating matter. Dissolution can edit a layer
+while its surviving material keeps its growth origin. Earlier history is
+recovered through site-specific parents. Full states may exist as derived
+checkpoints for replay performance, but ordinary event records do not embed
+`before` and `after` snapshots.
 
 ## Query contract
 
