@@ -9,7 +9,7 @@ export const reasons=['predicate_mismatch','stock_exhausted','drive_blocked',
   'suppressed','stock_limited','permitted']
 export const solid=word=>word & 65535
 export const broth=word=>word>>>16
-const pair=(a,b)=>(a | (b<<16))>>>0
+export const pair=(a,b)=>(a | (b<<16))>>>0
 export const digest=(...parts)=>{
   const h=createHash('sha256')
   for (const p of parts) h.update(p)
@@ -127,6 +127,10 @@ export function plan(model,t,field,reverse=false) {
 export function totals(field) {
   let a=0,b=0
   for (const x of field) { a+=solid(x); b+=broth(x) }
+  return inventory(a,b)
+}
+
+export function inventory(a,b) {
   return {solid:a,broth:b,Ca:a+b,C:a+b,O:3*(a+b),charge:0}
 }
 
@@ -147,11 +151,14 @@ export function apply(model,field,rows) {
     if (a<0 || a>65535 || out>b || b-net>65535) throw Error('stock out of bounds')
     next[i]=pair(a,b-net)
   }
-  const before=totals(field),after=totals(next)
+  return {next,...balance(model,totals(field),totals(next))}
+}
+
+export function balance(model,before,after) {
   const residual={}
   for (const k of Object.keys(model.formula)) {
     residual[k]=after[k]-before[k]
     assert.equal(residual[k],0,'unbalanced '+k)
   }
-  return {next,totals:after,residual}
+  return {totals:after,residual}
 }

@@ -4,6 +4,8 @@ import { serialize, deserialize } from 'node:v8'
 import { hash, immutable } from '../four-node/plane.mjs'
 import { address, changes, expand, lookup, pack } from './hilbert.mjs'
 import { WIDTH, apply, broth, digest, initial, plan } from './rules.mjs'
+import { canShare, computePatches, materialize } from '../adaptive/planner.mjs'
+import { applyPatches } from '../adaptive/field.mjs'
 
 export const layouts=['flat','shared','hilbert']
 
@@ -100,13 +102,26 @@ export class Store {
     }
     return rows
   }
-  advance(reverse=false) {
-    const model=this.model,field=this.#dense(this.#field)
-    const rows=plan(model,this.step,field,reverse)
-    const applied=apply(model,field,rows)
+  advance(reverse=false,mode='dense') {
+    assert(mode==='dense' || (this.#tree && mode==='adaptive'),'adaptive planning requires the Hilbert field')
+    const model=this.model
+    let rows,applied,newField,field
+    if (mode==='adaptive' && canShare(model,this.step,this.#field)) {
+      const decisions=computePatches(model,this.step,this.#field,reverse)
+      const result=applyPatches(model,this.#field,decisions)
+      newField=result.next
+      // The current ledger still commits dense rows and both fields.
+      rows=materialize(decisions)
+      field=this.#dense(this.#field)
+      applied={...result,next:this.#dense(newField)}
+    } else {
+      field=this.#dense(this.#field)
+      rows=plan(model,this.step,field,reverse)
+      applied=apply(model,field,rows)
+      newField=this.#encode(applied.next)
+    }
     const meta=header(model,this.step,this.commitment,field,rows,applied)
     const {heads,page}=this.#heads?group(rows,this.#dense(this.#heads)):{heads:null,page:{data:rows}}
-    const newField=this.#encode(applied.next)
     const newHeads=heads?this.#encode(heads):null
     if (this.#tree) this.#stats.push(immutable({
       fields:changes(field.length,this.#field,newField),

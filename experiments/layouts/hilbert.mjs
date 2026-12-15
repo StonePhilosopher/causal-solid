@@ -27,22 +27,28 @@ function walk(n,base,dx,dy,visit) {
   walk(h,base+(n-1)*dx+(h-1)*dy,-dy,-dx,visit)
 }
 
+// Append an aligned interval in increasing order. Only four full siblings
+// of equal span and equal value can coalesce. Return the live stack length.
+export function appendLeaf(stack,used,start,span,value) {
+  const end=start+span
+  stack[used++]=start
+  stack[used++]=value
+  for (;used>=8 && end%(4*span)===0;span*=4) {
+    if (stack[used-8]!==end-4*span || stack[used-6]!==end-3*span ||
+        stack[used-4]!==end-2*span || stack[used-2]!==end-span ||
+        stack[used-7]!==value || stack[used-5]!==value || stack[used-3]!==value) break
+    used-=6
+  }
+  return used
+}
+
 export function pack(side,values) {
   assert(Number.isInteger(side) && side>0 && !(side & (side-1)))
   assert.equal(values.length,side*side)
   const stack = new Uint32Array(2*values.length)
   let used=0, end=0
   walk(side,0,1,side,site=>{
-    const value=values[site]
-    stack[used++]=end++
-    stack[used++]=value
-    // Only four full siblings of equal span and equal value can coalesce.
-    for (let span=1; used>=8 && end%(4*span)===0;span*=4) {
-      if (stack[used-8]!==end-4*span || stack[used-6]!==end-3*span ||
-          stack[used-4]!==end-2*span || stack[used-2]!==end-span ||
-          stack[used-7]!==value || stack[used-5]!==value || stack[used-3]!==value) break
-      used-=6
-    }
+    used=appendLeaf(stack,used,end++,1,values[site])
   })
   return stack.slice(0,used)
 }
