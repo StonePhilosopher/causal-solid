@@ -22,10 +22,9 @@ The governing image is a lock and key:
 
 This repository begins as a design and experiment space. It does not yet claim a production geometry kernel, a physically validated mineral-growth engine, or a new mathematical theory.
 
-The first task is a conserved 2-D keyed-plane experiment: one mineral, one
-transported mineral-forming component, signed growth then dissolution,
-component-wise balance, deterministic replay, and queryable event lineage. It
-must be measured against a plain voxel-grid baseline.
+The conserved 2-D keyed-plane experiment now includes dissolution and regrowth
+and a [three-layout comparison](experiments/layouts/README.md) against the plain
+grid. All fixtures use invented rules. The production representation remains open.
 
 ## Project boundaries
 
@@ -46,6 +45,8 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [First experiment](docs/FIRST-EXPERIMENT.md)
 - [Four-node correctness fixture and replay](experiments/four-node/README.md)
 - [Interior donor, competing requests and two kinds of ancestry](experiments/interior-donor/README.md)
+- [Complete dissolution, missing history and regrowth](experiments/regrowth/README.md)
+- [Measured storage, replay and ancestry queries](experiments/layouts/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

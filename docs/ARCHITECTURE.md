@@ -173,3 +173,23 @@ The operation and the packet membership within that event distinguish them.
 The [interior-donor fixture](../experiments/interior-donor/README.md)
 applies this invariant to simultaneous competing demands. Its invented
 allocation policy uses specimen-owned edge identities for integer ties.
+
+### When a patch can merge
+
+The [layout experiment](../experiments/layouts/README.md) tests two linear
+quadtrees over the same fixed specimen square. A physical leaf couples the
+surface and broth counts. A history leaf selects an immutable record. The
+intrinsic address joins these projections, even when their leaf sizes differ.
+
+Split a physical region wherever one pair of per-site counts no longer
+represents it. Coalesce only four equal, aligned siblings. Multiply each
+per-site count by the represented area in unit sites to recover inventory.
+Refine the history index separately wherever a single record reference would
+discard a predecessor or local decision. At query time each site supplies
+its own intrinsic identity and physical neighbors to the shared record.
+
+Matching quantities and matching dates do not establish a common past.
+The [regrowth control](../experiments/regrowth/README.md) directly checks
+that boundary. In these tests phase, measure, transform, chemistry and rules
+are uniform or recoverable from coordinates. Heterogeneous versions would
+need explicit compatibility checks before merging.

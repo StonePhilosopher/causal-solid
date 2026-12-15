@@ -1,0 +1,2139 @@
+{
+  "runtime": "v24.15.0",
+  "platform": "win32",
+  "arch": "x64",
+  "repeats": 5,
+  "sampleSize": 128,
+  "results": [
+    {
+      "profile": "modular",
+      "side": 4,
+      "layout": "flat",
+      "trace": [
+        "e511ef968beb019e119d6266c7a86ad47b3c37c0dcff9f2141998feaed7e8c99",
+        "71140e17c2ede1287b22902ba0e8e401b2c10f8e7d9aebc527d03537852b06d3",
+        "f1a9a626979e9e423395a61ad9d2285f5917c1edd0dc9170a1793e27d16f1983",
+        "e8536f81ed83d31046a74ab498686fdcb77ab891c180b6b64ee1a8415f04f8c5",
+        "9aedd6fbb67137030c8b4bfa7699d1237ba3430332eb5303dbf25ac2b0cb6db4",
+        "6d3c83aaca773607e2204bb3f492f1d7f9ac1500147dedc25093565f877b82a9",
+        "1992df5c87bd7bbbc844b290e1be28ce7a728c2ceee6249361c23be1d812c212",
+        "f580402bb5f5bfaad2e745205c88815870897bab82e3aecbab078f9b647e6bf5"
+      ],
+      "queryHash": "1980465cef784b9854030f29065a11149fd76e29b25c3290c9d70fdaf685a5af",
+      "samples": 16,
+      "resident": {
+        "fields": 64,
+        "heads": 0,
+        "pages": 2560,
+        "buffers": 2624
+      },
+      "counts": {
+        "fields": 16,
+        "heads": 0,
+        "records": 128
+      },
+      "transitions": [],
+      "serialized": 7118,
+      "initialRss": 42692608,
+      "peakRss": 57016320,
+      "update_ms_step": 0.0469,
+      "replay_ms": 0.1416,
+      "why_us_p50": 132.1,
+      "why_us_p95": 319.5,
+      "latest_ns": 46.0205,
+      "updateMsPerStep": [
+        0.06516250000000046,
+        0.04686250000000136,
+        0.04476249999999915,
+        0.04848750000000024,
+        0.03744999999999976
+      ],
+      "replayMs": [
+        0.23339999999999606,
+        0.14159999999999684,
+        0.14209999999999923,
+        0.11379999999999768,
+        0.11430000000000007
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 4,
+      "layout": "shared",
+      "trace": [
+        "e511ef968beb019e119d6266c7a86ad47b3c37c0dcff9f2141998feaed7e8c99",
+        "71140e17c2ede1287b22902ba0e8e401b2c10f8e7d9aebc527d03537852b06d3",
+        "f1a9a626979e9e423395a61ad9d2285f5917c1edd0dc9170a1793e27d16f1983",
+        "e8536f81ed83d31046a74ab498686fdcb77ab891c180b6b64ee1a8415f04f8c5",
+        "9aedd6fbb67137030c8b4bfa7699d1237ba3430332eb5303dbf25ac2b0cb6db4",
+        "6d3c83aaca773607e2204bb3f492f1d7f9ac1500147dedc25093565f877b82a9",
+        "1992df5c87bd7bbbc844b290e1be28ce7a728c2ceee6249361c23be1d812c212",
+        "f580402bb5f5bfaad2e745205c88815870897bab82e3aecbab078f9b647e6bf5"
+      ],
+      "queryHash": "1980465cef784b9854030f29065a11149fd76e29b25c3290c9d70fdaf685a5af",
+      "samples": 16,
+      "resident": {
+        "fields": 64,
+        "heads": 64,
+        "pages": 2904,
+        "buffers": 3032
+      },
+      "counts": {
+        "fields": 16,
+        "heads": 16,
+        "records": 121
+      },
+      "transitions": [],
+      "serialized": 7610,
+      "initialRss": 43089920,
+      "peakRss": 56496128,
+      "update_ms_step": 0.0523,
+      "replay_ms": 0.1913,
+      "why_us_p50": 137.8,
+      "why_us_p95": 350.5,
+      "latest_ns": 42.3096,
+      "updateMsPerStep": [
+        0.09138749999999973,
+        0.0665749999999985,
+        0.04611249999999956,
+        0.05227499999999985,
+        0.042012499999998454
+      ],
+      "replayMs": [
+        0.3318999999999903,
+        0.20669999999999789,
+        0.19129999999999825,
+        0.12349999999999284,
+        0.12609999999999388
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 4,
+      "layout": "hilbert",
+      "trace": [
+        "e511ef968beb019e119d6266c7a86ad47b3c37c0dcff9f2141998feaed7e8c99",
+        "71140e17c2ede1287b22902ba0e8e401b2c10f8e7d9aebc527d03537852b06d3",
+        "f1a9a626979e9e423395a61ad9d2285f5917c1edd0dc9170a1793e27d16f1983",
+        "e8536f81ed83d31046a74ab498686fdcb77ab891c180b6b64ee1a8415f04f8c5",
+        "9aedd6fbb67137030c8b4bfa7699d1237ba3430332eb5303dbf25ac2b0cb6db4",
+        "6d3c83aaca773607e2204bb3f492f1d7f9ac1500147dedc25093565f877b82a9",
+        "1992df5c87bd7bbbc844b290e1be28ce7a728c2ceee6249361c23be1d812c212",
+        "f580402bb5f5bfaad2e745205c88815870897bab82e3aecbab078f9b647e6bf5"
+      ],
+      "queryHash": "1980465cef784b9854030f29065a11149fd76e29b25c3290c9d70fdaf685a5af",
+      "samples": 16,
+      "resident": {
+        "fields": 128,
+        "heads": 128,
+        "pages": 2904,
+        "buffers": 3160
+      },
+      "counts": {
+        "fields": 16,
+        "heads": 16,
+        "records": 121
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 5,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 5,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 13,
+            "singletons": 12,
+            "splits": 0,
+            "merges": 1
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 1,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 7741,
+      "initialRss": 42815488,
+      "peakRss": 56717312,
+      "update_ms_step": 0.0631,
+      "replay_ms": 0.2096,
+      "why_us_p50": 137.8,
+      "why_us_p95": 343.5,
+      "latest_ns": 67.3096,
+      "updateMsPerStep": [
+        0.1058374999999998,
+        0.05886250000000004,
+        0.06652500000000039,
+        0.06307500000000132,
+        0.058812500000000156
+      ],
+      "replayMs": [
+        0.2805000000000035,
+        0.16440000000000055,
+        0.24269999999999925,
+        0.2096000000000089,
+        0.14949999999998909
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 64,
+      "layout": "flat",
+      "trace": [
+        "b53b47dc9f61f91592cac921e6e43580c8fcbadbc92d2c9771d04d527fff9910",
+        "04e3a50f54de469601173f071f441daaecdce2c32a73d57074a36657570408d9",
+        "6bbfbbf525440315963b2cb9c54629f336959a63d6c6e930ca80c523c09660be",
+        "49a5f22010defac3debab778af4522dc060880d51bb9d5c1da9e7746657d41f2",
+        "23171ba66ec01b413610c64574be31f2fa600debac64cc7e4f3c422ae7d752ac",
+        "f83ef87e5e6d232aa6e22cd36190d6dc0a5f5968544f8545bf237427e609c0b7",
+        "42a5cd987369073a0f77675b3f0b3159749e6ec60b1055d04ea7ec09134546b2",
+        "94afec707cff5e69672af6a5320cb4207e3ef1e711ce9c5c8327e1686974c324"
+      ],
+      "queryHash": "6a3663c7dbad79b93894b86c4533a612c9872f988f51f92637264088feb3e992",
+      "samples": 128,
+      "resident": {
+        "fields": 16384,
+        "heads": 0,
+        "pages": 655360,
+        "buffers": 671744
+      },
+      "counts": {
+        "fields": 4096,
+        "heads": 0,
+        "records": 32768
+      },
+      "transitions": [],
+      "serialized": 676298,
+      "initialRss": 42803200,
+      "peakRss": 91017216,
+      "update_ms_step": 1.4813,
+      "replay_ms": 3.2709,
+      "why_us_p50": 287.9,
+      "why_us_p95": 517.2,
+      "latest_ns": 31.1737,
+      "updateMsPerStep": [
+        1.7902000000000022,
+        1.3278249999999971,
+        1.4812500000000028,
+        1.4152624999999972,
+        1.6891999999999996
+      ],
+      "replayMs": [
+        3.598099999999988,
+        3.27090000000004,
+        3.358100000000036,
+        3.205699999999979,
+        3.06129999999996
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 64,
+      "layout": "shared",
+      "trace": [
+        "b53b47dc9f61f91592cac921e6e43580c8fcbadbc92d2c9771d04d527fff9910",
+        "04e3a50f54de469601173f071f441daaecdce2c32a73d57074a36657570408d9",
+        "6bbfbbf525440315963b2cb9c54629f336959a63d6c6e930ca80c523c09660be",
+        "49a5f22010defac3debab778af4522dc060880d51bb9d5c1da9e7746657d41f2",
+        "23171ba66ec01b413610c64574be31f2fa600debac64cc7e4f3c422ae7d752ac",
+        "f83ef87e5e6d232aa6e22cd36190d6dc0a5f5968544f8545bf237427e609c0b7",
+        "42a5cd987369073a0f77675b3f0b3159749e6ec60b1055d04ea7ec09134546b2",
+        "94afec707cff5e69672af6a5320cb4207e3ef1e711ce9c5c8327e1686974c324"
+      ],
+      "queryHash": "6a3663c7dbad79b93894b86c4533a612c9872f988f51f92637264088feb3e992",
+      "samples": 128,
+      "resident": {
+        "fields": 16384,
+        "heads": 16384,
+        "pages": 11760,
+        "buffers": 44528
+      },
+      "counts": {
+        "fields": 4096,
+        "heads": 4096,
+        "records": 490
+      },
+      "transitions": [],
+      "serialized": 49166,
+      "initialRss": 43106304,
+      "peakRss": 90542080,
+      "update_ms_step": 1.3854,
+      "replay_ms": 6.6663,
+      "why_us_p50": 281.8,
+      "why_us_p95": 508.7,
+      "latest_ns": 32.3608,
+      "updateMsPerStep": [
+        2.023225,
+        1.385425000000005,
+        1.782899999999998,
+        1.207349999999991,
+        1.180525000000003
+      ],
+      "replayMs": [
+        7.044700000000006,
+        6.666300000000035,
+        7.443599999999947,
+        4.311099999999897,
+        3.808300000000031
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 64,
+      "layout": "hilbert",
+      "trace": [
+        "b53b47dc9f61f91592cac921e6e43580c8fcbadbc92d2c9771d04d527fff9910",
+        "04e3a50f54de469601173f071f441daaecdce2c32a73d57074a36657570408d9",
+        "6bbfbbf525440315963b2cb9c54629f336959a63d6c6e930ca80c523c09660be",
+        "49a5f22010defac3debab778af4522dc060880d51bb9d5c1da9e7746657d41f2",
+        "23171ba66ec01b413610c64574be31f2fa600debac64cc7e4f3c422ae7d752ac",
+        "f83ef87e5e6d232aa6e22cd36190d6dc0a5f5968544f8545bf237427e609c0b7",
+        "42a5cd987369073a0f77675b3f0b3159749e6ec60b1055d04ea7ec09134546b2",
+        "94afec707cff5e69672af6a5320cb4207e3ef1e711ce9c5c8327e1686974c324"
+      ],
+      "queryHash": "6a3663c7dbad79b93894b86c4533a612c9872f988f51f92637264088feb3e992",
+      "samples": 128,
+      "resident": {
+        "fields": 32768,
+        "heads": 32768,
+        "pages": 11760,
+        "buffers": 77296
+      },
+      "counts": {
+        "fields": 4096,
+        "heads": 4096,
+        "records": 490
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 1365,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 1365,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4090,
+            "singletons": 4088,
+            "splits": 0,
+            "merges": 2
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 2,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4096,
+            "singletons": 4096,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 81935,
+      "initialRss": 42852352,
+      "peakRss": 92217344,
+      "update_ms_step": 2.1122,
+      "replay_ms": 5.3848,
+      "why_us_p50": 293.3,
+      "why_us_p95": 526.5,
+      "latest_ns": 61.7218,
+      "updateMsPerStep": [
+        2.654912500000002,
+        2.1122000000000014,
+        1.659674999999993,
+        2.2422249999999906,
+        1.5814874999999944
+      ],
+      "replayMs": [
+        8.407200000000017,
+        5.384799999999984,
+        7.532100000000014,
+        4.933700000000044,
+        3.925200000000018
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 256,
+      "layout": "flat",
+      "trace": [
+        "a767c1537ccc68a2ff1a0769cc2fa8d38b14222e91d0cb39b7f96b16d27595ee",
+        "3115f33c0f22b14067e889c7ac7669db9b6ec0d69eeb7567d0a9d36d32bd31fc",
+        "881db31eeda84327d3835782c1c09c5ae641e8eb7f6d9d8baf53b68aa26b5169",
+        "3ed735c136d00850d5c80e68d02af4e5d841f4c481c627c5afb795a478a95412",
+        "67280d00ae188d06539e74878a761f5d06273d2f14609e437220ceb5680a9e35",
+        "60a82239673b8b9ccca24923e712cf4409cdb6b3af45230a850fc9117ddf942e",
+        "fff4daf4390a98bd117e7848aba40ade1434c676662cbb519ddfbb0877dbd5e4",
+        "997a1cc6e3af5cb3272036a28ea0f2962f0fb6a00a9c81c78aa5d9275ac2c9d1"
+      ],
+      "queryHash": "087f5f5652fd53c76440de0bac677c40dfb63756d9444941b19cdc76c41ac6ae",
+      "samples": 128,
+      "resident": {
+        "fields": 262144,
+        "heads": 0,
+        "pages": 10485760,
+        "buffers": 10747904
+      },
+      "counts": {
+        "fields": 65536,
+        "heads": 0,
+        "records": 524288
+      },
+      "transitions": [],
+      "serialized": 10752465,
+      "initialRss": 42930176,
+      "peakRss": 158679040,
+      "update_ms_step": 14.4814,
+      "replay_ms": 51.4019,
+      "why_us_p50": 320,
+      "why_us_p95": 540.5,
+      "latest_ns": 31.8451,
+      "updateMsPerStep": [
+        14.481412500000005,
+        14.460825,
+        14.492887499999995,
+        14.378500000000003,
+        14.694162500000004
+      ],
+      "replayMs": [
+        50.83409999999992,
+        50.76379999999995,
+        51.43949999999995,
+        51.49849999999992,
+        51.40190000000007
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 256,
+      "layout": "shared",
+      "trace": [
+        "a767c1537ccc68a2ff1a0769cc2fa8d38b14222e91d0cb39b7f96b16d27595ee",
+        "3115f33c0f22b14067e889c7ac7669db9b6ec0d69eeb7567d0a9d36d32bd31fc",
+        "881db31eeda84327d3835782c1c09c5ae641e8eb7f6d9d8baf53b68aa26b5169",
+        "3ed735c136d00850d5c80e68d02af4e5d841f4c481c627c5afb795a478a95412",
+        "67280d00ae188d06539e74878a761f5d06273d2f14609e437220ceb5680a9e35",
+        "60a82239673b8b9ccca24923e712cf4409cdb6b3af45230a850fc9117ddf942e",
+        "fff4daf4390a98bd117e7848aba40ade1434c676662cbb519ddfbb0877dbd5e4",
+        "997a1cc6e3af5cb3272036a28ea0f2962f0fb6a00a9c81c78aa5d9275ac2c9d1"
+      ],
+      "queryHash": "087f5f5652fd53c76440de0bac677c40dfb63756d9444941b19cdc76c41ac6ae",
+      "samples": 128,
+      "resident": {
+        "fields": 262144,
+        "heads": 262144,
+        "pages": 11760,
+        "buffers": 536048
+      },
+      "counts": {
+        "fields": 65536,
+        "heads": 65536,
+        "records": 490
+      },
+      "transitions": [],
+      "serialized": 540693,
+      "initialRss": 43032576,
+      "peakRss": 153452544,
+      "update_ms_step": 17.1073,
+      "replay_ms": 65.9293,
+      "why_us_p50": 316.4,
+      "why_us_p95": 547.1,
+      "latest_ns": 29.9225,
+      "updateMsPerStep": [
+        18.181675,
+        16.965037500000008,
+        19.836450000000013,
+        17.107349999999997,
+        16.961925000000008
+      ],
+      "replayMs": [
+        66.00540000000001,
+        65.92930000000001,
+        68.29060000000004,
+        65.40189999999984,
+        65.28830000000016
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 256,
+      "layout": "hilbert",
+      "trace": [
+        "a767c1537ccc68a2ff1a0769cc2fa8d38b14222e91d0cb39b7f96b16d27595ee",
+        "3115f33c0f22b14067e889c7ac7669db9b6ec0d69eeb7567d0a9d36d32bd31fc",
+        "881db31eeda84327d3835782c1c09c5ae641e8eb7f6d9d8baf53b68aa26b5169",
+        "3ed735c136d00850d5c80e68d02af4e5d841f4c481c627c5afb795a478a95412",
+        "67280d00ae188d06539e74878a761f5d06273d2f14609e437220ceb5680a9e35",
+        "60a82239673b8b9ccca24923e712cf4409cdb6b3af45230a850fc9117ddf942e",
+        "fff4daf4390a98bd117e7848aba40ade1434c676662cbb519ddfbb0877dbd5e4",
+        "997a1cc6e3af5cb3272036a28ea0f2962f0fb6a00a9c81c78aa5d9275ac2c9d1"
+      ],
+      "queryHash": "087f5f5652fd53c76440de0bac677c40dfb63756d9444941b19cdc76c41ac6ae",
+      "samples": 128,
+      "resident": {
+        "fields": 524288,
+        "heads": 524288,
+        "pages": 11760,
+        "buffers": 1060336
+      },
+      "counts": {
+        "fields": 65536,
+        "heads": 65536,
+        "records": 490
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 21845,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 21845,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65530,
+            "singletons": 65528,
+            "splits": 0,
+            "merges": 2
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 2,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 65536,
+            "singletons": 65536,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 1064982,
+      "initialRss": 42921984,
+      "peakRss": 158289920,
+      "update_ms_step": 21.0703,
+      "replay_ms": 67.1543,
+      "why_us_p50": 331.9,
+      "why_us_p95": 567,
+      "latest_ns": 70.9869,
+      "updateMsPerStep": [
+        22.0801625,
+        21.070262500000013,
+        20.812900000000013,
+        23.426924999999983,
+        20.916862500000036
+      ],
+      "replayMs": [
+        69.21579999999994,
+        66.71479999999997,
+        67.64959999999996,
+        67.15430000000015,
+        67.02070000000003
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 512,
+      "layout": "flat",
+      "trace": [
+        "4429c28db150f3947cc88df413283edc87c98e9e7ff9cce90d78d07c6d0f847e",
+        "4d54f18882d804693274e1ce24f2f7bd0020ceb0c6fd15c45bc3360f0419fa26",
+        "e098af656552453ebcd4a50929a733940d8a068b9b37f2b8621c6bb55d47a3d9",
+        "fe0670ac90efaa5fa5688140edf9af067a11f0a89218833f5b49855212412ddf",
+        "46d4e63a4ef3d549977bfb6a2d000c5d425e3a9b2f21f1809ba2d08a07734494",
+        "0dd2a810ccd5f8f09aaae31f04585b1304fc87294b18617f14df761cbb5fa13e",
+        "a5ddabf43def2d2abdbfb2613a4001a87063f0c74932a17fed79eef6db77070c",
+        "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49"
+      ],
+      "queryHash": "afa4e4dc41cfd3a323b11697bf48179817909076fd5d901d34ae33972fec4ccd",
+      "samples": 128,
+      "resident": {
+        "fields": 1048576,
+        "heads": 0,
+        "pages": 41943040,
+        "buffers": 42991616
+      },
+      "counts": {
+        "fields": 262144,
+        "heads": 0,
+        "records": 2097152
+      },
+      "transitions": [],
+      "serialized": 42996209,
+      "initialRss": 42983424,
+      "peakRss": 322560000,
+      "update_ms_step": 68.8796,
+      "replay_ms": 246.9786,
+      "why_us_p50": 333.8,
+      "why_us_p95": 661.5,
+      "latest_ns": 42.8497,
+      "updateMsPerStep": [
+        68.87956249999999,
+        65.691325,
+        74.57217500000002,
+        69.46261249999998,
+        67.34763750000002
+      ],
+      "replayMs": [
+        240.1414000000002,
+        257.34119999999984,
+        261.43389999999954,
+        244.0612000000001,
+        246.97860000000037
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 512,
+      "layout": "shared",
+      "trace": [
+        "4429c28db150f3947cc88df413283edc87c98e9e7ff9cce90d78d07c6d0f847e",
+        "4d54f18882d804693274e1ce24f2f7bd0020ceb0c6fd15c45bc3360f0419fa26",
+        "e098af656552453ebcd4a50929a733940d8a068b9b37f2b8621c6bb55d47a3d9",
+        "fe0670ac90efaa5fa5688140edf9af067a11f0a89218833f5b49855212412ddf",
+        "46d4e63a4ef3d549977bfb6a2d000c5d425e3a9b2f21f1809ba2d08a07734494",
+        "0dd2a810ccd5f8f09aaae31f04585b1304fc87294b18617f14df761cbb5fa13e",
+        "a5ddabf43def2d2abdbfb2613a4001a87063f0c74932a17fed79eef6db77070c",
+        "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49"
+      ],
+      "queryHash": "afa4e4dc41cfd3a323b11697bf48179817909076fd5d901d34ae33972fec4ccd",
+      "samples": 128,
+      "resident": {
+        "fields": 1048576,
+        "heads": 1048576,
+        "pages": 11760,
+        "buffers": 2108912
+      },
+      "counts": {
+        "fields": 262144,
+        "heads": 262144,
+        "records": 490
+      },
+      "transitions": [],
+      "serialized": 2113581,
+      "initialRss": 42893312,
+      "peakRss": 279183360,
+      "update_ms_step": 72.9387,
+      "replay_ms": 297.0003,
+      "why_us_p50": 318.7,
+      "why_us_p95": 623.3,
+      "latest_ns": 47.2839,
+      "updateMsPerStep": [
+        71.54116249999998,
+        71.23624999999998,
+        73.01783749999998,
+        73.02499999999998,
+        72.93870000000004
+      ],
+      "replayMs": [
+        294.7198000000001,
+        297.84829999999965,
+        298.8166999999994,
+        294.29089999999997,
+        297.0002999999997
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 512,
+      "layout": "hilbert",
+      "trace": [
+        "4429c28db150f3947cc88df413283edc87c98e9e7ff9cce90d78d07c6d0f847e",
+        "4d54f18882d804693274e1ce24f2f7bd0020ceb0c6fd15c45bc3360f0419fa26",
+        "e098af656552453ebcd4a50929a733940d8a068b9b37f2b8621c6bb55d47a3d9",
+        "fe0670ac90efaa5fa5688140edf9af067a11f0a89218833f5b49855212412ddf",
+        "46d4e63a4ef3d549977bfb6a2d000c5d425e3a9b2f21f1809ba2d08a07734494",
+        "0dd2a810ccd5f8f09aaae31f04585b1304fc87294b18617f14df761cbb5fa13e",
+        "a5ddabf43def2d2abdbfb2613a4001a87063f0c74932a17fed79eef6db77070c",
+        "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49"
+      ],
+      "queryHash": "afa4e4dc41cfd3a323b11697bf48179817909076fd5d901d34ae33972fec4ccd",
+      "samples": 128,
+      "resident": {
+        "fields": 2097152,
+        "heads": 2097152,
+        "pages": 11760,
+        "buffers": 4206064
+      },
+      "counts": {
+        "fields": 262144,
+        "heads": 262144,
+        "records": 490
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 87381,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 87381,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262138,
+            "singletons": 262136,
+            "splits": 0,
+            "merges": 2
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 2,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 262144,
+            "singletons": 262144,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 4210736,
+      "initialRss": 43167744,
+      "peakRss": 215244800,
+      "update_ms_step": 97.3719,
+      "replay_ms": 309.8052,
+      "why_us_p50": 341.3,
+      "why_us_p95": 672.6,
+      "latest_ns": 110.3333,
+      "updateMsPerStep": [
+        93.52325000000002,
+        96.984375,
+        97.37193750000006,
+        100.78239999999994,
+        97.87246249999998
+      ],
+      "replayMs": [
+        296.0635000000002,
+        318.5703999999996,
+        309.8052000000007,
+        308.84850000000006,
+        312.2458999999999
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 4,
+      "layout": "flat",
+      "trace": [
+        "0e66ed94952a2d092201945f7f39cd0dfea1e2bb44e0912d4c28cf7e0b05485e",
+        "0692af684b06465901388caf99fed029d2c749108c26c8b2665425340956b18a",
+        "4639e8e8e679e4b037eb171f9635b780f188d6d031c99536d3bd7a32c6095eb5",
+        "0afbb89076e2d14d993a933d15d963de953f2d7fa575dddd0c217fb6c6b350d4",
+        "5ef5e585224b721d315f0f9a88d2c3a33098c2ec1fa70dfad8f60b6e8c8ed00a",
+        "5f3e1704f9dc23b57cf989448b6b3925e1b3a151225312ee2d7fe1f7a521a993",
+        "ff5438219d75f6aef102e84015a571a75c18eefcddb52c643132ad56ef79f449",
+        "be0e8c1acd57425deb97c478c39b43ee8ed2dd7782e2d638e7939a2a89c105a6"
+      ],
+      "queryHash": "11848c47e8ccbcf2ca67549eac539a69ac212ec6cdac49adec59fab3b2bba012",
+      "samples": 16,
+      "resident": {
+        "fields": 64,
+        "heads": 0,
+        "pages": 2560,
+        "buffers": 2624
+      },
+      "counts": {
+        "fields": 16,
+        "heads": 0,
+        "records": 128
+      },
+      "transitions": [],
+      "serialized": 7117,
+      "initialRss": 43114496,
+      "peakRss": 56815616,
+      "update_ms_step": 0.0449,
+      "replay_ms": 0.127,
+      "why_us_p50": 135,
+      "why_us_p95": 293.7,
+      "latest_ns": 47.7295,
+      "updateMsPerStep": [
+        0.06168749999999967,
+        0.04491250000000058,
+        0.040325000000001054,
+        0.05591249999999981,
+        0.03671250000000015
+      ],
+      "replayMs": [
+        0.2353000000000094,
+        0.12699999999999534,
+        0.13339999999999463,
+        0.11849999999999739,
+        0.11469999999999914
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 4,
+      "layout": "shared",
+      "trace": [
+        "0e66ed94952a2d092201945f7f39cd0dfea1e2bb44e0912d4c28cf7e0b05485e",
+        "0692af684b06465901388caf99fed029d2c749108c26c8b2665425340956b18a",
+        "4639e8e8e679e4b037eb171f9635b780f188d6d031c99536d3bd7a32c6095eb5",
+        "0afbb89076e2d14d993a933d15d963de953f2d7fa575dddd0c217fb6c6b350d4",
+        "5ef5e585224b721d315f0f9a88d2c3a33098c2ec1fa70dfad8f60b6e8c8ed00a",
+        "5f3e1704f9dc23b57cf989448b6b3925e1b3a151225312ee2d7fe1f7a521a993",
+        "ff5438219d75f6aef102e84015a571a75c18eefcddb52c643132ad56ef79f449",
+        "be0e8c1acd57425deb97c478c39b43ee8ed2dd7782e2d638e7939a2a89c105a6"
+      ],
+      "queryHash": "11848c47e8ccbcf2ca67549eac539a69ac212ec6cdac49adec59fab3b2bba012",
+      "samples": 16,
+      "resident": {
+        "fields": 64,
+        "heads": 64,
+        "pages": 2904,
+        "buffers": 3032
+      },
+      "counts": {
+        "fields": 16,
+        "heads": 16,
+        "records": 121
+      },
+      "transitions": [],
+      "serialized": 7609,
+      "initialRss": 42856448,
+      "peakRss": 57352192,
+      "update_ms_step": 0.0531,
+      "replay_ms": 0.1632,
+      "why_us_p50": 135.9,
+      "why_us_p95": 320,
+      "latest_ns": 51.3672,
+      "updateMsPerStep": [
+        0.0855125000000001,
+        0.05313750000000006,
+        0.044124999999999304,
+        0.06031250000000021,
+        0.03741250000000029
+      ],
+      "replayMs": [
+        0.27429999999999666,
+        0.16319999999998913,
+        0.1828000000000003,
+        0.1488999999999976,
+        0.11939999999999884
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 4,
+      "layout": "hilbert",
+      "trace": [
+        "0e66ed94952a2d092201945f7f39cd0dfea1e2bb44e0912d4c28cf7e0b05485e",
+        "0692af684b06465901388caf99fed029d2c749108c26c8b2665425340956b18a",
+        "4639e8e8e679e4b037eb171f9635b780f188d6d031c99536d3bd7a32c6095eb5",
+        "0afbb89076e2d14d993a933d15d963de953f2d7fa575dddd0c217fb6c6b350d4",
+        "5ef5e585224b721d315f0f9a88d2c3a33098c2ec1fa70dfad8f60b6e8c8ed00a",
+        "5f3e1704f9dc23b57cf989448b6b3925e1b3a151225312ee2d7fe1f7a521a993",
+        "ff5438219d75f6aef102e84015a571a75c18eefcddb52c643132ad56ef79f449",
+        "be0e8c1acd57425deb97c478c39b43ee8ed2dd7782e2d638e7939a2a89c105a6"
+      ],
+      "queryHash": "11848c47e8ccbcf2ca67549eac539a69ac212ec6cdac49adec59fab3b2bba012",
+      "samples": 16,
+      "resident": {
+        "fields": 128,
+        "heads": 128,
+        "pages": 2904,
+        "buffers": 3160
+      },
+      "counts": {
+        "fields": 16,
+        "heads": 16,
+        "records": 121
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 5,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 5,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 13,
+            "singletons": 12,
+            "splits": 0,
+            "merges": 1
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 1,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 16,
+            "singletons": 16,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 7740,
+      "initialRss": 42967040,
+      "peakRss": 56582144,
+      "update_ms_step": 0.0695,
+      "replay_ms": 0.1799,
+      "why_us_p50": 139.9,
+      "why_us_p95": 330.9,
+      "latest_ns": 66.7236,
+      "updateMsPerStep": [
+        0.08967499999999973,
+        0.07177500000000059,
+        0.05027500000000096,
+        0.06948749999999926,
+        0.046162500000001216
+      ],
+      "replayMs": [
+        0.2913000000000068,
+        0.1798999999999893,
+        0.19310000000000116,
+        0.14059999999999206,
+        0.125
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 64,
+      "layout": "flat",
+      "trace": [
+        "8c748751969588072dab3a2629c90d8f8e85fd51aae3a2c4bd2c187d514553c2",
+        "c90f95a0ff588dc63e253a8edf60fd1f2f3992682561975379d1c36841a98e96",
+        "641f5ae8feff07153aa1bba920312e116c2ee6160300e558310361b61f05054b",
+        "d6f9ed301477a9209577a9ed75dcda499ad77128b9b0c9adb7969cb8777d6f33",
+        "ce80fcfa24ba6809f6d5218c624d68e155962e41862c9b511d124d5a93b2e324",
+        "0f5929537a8c0ea1641aa0cf4bb4247ce83b18213cf7c420bde900356fc0d901",
+        "faa8640f990a8f31db430ec981059d497a1d7536f1ead1b2ed059d713f11c427",
+        "1e63621d4fedc5ed0dd1705380445ec84d489634a833db1ad14f8152c1e75677"
+      ],
+      "queryHash": "7e0e30a6835fd5aa2cb4a7339174c4e212520346165d8aa22b1d39b1a2044d32",
+      "samples": 128,
+      "resident": {
+        "fields": 16384,
+        "heads": 0,
+        "pages": 655360,
+        "buffers": 671744
+      },
+      "counts": {
+        "fields": 4096,
+        "heads": 0,
+        "records": 32768
+      },
+      "transitions": [],
+      "serialized": 676297,
+      "initialRss": 42905600,
+      "peakRss": 61214720,
+      "update_ms_step": 0.5376,
+      "replay_ms": 3.0884,
+      "why_us_p50": 16,
+      "why_us_p95": 33.5,
+      "latest_ns": 31.2286,
+      "updateMsPerStep": [
+        0.8907000000000007,
+        0.5240749999999998,
+        0.5376499999999993,
+        0.6152125000000019,
+        0.5279999999999987
+      ],
+      "replayMs": [
+        3.4257999999999953,
+        3.029299999999992,
+        3.245900000000006,
+        3.0552999999999884,
+        3.088400000000007
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 64,
+      "layout": "shared",
+      "trace": [
+        "8c748751969588072dab3a2629c90d8f8e85fd51aae3a2c4bd2c187d514553c2",
+        "c90f95a0ff588dc63e253a8edf60fd1f2f3992682561975379d1c36841a98e96",
+        "641f5ae8feff07153aa1bba920312e116c2ee6160300e558310361b61f05054b",
+        "d6f9ed301477a9209577a9ed75dcda499ad77128b9b0c9adb7969cb8777d6f33",
+        "ce80fcfa24ba6809f6d5218c624d68e155962e41862c9b511d124d5a93b2e324",
+        "0f5929537a8c0ea1641aa0cf4bb4247ce83b18213cf7c420bde900356fc0d901",
+        "faa8640f990a8f31db430ec981059d497a1d7536f1ead1b2ed059d713f11c427",
+        "1e63621d4fedc5ed0dd1705380445ec84d489634a833db1ad14f8152c1e75677"
+      ],
+      "queryHash": "7e0e30a6835fd5aa2cb4a7339174c4e212520346165d8aa22b1d39b1a2044d32",
+      "samples": 128,
+      "resident": {
+        "fields": 16384,
+        "heads": 16384,
+        "pages": 5208,
+        "buffers": 37976
+      },
+      "counts": {
+        "fields": 4096,
+        "heads": 4096,
+        "records": 217
+      },
+      "transitions": [],
+      "serialized": 42607,
+      "initialRss": 42934272,
+      "peakRss": 61370368,
+      "update_ms_step": 0.6577,
+      "replay_ms": 5.2146,
+      "why_us_p50": 16.3,
+      "why_us_p95": 35.4,
+      "latest_ns": 34.4666,
+      "updateMsPerStep": [
+        0.6576749999999993,
+        0.6332999999999984,
+        0.6478874999999995,
+        0.6829125000000005,
+        0.6798624999999987
+      ],
+      "replayMs": [
+        7.543899999999994,
+        5.21459999999999,
+        7.493600000000015,
+        4.406700000000001,
+        3.872899999999987
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 64,
+      "layout": "hilbert",
+      "trace": [
+        "8c748751969588072dab3a2629c90d8f8e85fd51aae3a2c4bd2c187d514553c2",
+        "c90f95a0ff588dc63e253a8edf60fd1f2f3992682561975379d1c36841a98e96",
+        "641f5ae8feff07153aa1bba920312e116c2ee6160300e558310361b61f05054b",
+        "d6f9ed301477a9209577a9ed75dcda499ad77128b9b0c9adb7969cb8777d6f33",
+        "ce80fcfa24ba6809f6d5218c624d68e155962e41862c9b511d124d5a93b2e324",
+        "0f5929537a8c0ea1641aa0cf4bb4247ce83b18213cf7c420bde900356fc0d901",
+        "faa8640f990a8f31db430ec981059d497a1d7536f1ead1b2ed059d713f11c427",
+        "1e63621d4fedc5ed0dd1705380445ec84d489634a833db1ad14f8152c1e75677"
+      ],
+      "queryHash": "7e0e30a6835fd5aa2cb4a7339174c4e212520346165d8aa22b1d39b1a2044d32",
+      "samples": 128,
+      "resident": {
+        "fields": 8,
+        "heads": 14048,
+        "pages": 5208,
+        "buffers": 19264
+      },
+      "counts": {
+        "fields": 1,
+        "heads": 1756,
+        "records": 217
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 985,
+            "singletons": 732,
+            "splits": 328,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 985,
+            "singletons": 732,
+            "splits": 328,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1300,
+            "singletons": 976,
+            "splits": 181,
+            "merges": 76
+          },
+          "heads": {
+            "leaves": 1528,
+            "singletons": 1184,
+            "splits": 181,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 985,
+            "singletons": 732,
+            "splits": 76,
+            "merges": 181
+          },
+          "heads": {
+            "leaves": 1756,
+            "singletons": 1392,
+            "splits": 76,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 328
+          },
+          "heads": {
+            "leaves": 1756,
+            "singletons": 1392,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 5,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 1756,
+            "singletons": 1392,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 1756,
+            "singletons": 1392,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 1756,
+            "singletons": 1392,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 5
+          },
+          "heads": {
+            "leaves": 1756,
+            "singletons": 1392,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 23893,
+      "initialRss": 42942464,
+      "peakRss": 65187840,
+      "update_ms_step": 1.0919,
+      "replay_ms": 5.2492,
+      "why_us_p50": 16,
+      "why_us_p95": 39.4,
+      "latest_ns": 53.064,
+      "updateMsPerStep": [
+        1.137575,
+        1.0272000000000006,
+        1.0367750000000022,
+        1.116500000000002,
+        1.091912500000003
+      ],
+      "replayMs": [
+        7.459299999999999,
+        5.249200000000002,
+        7.32589999999999,
+        4.815700000000021,
+        4.146199999999993
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 256,
+      "layout": "flat",
+      "trace": [
+        "e724ca048ea54f3147c63b4f04219a3e85c81a42604b841c2f92e8d45639604a",
+        "6d07d33a70b8ae5ef6d659341ef1974834213fc9ba802cfd2d30ec6a6959d0e0",
+        "c457856e23e599ef3672037591f3c0947ee11fa297c3fb151c68ed746eb3385c",
+        "313fa943cc02cdd9a2db6168b3bce558f99151bcae87d880d1e0555427c36d01",
+        "a570a3c78a0864be77558c686fb8cf60654a15785de49cd08bf9192f67b07b43",
+        "cc88bacaca6c5c137849c5573a05f763d88029962be53b6e3c4e595e1e4b7eea",
+        "91829a4eb53a8abe85ecd0cffbe01995f970b9793fe6b871b70613cdd8b40d5d",
+        "fff8ffe12b2a88c17a843177e54ac573a6f598e43e81b7881d964530f1444087"
+      ],
+      "queryHash": "1c1f0b5e1ce8a04bb77f6eb1715b78663ed79bbaa40d8e6b95950812ee5ba561",
+      "samples": 128,
+      "resident": {
+        "fields": 262144,
+        "heads": 0,
+        "pages": 10485760,
+        "buffers": 10747904
+      },
+      "counts": {
+        "fields": 65536,
+        "heads": 0,
+        "records": 524288
+      },
+      "transitions": [],
+      "serialized": 10752464,
+      "initialRss": 42971136,
+      "peakRss": 95936512,
+      "update_ms_step": 8.2314,
+      "replay_ms": 48.4765,
+      "why_us_p50": 16.5,
+      "why_us_p95": 30.7,
+      "latest_ns": 33.6945,
+      "updateMsPerStep": [
+        8.519937500000005,
+        8.197125,
+        8.165237500000003,
+        8.2719125,
+        8.231425000000002
+      ],
+      "replayMs": [
+        48.7328,
+        48.558299999999974,
+        48.325000000000045,
+        48.47649999999999,
+        47.904199999999946
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 256,
+      "layout": "shared",
+      "trace": [
+        "e724ca048ea54f3147c63b4f04219a3e85c81a42604b841c2f92e8d45639604a",
+        "6d07d33a70b8ae5ef6d659341ef1974834213fc9ba802cfd2d30ec6a6959d0e0",
+        "c457856e23e599ef3672037591f3c0947ee11fa297c3fb151c68ed746eb3385c",
+        "313fa943cc02cdd9a2db6168b3bce558f99151bcae87d880d1e0555427c36d01",
+        "a570a3c78a0864be77558c686fb8cf60654a15785de49cd08bf9192f67b07b43",
+        "cc88bacaca6c5c137849c5573a05f763d88029962be53b6e3c4e595e1e4b7eea",
+        "91829a4eb53a8abe85ecd0cffbe01995f970b9793fe6b871b70613cdd8b40d5d",
+        "fff8ffe12b2a88c17a843177e54ac573a6f598e43e81b7881d964530f1444087"
+      ],
+      "queryHash": "1c1f0b5e1ce8a04bb77f6eb1715b78663ed79bbaa40d8e6b95950812ee5ba561",
+      "samples": 128,
+      "resident": {
+        "fields": 262144,
+        "heads": 262144,
+        "pages": 5208,
+        "buffers": 529496
+      },
+      "counts": {
+        "fields": 65536,
+        "heads": 65536,
+        "records": 217
+      },
+      "transitions": [],
+      "serialized": 534134,
+      "initialRss": 42913792,
+      "peakRss": 94572544,
+      "update_ms_step": 10.9883,
+      "replay_ms": 66.7279,
+      "why_us_p50": 15.4,
+      "why_us_p95": 37.4,
+      "latest_ns": 34.9884,
+      "updateMsPerStep": [
+        10.839099999999995,
+        11.358699999999999,
+        10.988262500000005,
+        11.168125000000003,
+        10.716949999999997
+      ],
+      "replayMs": [
+        67.2371,
+        76.0353,
+        66.72789999999998,
+        66.38779999999997,
+        59.768100000000004
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 256,
+      "layout": "hilbert",
+      "trace": [
+        "e724ca048ea54f3147c63b4f04219a3e85c81a42604b841c2f92e8d45639604a",
+        "6d07d33a70b8ae5ef6d659341ef1974834213fc9ba802cfd2d30ec6a6959d0e0",
+        "c457856e23e599ef3672037591f3c0947ee11fa297c3fb151c68ed746eb3385c",
+        "313fa943cc02cdd9a2db6168b3bce558f99151bcae87d880d1e0555427c36d01",
+        "a570a3c78a0864be77558c686fb8cf60654a15785de49cd08bf9192f67b07b43",
+        "cc88bacaca6c5c137849c5573a05f763d88029962be53b6e3c4e595e1e4b7eea",
+        "91829a4eb53a8abe85ecd0cffbe01995f970b9793fe6b871b70613cdd8b40d5d",
+        "fff8ffe12b2a88c17a843177e54ac573a6f598e43e81b7881d964530f1444087"
+      ],
+      "queryHash": "1c1f0b5e1ce8a04bb77f6eb1715b78663ed79bbaa40d8e6b95950812ee5ba561",
+      "samples": 128,
+      "resident": {
+        "fields": 8,
+        "heads": 67616,
+        "pages": 5208,
+        "buffers": 72832
+      },
+      "counts": {
+        "fields": 1,
+        "heads": 8452,
+        "records": 217
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 4387,
+            "singletons": 3036,
+            "splits": 1462,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 4387,
+            "singletons": 3036,
+            "splits": 1462,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 5836,
+            "singletons": 4048,
+            "splits": 919,
+            "merges": 436
+          },
+          "heads": {
+            "leaves": 7144,
+            "singletons": 5024,
+            "splits": 919,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 4387,
+            "singletons": 3036,
+            "splits": 436,
+            "merges": 919
+          },
+          "heads": {
+            "leaves": 8452,
+            "singletons": 6000,
+            "splits": 436,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 1462
+          },
+          "heads": {
+            "leaves": 8452,
+            "singletons": 6000,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 5,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 8452,
+            "singletons": 6000,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 8452,
+            "singletons": 6000,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 8452,
+            "singletons": 6000,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 5
+          },
+          "heads": {
+            "leaves": 8452,
+            "singletons": 6000,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 77469,
+      "initialRss": 42946560,
+      "peakRss": 99864576,
+      "update_ms_step": 14.7152,
+      "replay_ms": 64.6601,
+      "why_us_p50": 16.4,
+      "why_us_p95": 33.5,
+      "latest_ns": 67.7124,
+      "updateMsPerStep": [
+        15.463662499999998,
+        14.70975,
+        14.715212500000007,
+        14.716925000000003,
+        14.625599999999991
+      ],
+      "replayMs": [
+        64.6601,
+        64.28020000000004,
+        64.99889999999994,
+        64.5648000000001,
+        65.56270000000018
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 512,
+      "layout": "flat",
+      "trace": [
+        "2aef365d4446381e2160c6201d56bcdd2a6f194f8dd5a34133c726c538cda5a2",
+        "3ecc5db5c221356228909eed7df9beb16f8680e693d10a88f14be70f99150f7d",
+        "fd95a68f1393218b32ea280301b2bb58b64b8db2a396af714d79d7b55798f8fd",
+        "60f2765966ab58fb0c27c86eb31bb5d2606122513c00fd3c0cfde47fe84a1f57",
+        "1cc743201be5abf4de605e52c881741e262d8967ac55f05f499d99671da6feaf",
+        "8d16bc398e749af5135be5896c10cca7ea9c04d77ace4cd5feab40671b50cd54",
+        "e74401d9144411155a829d2c5e02d3288bd736d898075ea6754228f774bdc6df",
+        "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3"
+      ],
+      "queryHash": "dd858cf8be858a6646065d96fe9aa9a096b913c5ac7087768e415a6502cd6ef4",
+      "samples": 128,
+      "resident": {
+        "fields": 1048576,
+        "heads": 0,
+        "pages": 41943040,
+        "buffers": 42991616
+      },
+      "counts": {
+        "fields": 262144,
+        "heads": 0,
+        "records": 2097152
+      },
+      "transitions": [],
+      "serialized": 42996208,
+      "initialRss": 42926080,
+      "peakRss": 245702656,
+      "update_ms_step": 32.3321,
+      "replay_ms": 198.9005,
+      "why_us_p50": 19.9,
+      "why_us_p95": 50.1,
+      "latest_ns": 29.0497,
+      "updateMsPerStep": [
+        33.76614999999998,
+        32.242650000000026,
+        32.332075,
+        32.30672499999997,
+        32.69946249999998
+      ],
+      "replayMs": [
+        197.10109999999986,
+        199.72180000000003,
+        198.9005000000002,
+        197.85240000000022,
+        201.36239999999998
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 512,
+      "layout": "shared",
+      "trace": [
+        "2aef365d4446381e2160c6201d56bcdd2a6f194f8dd5a34133c726c538cda5a2",
+        "3ecc5db5c221356228909eed7df9beb16f8680e693d10a88f14be70f99150f7d",
+        "fd95a68f1393218b32ea280301b2bb58b64b8db2a396af714d79d7b55798f8fd",
+        "60f2765966ab58fb0c27c86eb31bb5d2606122513c00fd3c0cfde47fe84a1f57",
+        "1cc743201be5abf4de605e52c881741e262d8967ac55f05f499d99671da6feaf",
+        "8d16bc398e749af5135be5896c10cca7ea9c04d77ace4cd5feab40671b50cd54",
+        "e74401d9144411155a829d2c5e02d3288bd736d898075ea6754228f774bdc6df",
+        "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3"
+      ],
+      "queryHash": "dd858cf8be858a6646065d96fe9aa9a096b913c5ac7087768e415a6502cd6ef4",
+      "samples": 128,
+      "resident": {
+        "fields": 1048576,
+        "heads": 1048576,
+        "pages": 5208,
+        "buffers": 2102360
+      },
+      "counts": {
+        "fields": 262144,
+        "heads": 262144,
+        "records": 217
+      },
+      "transitions": [],
+      "serialized": 2107022,
+      "initialRss": 42971136,
+      "peakRss": 211107840,
+      "update_ms_step": 39.0097,
+      "replay_ms": 248.2556,
+      "why_us_p50": 19.1,
+      "why_us_p95": 40.7,
+      "latest_ns": 36.142,
+      "updateMsPerStep": [
+        42.97314999999999,
+        38.883287499999994,
+        38.93142499999999,
+        39.009675000000016,
+        41.2783
+      ],
+      "replayMs": [
+        248.25559999999996,
+        241.19650000000001,
+        244.47850000000017,
+        251.4148,
+        258.41240000000016
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 512,
+      "layout": "hilbert",
+      "trace": [
+        "2aef365d4446381e2160c6201d56bcdd2a6f194f8dd5a34133c726c538cda5a2",
+        "3ecc5db5c221356228909eed7df9beb16f8680e693d10a88f14be70f99150f7d",
+        "fd95a68f1393218b32ea280301b2bb58b64b8db2a396af714d79d7b55798f8fd",
+        "60f2765966ab58fb0c27c86eb31bb5d2606122513c00fd3c0cfde47fe84a1f57",
+        "1cc743201be5abf4de605e52c881741e262d8967ac55f05f499d99671da6feaf",
+        "8d16bc398e749af5135be5896c10cca7ea9c04d77ace4cd5feab40671b50cd54",
+        "e74401d9144411155a829d2c5e02d3288bd736d898075ea6754228f774bdc6df",
+        "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3"
+      ],
+      "queryHash": "dd858cf8be858a6646065d96fe9aa9a096b913c5ac7087768e415a6502cd6ef4",
+      "samples": 128,
+      "resident": {
+        "fields": 8,
+        "heads": 140480,
+        "pages": 5208,
+        "buffers": 145696
+      },
+      "counts": {
+        "fields": 1,
+        "heads": 17560,
+        "records": 217
+      },
+      "transitions": [
+        {
+          "fields": {
+            "leaves": 8968,
+            "singletons": 6108,
+            "splits": 2989,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 8968,
+            "singletons": 6108,
+            "splits": 2989,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 11944,
+            "singletons": 8144,
+            "splits": 1928,
+            "merges": 936
+          },
+          "heads": {
+            "leaves": 14752,
+            "singletons": 10144,
+            "splits": 1928,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 8968,
+            "singletons": 6108,
+            "splits": 936,
+            "merges": 1928
+          },
+          "heads": {
+            "leaves": 17560,
+            "singletons": 12144,
+            "splits": 936,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 2989
+          },
+          "heads": {
+            "leaves": 17560,
+            "singletons": 12144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 5,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 17560,
+            "singletons": 12144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 17560,
+            "singletons": 12144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 16,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 0
+          },
+          "heads": {
+            "leaves": 17560,
+            "singletons": 12144,
+            "splits": 0,
+            "merges": 0
+          }
+        },
+        {
+          "fields": {
+            "leaves": 1,
+            "singletons": 0,
+            "splits": 0,
+            "merges": 5
+          },
+          "heads": {
+            "leaves": 17560,
+            "singletons": 12144,
+            "splits": 0,
+            "merges": 0
+          }
+        }
+      ],
+      "serialized": 150357,
+      "initialRss": 42885120,
+      "peakRss": 204664832,
+      "update_ms_step": 57.3418,
+      "replay_ms": 263.8079,
+      "why_us_p50": 20.4,
+      "why_us_p95": 45.9,
+      "latest_ns": 62.2559,
+      "updateMsPerStep": [
+        57.3418375,
+        54.95455000000001,
+        54.5578625,
+        58.48729999999995,
+        57.36593749999997
+      ],
+      "replayMs": [
+        255.11889999999994,
+        245.91539999999986,
+        263.8078999999998,
+        264.0203999999999,
+        266.96200000000044
+      ]
+    }
+  ],
+  "revision": "10a64d5a435a01468eba1580b0daf74166c025e9",
+  "date": "2026-12-15"
+}

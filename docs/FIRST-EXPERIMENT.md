@@ -104,4 +104,9 @@ A visible pattern alone is not success. The first experiment must reveal what th
 
 ## Scientific boundary
 
+The [measured comparison](../experiments/layouts/README.md) tests one dense
+log, one shared graph and a Hilbert-ordered representation of the graph and
+paired fields. It uses dense unit-site scratch arrays for computation. Adaptive
+numerical resolution and the production choice remain separate questions.
+
 Passing demonstrates an inspectable information-gated process with transport, conservation, and lineage. It does not establish geological validity, large-scale performance, or a relation to real crystal epitaxy.
