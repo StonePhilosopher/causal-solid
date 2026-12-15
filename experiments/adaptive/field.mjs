@@ -37,8 +37,10 @@ function corrections({side,donors}) {
 // A patch owns one post-reaction pair. Descend only into intervals with
 // nonzero boundary corrections. Equal siblings immediately merge on output.
 export function applyPatches(model,tree,decisions) {
-  const {patches,reverse}=decisions,edits=corrections(decisions),stack=[]
-  let used=0,cursor=0
+  const {patches,reverse}=decisions,edits=corrections(decisions)
+  // Keep appendLeaf on the same Uint32Array representation as pack().
+  // Feeding it JS arrays too can slow subsequent dense packing in V8.
+  let stack=new Uint32Array(patches.length*2),used=0,cursor=0
   function emit(start,span,a,b) {
     if (cursor<edits.length && edits[cursor].index<start+span) {
       if (span>1) {
@@ -50,6 +52,11 @@ export function applyPatches(model,tree,decisions) {
       b+=edits[cursor++].delta
     }
     if (a<0 || a>65535 || b<0 || b>65535) throw Error('stock out of bounds')
+    if (used===stack.length) {
+      const bigger=new Uint32Array(Math.min(2*stack.length,2*model.side**2))
+      bigger.set(stack)
+      stack=bigger
+    }
     used=appendLeaf(stack,used,start,span,pair(a,b))
   }
   for (let k=0;k<patches.length;k++) {
@@ -57,7 +64,6 @@ export function applyPatches(model,tree,decisions) {
     emit(start,w*w,solid(word)+delta,broth(word)-delta)
   }
   assert.equal(cursor,edits.length)
-  stack.length=used
-  const next=Uint32Array.from(stack),area=model.side**2
+  const next=used===stack.length ? stack : stack.slice(0,used),area=model.side**2
   return {next,changedSites:edits.length,...balance(model,count(tree,area),count(next,area))}
 }
