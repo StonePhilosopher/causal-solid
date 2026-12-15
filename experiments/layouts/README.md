@@ -51,7 +51,7 @@ Each row covers the same eight steps of its workload. Saved bytes include both f
 
 A Hilbert interval denotes a square of unit patches. Its start is aligned to its area, a power of four. A leaf stores quantities per unit site. Multiplication by area recovers total stock. During packing four equally sized siblings with the same value become their parent. Any differing child keeps the necessary subdivisions. An address query finds the containing interval by binary search. A shared ID always resolves with the queried intrinsic coordinate and that coordinate's physical neighbors.
 
-The storage is adaptive. All layouts evaluate the equations on the same full grid, then repack the resident state after each step. This isolates storage and reconstruction costs. It gives no speedup from skipping the interior of a large patch. The comparison also cannot isolate the effect of Hilbert order alone from quadtree compression.
+In this comparison all layouts evaluate the equations on the same full grid, then repack the resident state after each step. This isolates storage and reconstruction costs. The comparison cannot isolate the effect of Hilbert order alone from quadtree compression. The [follow-up experiment](../adaptive/README.md) evaluates reactions and transport directly on uniform patches.
 
 ## What gets replayed
 

@@ -45,6 +45,9 @@ export function verify(model) {
     assert.deepEqual(trace(grid),prior.trace,'previous flat-log trace changed')
     assert.equal(queries,prior.queryHash,'previous lineage answers changed')
   }
+  if (import.meta.main) {
+    console.table({grid:grid.bytes(),tree:tree.bytes(),adaptive:adaptive.bytes()})
+  }
   const denseReactions=n*steps.length,reactions=steps.reduce((sum,s)=>sum+s.reactions,0)
   return {profile,side,steps,denseReactions,reactions,skipped:denseReactions-reactions,
     trace:trace(grid),fieldHash:digest(grid.field()),queryHash:queries,samples:ids.length,
@@ -54,6 +57,12 @@ export function verify(model) {
 if (import.meta.main) {
   const [profile='blocks',side='64']=process.argv.slice(2)
   const r=verify(program(Number(side),profile))
+  const data=JSON.parse(readFileSync(new URL('./measurements.json',import.meta.url)))
+  const recorded=data.results.find(row=>row.profile===profile && row.side===r.side)
+  if (recorded) {
+    for (const key of Object.keys(r)) assert.deepEqual(r[key],recorded[key],key)
+    console.log('Work counts, commitments and sampled answers match the published run.')
+  }
   console.table(r.steps)
   console.log(r.skipped,'of',r.denseReactions,'reaction evaluations skipped')
   console.log('Strict replay verified through',r.trace.at(-1))

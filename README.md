@@ -22,9 +22,10 @@ The governing image is a lock and key:
 
 This repository begins as a design and experiment space. It does not yet claim a production geometry kernel, a physically validated mineral-growth engine, or a new mathematical theory.
 
-The conserved 2-D keyed-plane experiment now includes dissolution and regrowth
-and a [three-layout comparison](experiments/layouts/README.md) against the plain
-grid. All fixtures use invented rules. The production representation remains open.
+The conserved 2-D keyed-plane experiment now includes dissolution and regrowth,
+a [three-layout comparison](experiments/layouts/README.md) against the plain
+grid, and [adaptive computation on uniform patches](experiments/adaptive/README.md).
+All fixtures use invented rules. The production representation remains open.
 
 ## Project boundaries
 
@@ -47,6 +48,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Interior donor, competing requests and two kinds of ancestry](experiments/interior-donor/README.md)
 - [Complete dissolution, missing history and regrowth](experiments/regrowth/README.md)
 - [Measured storage, replay and ancestry queries](experiments/layouts/README.md)
+- [Computing a uniform patch once while preserving individual histories](experiments/adaptive/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

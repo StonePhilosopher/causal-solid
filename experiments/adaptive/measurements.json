@@ -1,0 +1,2192 @@
+{
+  "runtime": "v24.15.0",
+  "platform": "win32",
+  "arch": "x64",
+  "methods": [
+    "grid",
+    "tree",
+    "adaptive"
+  ],
+  "orders": [
+    "012",
+    "210",
+    "120",
+    "021",
+    "201",
+    "102"
+  ],
+  "results": [
+    {
+      "profile": "blocks",
+      "side": 4,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 13,
+          "historyLeaves": 16
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 13,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        }
+      ],
+      "denseReactions": 128,
+      "reactions": 128,
+      "skipped": 0,
+      "trace": [
+        "0e66ed94952a2d092201945f7f39cd0dfea1e2bb44e0912d4c28cf7e0b05485e",
+        "0692af684b06465901388caf99fed029d2c749108c26c8b2665425340956b18a",
+        "4639e8e8e679e4b037eb171f9635b780f188d6d031c99536d3bd7a32c6095eb5",
+        "0afbb89076e2d14d993a933d15d963de953f2d7fa575dddd0c217fb6c6b350d4",
+        "5ef5e585224b721d315f0f9a88d2c3a33098c2ec1fa70dfad8f60b6e8c8ed00a",
+        "5f3e1704f9dc23b57cf989448b6b3925e1b3a151225312ee2d7fe1f7a521a993",
+        "ff5438219d75f6aef102e84015a571a75c18eefcddb52c643132ad56ef79f449",
+        "be0e8c1acd57425deb97c478c39b43ee8ed2dd7782e2d638e7939a2a89c105a6"
+      ],
+      "fieldHash": "70a0fa9908fac74d056d1d215ca6ac82a524828574ceb15c621b63e595490d5e",
+      "queryHash": "11848c47e8ccbcf2ca67549eac539a69ac212ec6cdac49adec59fab3b2bba012",
+      "samples": 16,
+      "checkedPreviousFlatLog": true,
+      "loops": 32,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            0.0050433593750000005,
+            0.010180078124999992,
+            0.005577343750000074,
+            0.0030121093750000716,
+            0.0038761718750000007,
+            0.015091015624999926
+          ],
+          "medianMsPerStep": 0.0053103515625000375
+        },
+        "tree": {
+          "msPerStep": [
+            0.0061984375000000425,
+            0.01594296875000001,
+            0.005889453124999999,
+            0.01105507812499995,
+            0.005925390625000082,
+            0.004560546875000071
+          ],
+          "medianMsPerStep": 0.006061914062500062
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.004944531249999939,
+            0.004458593750000017,
+            0.008818359374999973,
+            0.016289453124999964,
+            0.006101171874999922,
+            0.012219140625000069
+          ],
+          "medianMsPerStep": 0.007459765624999948
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            0.01826953124999997,
+            0.016847656250000065,
+            0.021147265625000022,
+            0.018563671875000076,
+            0.018673828124999847,
+            0.015985156249999966
+          ],
+          "medianMsPerStep": 0.018416601562500023
+        },
+        "tree": {
+          "msPerStep": [
+            0.029798437499999997,
+            0.022446484374999964,
+            0.03289062500000006,
+            0.02604179687500008,
+            0.02410859374999985,
+            0.023586328124999945
+          ],
+          "medianMsPerStep": 0.025075195312499965
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.023830859374999958,
+            0.024555859374999933,
+            0.02474609375000003,
+            0.023144531250000044,
+            0.036093359375000134,
+            0.022401171875000125
+          ],
+          "medianMsPerStep": 0.024193359374999945
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 64,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 384,
+          "requestedEdges": 192,
+          "donors": 192,
+          "limited": 0,
+          "changedSites": 375,
+          "nextLeaves": 985,
+          "historyLeaves": 985
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 985,
+          "path": "patch",
+          "reactions": 985,
+          "interfaces": 2102,
+          "unitEdges": 2884,
+          "requestedEdges": 186,
+          "donors": 186,
+          "limited": 0,
+          "changedSites": 366,
+          "nextLeaves": 1300,
+          "historyLeaves": 1528
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 1300,
+          "path": "patch",
+          "reactions": 1300,
+          "interfaces": 2736,
+          "unitEdges": 3632,
+          "requestedEdges": 189,
+          "donors": 189,
+          "limited": 0,
+          "changedSites": 372,
+          "nextLeaves": 985,
+          "historyLeaves": 1756
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 985,
+          "path": "patch",
+          "reactions": 985,
+          "interfaces": 2102,
+          "unitEdges": 2884,
+          "requestedEdges": 189,
+          "donors": 189,
+          "limited": 0,
+          "changedSites": 372,
+          "nextLeaves": 1,
+          "historyLeaves": 1756
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 384,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 1756
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 384,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 1756
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 384,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 1756
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 384,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 1756
+        }
+      ],
+      "denseReactions": 32768,
+      "reactions": 3350,
+      "skipped": 29418,
+      "trace": [
+        "8c748751969588072dab3a2629c90d8f8e85fd51aae3a2c4bd2c187d514553c2",
+        "c90f95a0ff588dc63e253a8edf60fd1f2f3992682561975379d1c36841a98e96",
+        "641f5ae8feff07153aa1bba920312e116c2ee6160300e558310361b61f05054b",
+        "d6f9ed301477a9209577a9ed75dcda499ad77128b9b0c9adb7969cb8777d6f33",
+        "ce80fcfa24ba6809f6d5218c624d68e155962e41862c9b511d124d5a93b2e324",
+        "0f5929537a8c0ea1641aa0cf4bb4247ce83b18213cf7c420bde900356fc0d901",
+        "faa8640f990a8f31db430ec981059d497a1d7536f1ead1b2ed059d713f11c427",
+        "1e63621d4fedc5ed0dd1705380445ec84d489634a833db1ad14f8152c1e75677"
+      ],
+      "fieldHash": "7ae03f60dbe9b0cb2ecf1b6ba97641b0a176626aaf7737a587c1d9152f1f0b69",
+      "queryHash": "7e0e30a6835fd5aa2cb4a7339174c4e212520346165d8aa22b1d39b1a2044d32",
+      "samples": 128,
+      "checkedPreviousFlatLog": true,
+      "loops": 4,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            0.24826562499999838,
+            0.2815031250000004,
+            0.25326562500000094,
+            0.26016249999999985,
+            0.2555687500000019,
+            0.2183250000000001
+          ],
+          "medianMsPerStep": 0.2544171875000014
+        },
+        "tree": {
+          "msPerStep": [
+            0.6143093750000013,
+            0.5688874999999989,
+            0.39072812500000254,
+            0.5606031250000001,
+            0.3806500000000028,
+            0.3939531249999959
+          ],
+          "medianMsPerStep": 0.477278124999998
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.21472187499999862,
+            0.25145312500000117,
+            0.24920312500000108,
+            0.2501187500000057,
+            0.25337187499999914,
+            0.2825624999999974
+          ],
+          "medianMsPerStep": 0.25078593750000344
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            0.8482625000000006,
+            0.6789187499999976,
+            0.6813281250000003,
+            0.8359875000000017,
+            0.832306250000002,
+            0.6941093750000036
+          ],
+          "medianMsPerStep": 0.7632078125000028
+        },
+        "tree": {
+          "msPerStep": [
+            0.9890625000000028,
+            1.1422750000000015,
+            1.1081593749999996,
+            0.9870218749999999,
+            0.969615625000003,
+            1.0827781249999973
+          ],
+          "medianMsPerStep": 1.0359203125
+        },
+        "adaptive": {
+          "msPerStep": [
+            1.0524500000000003,
+            0.8677187499999981,
+            0.9490124999999985,
+            0.9321687499999989,
+            0.9179375000000007,
+            0.8892874999999947
+          ],
+          "medianMsPerStep": 0.9250531249999998
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 256,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 1536,
+          "requestedEdges": 768,
+          "donors": 768,
+          "limited": 0,
+          "changedSites": 1527,
+          "nextLeaves": 4387,
+          "historyLeaves": 4387
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 4387,
+          "path": "patch",
+          "reactions": 4387,
+          "interfaces": 9470,
+          "unitEdges": 17572,
+          "requestedEdges": 762,
+          "donors": 762,
+          "limited": 0,
+          "changedSites": 1518,
+          "nextLeaves": 5836,
+          "historyLeaves": 7144
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 5836,
+          "path": "patch",
+          "reactions": 5836,
+          "interfaces": 12536,
+          "unitEdges": 22576,
+          "requestedEdges": 765,
+          "donors": 765,
+          "limited": 0,
+          "changedSites": 1524,
+          "nextLeaves": 4387,
+          "historyLeaves": 8452
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 4387,
+          "path": "patch",
+          "reactions": 4387,
+          "interfaces": 9470,
+          "unitEdges": 17572,
+          "requestedEdges": 765,
+          "donors": 765,
+          "limited": 0,
+          "changedSites": 1524,
+          "nextLeaves": 1,
+          "historyLeaves": 8452
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 1536,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 8452
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 1536,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 8452
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 1536,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 8452
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 1536,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 8452
+        }
+      ],
+      "denseReactions": 524288,
+      "reactions": 14690,
+      "skipped": 509598,
+      "trace": [
+        "e724ca048ea54f3147c63b4f04219a3e85c81a42604b841c2f92e8d45639604a",
+        "6d07d33a70b8ae5ef6d659341ef1974834213fc9ba802cfd2d30ec6a6959d0e0",
+        "c457856e23e599ef3672037591f3c0947ee11fa297c3fb151c68ed746eb3385c",
+        "313fa943cc02cdd9a2db6168b3bce558f99151bcae87d880d1e0555427c36d01",
+        "a570a3c78a0864be77558c686fb8cf60654a15785de49cd08bf9192f67b07b43",
+        "cc88bacaca6c5c137849c5573a05f763d88029962be53b6e3c4e595e1e4b7eea",
+        "91829a4eb53a8abe85ecd0cffbe01995f970b9793fe6b871b70613cdd8b40d5d",
+        "fff8ffe12b2a88c17a843177e54ac573a6f598e43e81b7881d964530f1444087"
+      ],
+      "fieldHash": "e1e460e437342c2dec772b91570ffec730feb13dc20591d13970bf7c25974236",
+      "queryHash": "1c1f0b5e1ce8a04bb77f6eb1715b78663ed79bbaa40d8e6b95950812ee5ba561",
+      "samples": 128,
+      "checkedPreviousFlatLog": true,
+      "loops": 1,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            5.42341250000004,
+            3.693125000000009,
+            3.7039874999999824,
+            5.492849999999976,
+            3.618949999999984,
+            3.574587500000007
+          ],
+          "medianMsPerStep": 3.6985562499999958
+        },
+        "tree": {
+          "msPerStep": [
+            5.576812500000017,
+            7.235749999999996,
+            5.5197,
+            5.506699999999967,
+            5.548699999999997,
+            7.075199999999995
+          ],
+          "medianMsPerStep": 5.562756250000007
+        },
+        "adaptive": {
+          "msPerStep": [
+            1.2956874999999854,
+            1.2344249999999874,
+            0.8774500000000103,
+            1.069012500000042,
+            0.9910749999999666,
+            1.1337125000000015
+          ],
+          "medianMsPerStep": 1.1013625000000218
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            12.424449999999979,
+            10.376700000000028,
+            10.710837500000025,
+            12.023199999999974,
+            11.126062500000046,
+            10.733212500000036
+          ],
+          "medianMsPerStep": 10.929637500000041
+        },
+        "tree": {
+          "msPerStep": [
+            14.405737499999987,
+            15.979150000000004,
+            17.231299999999976,
+            14.56902500000001,
+            14.414600000000064,
+            16.10711249999997
+          ],
+          "medianMsPerStep": 15.274087500000007
+        },
+        "adaptive": {
+          "msPerStep": [
+            11.293225000000007,
+            11.364162499999964,
+            11.471812499999999,
+            11.499750000000006,
+            11.402975000000026,
+            11.775424999999927
+          ],
+          "medianMsPerStep": 11.437393750000012
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 512,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 3072,
+          "requestedEdges": 1536,
+          "donors": 1536,
+          "limited": 0,
+          "changedSites": 3063,
+          "nextLeaves": 8968,
+          "historyLeaves": 8968
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 8968,
+          "path": "patch",
+          "reactions": 8968,
+          "interfaces": 19394,
+          "unitEdges": 41252,
+          "requestedEdges": 1530,
+          "donors": 1530,
+          "limited": 0,
+          "changedSites": 3054,
+          "nextLeaves": 11944,
+          "historyLeaves": 14752
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 11944,
+          "path": "patch",
+          "reactions": 11944,
+          "interfaces": 25756,
+          "unitEdges": 53296,
+          "requestedEdges": 1533,
+          "donors": 1533,
+          "limited": 0,
+          "changedSites": 3060,
+          "nextLeaves": 8968,
+          "historyLeaves": 17560
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 8968,
+          "path": "patch",
+          "reactions": 8968,
+          "interfaces": 19394,
+          "unitEdges": 41252,
+          "requestedEdges": 1533,
+          "donors": 1533,
+          "limited": 0,
+          "changedSites": 3060,
+          "nextLeaves": 1,
+          "historyLeaves": 17560
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 3072,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 17560
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 3072,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 17560
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 3072,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 16,
+          "historyLeaves": 17560
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 16,
+          "path": "patch",
+          "reactions": 16,
+          "interfaces": 24,
+          "unitEdges": 3072,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 17560
+        }
+      ],
+      "denseReactions": 2097152,
+      "reactions": 29960,
+      "skipped": 2067192,
+      "trace": [
+        "2aef365d4446381e2160c6201d56bcdd2a6f194f8dd5a34133c726c538cda5a2",
+        "3ecc5db5c221356228909eed7df9beb16f8680e693d10a88f14be70f99150f7d",
+        "fd95a68f1393218b32ea280301b2bb58b64b8db2a396af714d79d7b55798f8fd",
+        "60f2765966ab58fb0c27c86eb31bb5d2606122513c00fd3c0cfde47fe84a1f57",
+        "1cc743201be5abf4de605e52c881741e262d8967ac55f05f499d99671da6feaf",
+        "8d16bc398e749af5135be5896c10cca7ea9c04d77ace4cd5feab40671b50cd54",
+        "e74401d9144411155a829d2c5e02d3288bd736d898075ea6754228f774bdc6df",
+        "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3"
+      ],
+      "fieldHash": "50fafe2be960d083f03d9f3e532058883017c7d16b8fb8fcbcfe6732a4e73155",
+      "queryHash": "dd858cf8be858a6646065d96fe9aa9a096b913c5ac7087768e415a6502cd6ef4",
+      "samples": 128,
+      "checkedPreviousFlatLog": true,
+      "loops": 1,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            18.210912500000177,
+            14.703937500000166,
+            14.330037500000117,
+            18.383100000000013,
+            14.888975000000073,
+            14.730362499999956
+          ],
+          "medianMsPerStep": 14.809668750000014
+        },
+        "tree": {
+          "msPerStep": [
+            22.492949999999837,
+            25.611612499999865,
+            21.587487499999952,
+            22.384925000000067,
+            22.531425000000127,
+            26.187212499999987
+          ],
+          "medianMsPerStep": 22.512187499999982
+        },
+        "adaptive": {
+          "msPerStep": [
+            1.6320000000000618,
+            1.918762499999957,
+            1.685312500000009,
+            1.9353874999999334,
+            1.6813374999999269,
+            1.9265125000001717
+          ],
+          "medianMsPerStep": 1.802037499999983
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            44.60568750000016,
+            43.929187500000126,
+            43.91731249999998,
+            46.772887500000024,
+            45.03926249999995,
+            43.16484999999989
+          ],
+          "medianMsPerStep": 44.26743750000014
+        },
+        "tree": {
+          "msPerStep": [
+            57.90696249999996,
+            61.97585000000004,
+            59.89172499999995,
+            58.145512499999995,
+            58.16277500000001,
+            61.26134999999999
+          ],
+          "medianMsPerStep": 59.02724999999998
+        },
+        "adaptive": {
+          "msPerStep": [
+            44.10692500000005,
+            44.55134999999996,
+            44.62981250000007,
+            44.21306249999998,
+            44.20922500000006,
+            44.46068749999995
+          ],
+          "medianMsPerStep": 44.336874999999964
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 4,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 13,
+          "historyLeaves": 16
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 13,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        }
+      ],
+      "denseReactions": 128,
+      "reactions": 128,
+      "skipped": 0,
+      "trace": [
+        "e511ef968beb019e119d6266c7a86ad47b3c37c0dcff9f2141998feaed7e8c99",
+        "71140e17c2ede1287b22902ba0e8e401b2c10f8e7d9aebc527d03537852b06d3",
+        "f1a9a626979e9e423395a61ad9d2285f5917c1edd0dc9170a1793e27d16f1983",
+        "e8536f81ed83d31046a74ab498686fdcb77ab891c180b6b64ee1a8415f04f8c5",
+        "9aedd6fbb67137030c8b4bfa7699d1237ba3430332eb5303dbf25ac2b0cb6db4",
+        "6d3c83aaca773607e2204bb3f492f1d7f9ac1500147dedc25093565f877b82a9",
+        "1992df5c87bd7bbbc844b290e1be28ce7a728c2ceee6249361c23be1d812c212",
+        "f580402bb5f5bfaad2e745205c88815870897bab82e3aecbab078f9b647e6bf5"
+      ],
+      "fieldHash": "70a0fa9908fac74d056d1d215ca6ac82a524828574ceb15c621b63e595490d5e",
+      "queryHash": "1980465cef784b9854030f29065a11149fd76e29b25c3290c9d70fdaf685a5af",
+      "samples": 16,
+      "checkedPreviousFlatLog": true,
+      "loops": 32,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            0.0036441406249991815,
+            0.008458984374996703,
+            0.009098828124990632,
+            0.008904687499992292,
+            0.003500781249996976,
+            0.00783359375000714
+          ],
+          "medianMsPerStep": 0.008146289062501921
+        },
+        "tree": {
+          "msPerStep": [
+            0.005528515624988017,
+            0.015276562500005753,
+            0.00620351562500332,
+            0.005521093749990769,
+            0.005343359375004297,
+            0.017202734375004525
+          ],
+          "medianMsPerStep": 0.0058660156249956685
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.005248828124990723,
+            0.004730468750011596,
+            0.010865234375003752,
+            0.009411328124997453,
+            0.005071093750004252,
+            0.005972265625004525
+          ],
+          "medianMsPerStep": 0.005610546874997624
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            0.01633945312499918,
+            0.015926171874994566,
+            0.018407031250006867,
+            0.01603906249999909,
+            0.01697148437500573,
+            0.01601757812500182
+          ],
+          "medianMsPerStep": 0.016189257812499136
+        },
+        "tree": {
+          "msPerStep": [
+            0.02421367187500323,
+            0.020784375000005184,
+            0.025973828125003706,
+            0.020028124999996066,
+            0.0217601562499965,
+            0.021979687499992906
+          ],
+          "medianMsPerStep": 0.021869921874994702
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.021177734375001478,
+            0.02263828124999634,
+            0.021430859375001887,
+            0.02016640624999866,
+            0.0257000000000005,
+            0.019666015624991928
+          ],
+          "medianMsPerStep": 0.021304296875001683
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 64,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4090,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 4090,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        }
+      ],
+      "denseReactions": 32768,
+      "reactions": 32768,
+      "skipped": 0,
+      "trace": [
+        "b53b47dc9f61f91592cac921e6e43580c8fcbadbc92d2c9771d04d527fff9910",
+        "04e3a50f54de469601173f071f441daaecdce2c32a73d57074a36657570408d9",
+        "6bbfbbf525440315963b2cb9c54629f336959a63d6c6e930ca80c523c09660be",
+        "49a5f22010defac3debab778af4522dc060880d51bb9d5c1da9e7746657d41f2",
+        "23171ba66ec01b413610c64574be31f2fa600debac64cc7e4f3c422ae7d752ac",
+        "f83ef87e5e6d232aa6e22cd36190d6dc0a5f5968544f8545bf237427e609c0b7",
+        "42a5cd987369073a0f77675b3f0b3159749e6ec60b1055d04ea7ec09134546b2",
+        "94afec707cff5e69672af6a5320cb4207e3ef1e711ce9c5c8327e1686974c324"
+      ],
+      "fieldHash": "e75fb38771f9bb71b4035bc2a9382b01d21602ebbac669b1279b16c4be1b760b",
+      "queryHash": "6a3663c7dbad79b93894b86c4533a612c9872f988f51f92637264088feb3e992",
+      "samples": 128,
+      "checkedPreviousFlatLog": true,
+      "loops": 4,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            0.9946156249999376,
+            0.6917531249999911,
+            0.7314187499999889,
+            0.8871031249999533,
+            0.9261656249999533,
+            1.0519718750000493
+          ],
+          "medianMsPerStep": 0.9066343749999533
+        },
+        "tree": {
+          "msPerStep": [
+            1.0634937500000206,
+            1.0876812500000597,
+            0.7988406250000253,
+            0.8556999999999562,
+            0.8149843749999945,
+            0.9835812499999292
+          ],
+          "medianMsPerStep": 0.9196406249999427
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.7854375000000573,
+            1.26400000000001,
+            1.1560312500000691,
+            1.072828125000001,
+            0.9085531250000258,
+            0.8222156250000126
+          ],
+          "medianMsPerStep": 0.9906906250000134
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            1.2564062500000546,
+            1.1593000000000302,
+            1.1446968749999087,
+            1.3789593750000222,
+            1.3351499999999987,
+            1.360571875000005
+          ],
+          "medianMsPerStep": 1.2957781250000266
+        },
+        "tree": {
+          "msPerStep": [
+            1.6746406249999382,
+            1.639850000000024,
+            1.6639406250000093,
+            1.465540625000017,
+            1.4233156249999865,
+            1.6955031249999593
+          ],
+          "medianMsPerStep": 1.6518953125000166
+        },
+        "adaptive": {
+          "msPerStep": [
+            1.420193749999953,
+            1.6942125000000487,
+            1.6947124999999232,
+            1.6371781249999913,
+            1.698290625000027,
+            1.4057749999999487
+          ],
+          "medianMsPerStep": 1.66569531250002
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 256,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65530,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 65530,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        }
+      ],
+      "denseReactions": 524288,
+      "reactions": 524288,
+      "skipped": 0,
+      "trace": [
+        "a767c1537ccc68a2ff1a0769cc2fa8d38b14222e91d0cb39b7f96b16d27595ee",
+        "3115f33c0f22b14067e889c7ac7669db9b6ec0d69eeb7567d0a9d36d32bd31fc",
+        "881db31eeda84327d3835782c1c09c5ae641e8eb7f6d9d8baf53b68aa26b5169",
+        "3ed735c136d00850d5c80e68d02af4e5d841f4c481c627c5afb795a478a95412",
+        "67280d00ae188d06539e74878a761f5d06273d2f14609e437220ceb5680a9e35",
+        "60a82239673b8b9ccca24923e712cf4409cdb6b3af45230a850fc9117ddf942e",
+        "fff4daf4390a98bd117e7848aba40ade1434c676662cbb519ddfbb0877dbd5e4",
+        "997a1cc6e3af5cb3272036a28ea0f2962f0fb6a00a9c81c78aa5d9275ac2c9d1"
+      ],
+      "fieldHash": "151ab0ee7eef2d31453b241cdfa3e69a9d72d4793421c90cad9f73ce3f7ebdc4",
+      "queryHash": "087f5f5652fd53c76440de0bac677c40dfb63756d9444941b19cdc76c41ac6ae",
+      "samples": 128,
+      "checkedPreviousFlatLog": true,
+      "loops": 1,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            13.644412500000271,
+            10.90039999999999,
+            10.78992500000004,
+            14.25038749999976,
+            13.503200000000106,
+            13.516624999999749
+          ],
+          "medianMsPerStep": 13.509912499999928
+        },
+        "tree": {
+          "msPerStep": [
+            15.479499999999916,
+            15.352374999999938,
+            12.905087499999809,
+            12.632862500000101,
+            12.711424999999963,
+            15.664275000000089
+          ],
+          "medianMsPerStep": 14.128731249999873
+        },
+        "adaptive": {
+          "msPerStep": [
+            12.991375000000062,
+            15.705837499999689,
+            15.19820000000027,
+            15.054875000000266,
+            12.656774999999925,
+            12.997962500000085
+          ],
+          "medianMsPerStep": 14.026418750000175
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            20.42871249999962,
+            17.66537500000004,
+            17.6410249999999,
+            20.576412499999606,
+            19.877199999999903,
+            20.600000000000364
+          ],
+          "medianMsPerStep": 20.15295624999976
+        },
+        "tree": {
+          "msPerStep": [
+            24.328912500000115,
+            24.609449999999924,
+            24.357074999999895,
+            22.348587499999667,
+            22.071287499999926,
+            24.614087500000096
+          ],
+          "medianMsPerStep": 24.342993750000005
+        },
+        "adaptive": {
+          "msPerStep": [
+            22.053887499999746,
+            25.148725000000013,
+            24.538300000000163,
+            24.68991249999999,
+            24.231062500000007,
+            22.17534999999998
+          ],
+          "medianMsPerStep": 24.384681250000085
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 512,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262138,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 262138,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        }
+      ],
+      "denseReactions": 2097152,
+      "reactions": 2097152,
+      "skipped": 0,
+      "trace": [
+        "4429c28db150f3947cc88df413283edc87c98e9e7ff9cce90d78d07c6d0f847e",
+        "4d54f18882d804693274e1ce24f2f7bd0020ceb0c6fd15c45bc3360f0419fa26",
+        "e098af656552453ebcd4a50929a733940d8a068b9b37f2b8621c6bb55d47a3d9",
+        "fe0670ac90efaa5fa5688140edf9af067a11f0a89218833f5b49855212412ddf",
+        "46d4e63a4ef3d549977bfb6a2d000c5d425e3a9b2f21f1809ba2d08a07734494",
+        "0dd2a810ccd5f8f09aaae31f04585b1304fc87294b18617f14df761cbb5fa13e",
+        "a5ddabf43def2d2abdbfb2613a4001a87063f0c74932a17fed79eef6db77070c",
+        "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49"
+      ],
+      "fieldHash": "9483db778b28de6bb99a10278d45710738f51e39793067f8084b04530246a8c6",
+      "queryHash": "afa4e4dc41cfd3a323b11697bf48179817909076fd5d901d34ae33972fec4ccd",
+      "samples": 128,
+      "checkedPreviousFlatLog": true,
+      "loops": 1,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            50.26881250000042,
+            45.448662499999955,
+            44.98326249999991,
+            50.445850000000064,
+            48.269874999999956,
+            48.2425874999999
+          ],
+          "medianMsPerStep": 48.25623124999993
+        },
+        "tree": {
+          "msPerStep": [
+            56.14784999999938,
+            56.17431249999936,
+            52.4765625,
+            52.355250000000524,
+            52.0403624999999,
+            57.79143750000003
+          ],
+          "medianMsPerStep": 54.31220624999969
+        },
+        "adaptive": {
+          "msPerStep": [
+            52.56262499999957,
+            58.049425000000156,
+            56.42261249999956,
+            59.09094999999979,
+            52.66527500000029,
+            52.7386749999996
+          ],
+          "medianMsPerStep": 54.58064374999958
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            77.14735000000019,
+            71.7035375000005,
+            70.75644999999986,
+            77.41694999999982,
+            75.85729999999967,
+            75.42628749999949
+          ],
+          "medianMsPerStep": 75.64179374999958
+        },
+        "tree": {
+          "msPerStep": [
+            93.23379999999997,
+            93.21812500000033,
+            94.7305750000005,
+            88.91493750000063,
+            88.88128750000033,
+            95.70587500000056
+          ],
+          "medianMsPerStep": 93.22596250000015
+        },
+        "adaptive": {
+          "msPerStep": [
+            88.91659999999956,
+            93.90296250000029,
+            92.19926250000026,
+            92.51350000000002,
+            94.35714999999982,
+            88.56087500000012
+          ],
+          "medianMsPerStep": 92.35638125000014
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 4,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 16,
+          "historyLeaves": 16
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 16,
+          "path": "dense",
+          "reactions": 16,
+          "nextLeaves": 1,
+          "historyLeaves": 16
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 16
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 16
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 16
+        },
+        {
+          "step": 9,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 16
+        }
+      ],
+      "denseReactions": 144,
+      "reactions": 84,
+      "skipped": 60,
+      "trace": [
+        "01d87248c4b0055f610725be7439902d2b78e61aa379332c633f66b5a658118e",
+        "b5386765ce07f9bdc475d08c23374cf77ad1914485b48084697bd33c24ea659a",
+        "6a744509016bada1bcae2edbd865dedf67c3b6fabe6de119a58123160b9b1e47",
+        "608edff4c429795148254741bf610a699e3d8b239a26a3a859048eb5adc4ec92",
+        "ea8bf1bee68f940b6d9de4ba9b869ce51ee71fabba3805825391b005eafe9fe7",
+        "14f344efe3a3149c81724e3bfc5ea757faeb9ed20cc64e9ec73f50280d77ab46",
+        "a557723dcf974254c40b113c91d6e9c47f0a6b609fc68327978ce0de5bd2ccc4",
+        "5a9d876c4ff2da25ed7ccf028a274ae3394b0b911b5bf6198b7c5684eb4c722b",
+        "3fe82d1a22eadbd5b47172248d6c062a8d560ed44008eb6f5693dd77846ee69a"
+      ],
+      "fieldHash": "98f790ee3951f22e0fd44b7c95e258ec05ef746c8852ba98a1516f25f1890980",
+      "queryHash": "fbce126c8678c754ec8a2df368a68cf2811ca1f83e23fb55846da3836aa597d3",
+      "samples": 16,
+      "checkedPreviousFlatLog": false,
+      "loops": 32,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            0.0015173611111044415,
+            0.0017468750000059824,
+            0.0014579861110885555,
+            0.0014958333333399626,
+            0.0017190972222225456,
+            0.0018788194444520439
+          ],
+          "medianMsPerStep": 0.0016182291666634934
+        },
+        "tree": {
+          "msPerStep": [
+            0.002839583333348451,
+            0.003448958333314699,
+            0.0031649305555624275,
+            0.0027097222222083575,
+            0.0031347222222090445,
+            0.004457638888905219
+          ],
+          "medianMsPerStep": 0.0031498263888857358
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.002452777777762094,
+            0.002981597222211955,
+            0.002817013888893093,
+            0.0027034722222146635,
+            0.0024743055555518367,
+            0.002912500000017341
+          ],
+          "medianMsPerStep": 0.0027602430555538782
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            0.01274791666666412,
+            0.015416319444436036,
+            0.015418750000005983,
+            0.014057291666656764,
+            0.0124805555555617,
+            0.018157291666663394
+          ],
+          "medianMsPerStep": 0.0147368055555464
+        },
+        "tree": {
+          "msPerStep": [
+            0.020063888888898873,
+            0.021503819444433248,
+            0.01998368055554541,
+            0.017730208333331474,
+            0.015959027777777617,
+            0.016450000000001335
+          ],
+          "medianMsPerStep": 0.01885694444443844
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.017863888888895316,
+            0.018332986111090577,
+            0.018485416666660766,
+            0.017714236111108523,
+            0.018602083333310777,
+            0.02095000000000861
+          ],
+          "medianMsPerStep": 0.01840920138887567
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 64,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 4096,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 4096,
+          "path": "dense",
+          "reactions": 4096,
+          "nextLeaves": 1,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 4096
+        },
+        {
+          "step": 9,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 4096
+        }
+      ],
+      "denseReactions": 36864,
+      "reactions": 20484,
+      "skipped": 16380,
+      "trace": [
+        "eb85f4a8945c8f352041d95879f7849e02e376ac59716888293a4fc2746746d4",
+        "b1e8cff0759a2a9b147927a8948ba8e7adbfdd197efcb7761859ce5500cd706e",
+        "afbd6f18bd0c84bb33d5fe3cc54c64fae78e817d44d921b47821386b346e4736",
+        "5d628b8246feb0dd0b50af33bfcea8d2340405913db228d891ccfdc45b5c216f",
+        "46f89cde912abcd200f444780a304c14e64a9101497fd06b904b99b005906257",
+        "2123d180096ede3000bd58bed7f1f79be8311fe6140781d058a0cbfbb8228fc2",
+        "09c3c46fd54a0dfdc4ea7d136ea8f906d1c6fc5fbdc4e78b180ff35bb74794b8",
+        "9a65f7f93cc9c3f61df65d0c54e23aac7bb55784109e8c8fe7bc284c59df1f98",
+        "1e4bc7f06b72bcc9e48a83681838a1bd33e8f818b45fe181fdafdc26a6be98e7"
+      ],
+      "fieldHash": "ea6bed229e52e1b8a6b4529a458abc8ad644c1502bd2389b2b99278bf1b22134",
+      "queryHash": "d55715fb730a85dd595abc79a11e06326765077f460aaff83a5ddeb592969203",
+      "samples": 128,
+      "checkedPreviousFlatLog": false,
+      "loops": 4,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            0.27535555555570884,
+            0.1710999999999735,
+            0.13028333333325767,
+            0.27729166666682026,
+            0.13779722222231308,
+            0.19074999999995473
+          ],
+          "medianMsPerStep": 0.18092499999996411
+        },
+        "tree": {
+          "msPerStep": [
+            0.2746138888887799,
+            0.3058527777777474,
+            0.26220000000001975,
+            0.308169444444502,
+            0.25376944444441407,
+            0.3881777777777542
+          ],
+          "medianMsPerStep": 0.2902333333332636
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.14419166666650401,
+            0.2543888888889746,
+            0.15443888888896457,
+            0.20240277777783275,
+            0.14454166666675722,
+            0.17925833333316
+          ],
+          "medianMsPerStep": 0.16684861111106228
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            0.6518361111112527,
+            0.6209861111110513,
+            0.614538888888799,
+            0.6858055555555135,
+            0.570958333333288,
+            0.6360499999999674
+          ],
+          "medianMsPerStep": 0.6285180555555093
+        },
+        "tree": {
+          "msPerStep": [
+            0.8611972222222701,
+            0.8261249999999968,
+            0.9134333333333617,
+            0.8435611111112343,
+            0.8355972222222287,
+            0.979599999999967
+          ],
+          "medianMsPerStep": 0.8523791666667522
+        },
+        "adaptive": {
+          "msPerStep": [
+            0.7825722222221683,
+            0.842480555555489,
+            0.7735361111111464,
+            0.777386111111102,
+            0.8508722222223797,
+            0.8109944444444813
+          ],
+          "medianMsPerStep": 0.7967833333333247
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 256,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 65536,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 65536,
+          "path": "dense",
+          "reactions": 65536,
+          "nextLeaves": 1,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 65536
+        },
+        {
+          "step": 9,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 65536
+        }
+      ],
+      "denseReactions": 589824,
+      "reactions": 327684,
+      "skipped": 262140,
+      "trace": [
+        "b8fb99e68ef36df363d6debbbba9778f4008ab57c3053160521b96eccd6df880",
+        "ac2d02d28dd5bf39d18e69c4c938a733559f7c369a5c3c9af12ad1a3c2ebcb7a",
+        "2a6822242089b61605ac62877f6667ac397ab74147e918c59d69a8d12c3bb80d",
+        "06f9086b45e41b74ed7eb10c0b63e33478fecc90b48680a598ac1eabf4a1aa68",
+        "be9162153ec0edcf863c3de23a345f77141e89e131b14fc8397101d499d7a3f1",
+        "911942962df475fc4f0ec802845d793bb385df91aeef2583e8a243ec869f6a80",
+        "a4bcdeb52c50d437625a197ea0441c11bbbefd955ff0039a2dbcf5557f59e676",
+        "8681c29258576e3b8e5a518d80fb557042ff33d7c92dcf5a3885f95f6bdddf84",
+        "1b9d654c5c65d545473584ccee064f108ba7cc967213ee2101319ac4c2a7262b"
+      ],
+      "fieldHash": "8c4045fe3994fef04a1027f14fbe51103c1191ebb523d23d908ee25ed416b1c0",
+      "queryHash": "a87ae9d8cdd88937bf240139fcbe32ddddfe9aa363ed76bbdbd749ff9e45a406",
+      "samples": 128,
+      "checkedPreviousFlatLog": false,
+      "loops": 1,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            3.9737777777780945,
+            2.199333333333521,
+            2.289033333333565,
+            3.9794111111114034,
+            2.3488666666671634,
+            2.18301111111052
+          ],
+          "medianMsPerStep": 2.318950000000364
+        },
+        "tree": {
+          "msPerStep": [
+            4.09659999999955,
+            4.037922222222227,
+            4.058644444444831,
+            3.9912555555549463,
+            4.1340999999997115,
+            5.363777777778321
+          ],
+          "medianMsPerStep": 4.077622222222191
+        },
+        "adaptive": {
+          "msPerStep": [
+            2.412677777777491,
+            3.813744444444536,
+            2.2769444444444766,
+            2.376955555555469,
+            2.3508666666667626,
+            2.2953000000003763
+          ],
+          "medianMsPerStep": 2.3639111111111157
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            9.745477777778028,
+            9.07078888888888,
+            9.117166666666485,
+            10.532555555555316,
+            9.062855555555466,
+            9.394888888888495
+          ],
+          "medianMsPerStep": 9.25602777777749
+        },
+        "tree": {
+          "msPerStep": [
+            13.587633333333038,
+            13.962755555555406,
+            14.402877777778485,
+            13.527000000000246,
+            13.458588888888901,
+            14.010999999999411
+          ],
+          "medianMsPerStep": 13.775194444444221
+        },
+        "adaptive": {
+          "msPerStep": [
+            12.372911111110524,
+            13.132033333333514,
+            12.317744444444543,
+            13.055044444444421,
+            13.182655555555861,
+            12.461533333333339
+          ],
+          "medianMsPerStep": 12.758288888888881
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 512,
+      "steps": [
+        {
+          "step": 1,
+          "fieldLeaves": 1,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 2,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 3,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 4,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 262144,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 5,
+          "fieldLeaves": 262144,
+          "path": "dense",
+          "reactions": 262144,
+          "nextLeaves": 1,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 6,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 7,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 8,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 262144
+        },
+        {
+          "step": 9,
+          "fieldLeaves": 1,
+          "path": "patch",
+          "reactions": 1,
+          "interfaces": 0,
+          "unitEdges": 0,
+          "requestedEdges": 0,
+          "donors": 0,
+          "limited": 0,
+          "changedSites": 0,
+          "nextLeaves": 1,
+          "historyLeaves": 262144
+        }
+      ],
+      "denseReactions": 2359296,
+      "reactions": 1310724,
+      "skipped": 1048572,
+      "trace": [
+        "a321ffc35a76929fdb3a68c2d039204b399a275a999f5e8033ef6b25aadf997b",
+        "54700f75ae37fa250d618b2eb6c09fc4bce3430ea71ea2207e3fd80dc18e5776",
+        "268f0ef0a3d51dc69ab8eff36cd268dc6f96be323ae9ce06908f86796b531c4c",
+        "6816e79b1edd98675a548aa6c7f614b11325d9030df29f4358e27994e20b1f4f",
+        "dde86a5affe986fe646472555b8c22bce0d176c231612cf640c3aad2f55bfa76",
+        "0d8ab8f9cc97f1cea238b9260c35363eeb9200e3c9b55df8b7973992a46e1102",
+        "eb1bc26606c8095498bc3b5c88bd5e4e050bfa8467180a4ced7b51644a98251c",
+        "70398bad048e5fba2208d1583fa4609c04840910482afe88d9fb0050dc90b855",
+        "85cc4f5b65d417fd60d2ec054776bcc95d68c4d3082e9f91332dd5495e4d8e3b"
+      ],
+      "fieldHash": "cef188a039d8ace71e83f5069ea56dc74932d6380c04c81baa92e6a97e0f5251",
+      "queryHash": "33b7c239b9570cfda82d8c9b71f44fc84a2d2a9a0af13b855b0395c4bc9a34f6",
+      "samples": 128,
+      "checkedPreviousFlatLog": false,
+      "loops": 1,
+      "numerical": {
+        "grid": {
+          "msPerStep": [
+            11.392600000000028,
+            9.351511111111096,
+            9.50192222222217,
+            10.122766666667303,
+            9.48425555555635,
+            9.726755555555833
+          ],
+          "medianMsPerStep": 9.614338888889002
+        },
+        "tree": {
+          "msPerStep": [
+            17.371888888889064,
+            17.34379999999995,
+            17.15975555555552,
+            18.746966666666495,
+            17.07527777777836,
+            19.1949666666656
+          ],
+          "medianMsPerStep": 17.357844444444506
+        },
+        "adaptive": {
+          "msPerStep": [
+            9.48635555555504,
+            11.077655555555895,
+            9.562388888888462,
+            9.689688888887758,
+            9.540744444444297,
+            9.542611111110697
+          ],
+          "medianMsPerStep": 9.55249999999958
+        }
+      },
+      "recorded": {
+        "grid": {
+          "msPerStep": [
+            38.11572222222215,
+            38.03220000000066,
+            37.98158888888914,
+            39.47461111110978,
+            37.70930000000064,
+            38.57079999999971
+          ],
+          "medianMsPerStep": 38.0739611111114
+        },
+        "tree": {
+          "msPerStep": [
+            55.54691111111121,
+            55.84483333333305,
+            56.84889999999965,
+            55.52898888888982,
+            55.520599999998616,
+            57.29288888888873
+          ],
+          "medianMsPerStep": 55.69587222222213
+        },
+        "adaptive": {
+          "msPerStep": [
+            51.022588888889004,
+            52.6867333333333,
+            51.32765555555589,
+            50.77801111111088,
+            51.75481111111165,
+            51.32526666666672
+          ],
+          "medianMsPerStep": 51.32646111111131
+        }
+      }
+    }
+  ]
+}
