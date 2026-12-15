@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { endianness } from 'node:os'
 import { serialize, deserialize } from 'node:v8'
-import { immutable } from '../four-node/plane.mjs'
+import { hash, immutable } from '../four-node/plane.mjs'
 import { address, changes, expand, lookup, pack } from './hilbert.mjs'
 import { WIDTH, apply, broth, digest, initial, plan } from './rules.mjs'
 
@@ -63,7 +63,7 @@ export class Store {
     this.layout=layout
     this.#tree=layout==='hilbert'
     const field=initial(this.model)
-    this.#root=digest('plane/v1',JSON.stringify(this.model),field)
+    this.#root=digest('plane/v1',hash(this.model),field)
     this.#field=this.#encode(field)
     this.#heads=layout==='flat'?null:this.#encode(new Uint32Array(field.length))
     Object.freeze(this)

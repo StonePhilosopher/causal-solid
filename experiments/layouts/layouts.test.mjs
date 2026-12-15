@@ -88,11 +88,11 @@ function compareReference(ref) {
           const expected=original(partial,id,phase), q=why(s,i,phase)
           for (const k of ['status','material','surface_to_substrate','last_material_edit',
             'latest_encounter_event','material_origin_event']) assert.deepEqual(q[k],expected[k],k)
-          const core=({event,from,to,donor_before,donor_after,donor_dA,requested,granted,shortfall})=>
-            ({event,from,to,donor_before,donor_after,donor_dA,requested,granted,shortfall})
+          const core=({event,from,to,donor_before,donor_after,donor_dA,donor_broth_parent,requested,granted,shortfall})=>
+            ({event,from,to,donor_before,donor_after,donor_dA,donor_broth_parent,requested,granted,shortfall})
           assert.deepEqual(q.influence.map(core),expected.influence.map(core))
           for (const k of ['reason','dA','key_fit','inventory_sufficient','drive_permitted',
-            'requested','shortfall','surface_parent','dissolved_before'])
+            'requested','shortfall','surface_parent','broth_parent','dissolved_before'])
             assert.equal(q.history[t-1][k],expected.history[t-1][k],k)
         }
       }
@@ -131,6 +131,13 @@ test('every field, timeline, packet and parent agrees on both spatial patterns a
       assert.deepEqual(Store.load(s.save()).field(),s.field())
     }
   }
+})
+
+test('model and formula key permutations cannot change the canonical commitments',()=>{
+  const reverse=object=>Object.fromEntries(Object.entries(object).reverse())
+  const a=program(8)
+  const b=reverse({...a,formula:reverse(a.formula)})
+  assert.deepEqual(run(a,'flat').headers,run(b,'hilbert',true).headers)
 })
 
 test('invalid history and invalid versions fail before a query can report a false absence',()=>{

@@ -73,6 +73,15 @@ export function why(store,site,phase='solid') {
   }
 
   const evidence=new Map()
+  function brothParent(i,t) {
+    const record=log(i)
+    for (let step=t;step>0;step--) {
+      const off=(step-1)*WIDTH
+      // A net zero exchange still changes the broth's packet ancestry.
+      for (let k=1;k<WIDTH;k+=2) if (record[off+k]) return step
+    }
+    return 0
+  }
   function account(t,from,d) {
     const key=(t*N+from)*4+d
     if (evidence.has(key)) return
@@ -89,7 +98,8 @@ export function why(store,site,phase='solid') {
       competing.push({to:label(neighbor(from,k,side)),requested:r,granted:record[off+3+2*k]})
     }
     evidence.set(key,{event:t+1,from:label(from),to:label(neighbor(from,d,side)),
-      donor_before,donor_dA,donor_after,requested,granted,shortfall:requested-granted,
+      donor_before,donor_dA,donor_after,donor_broth_parent:brothParent(from,t),
+      requested,granted,shortfall:requested-granted,
       competitors:total>donor_after?competing:[]})
   }
   const final=at(site,store.step),word=store.latest(site)
@@ -120,7 +130,8 @@ export function why(store,site,phase='solid') {
         requested:Math.abs(r),granted:Math.abs(g),shortfall:Math.abs(r)-Math.abs(g)})
     }
     const requested=code>=4?drive[t]:0
-    history.push({...headers[t],surface_parent:last_material_edit,previous_encounter:latest_encounter_event,
+    history.push({...headers[t],surface_parent:last_material_edit,broth_parent:brothParent(site,t),
+      previous_encounter:latest_encounter_event,
       surface_class:cls,key_class:t%4,predicate_aligned:aligned,predicate_bypassed:bypass,
       chemistry_compatible:true,inventory_sufficient:available>0,signed_drive:drive[t],
       drive_permitted:code<2?'not_evaluated':code!==2,key_fit:aligned && code>=3,
