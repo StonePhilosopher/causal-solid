@@ -162,6 +162,18 @@ test('irregular patch publication agrees with dense encoding in both directions'
   }
 })
 
+test('transposing alternating stripes changes mapping size and preserves every local decision',()=>{
+  const n=512,m=program(n,'mixed')
+  const sample=i=>i%2?1<<16:1
+  const vertical=Uint32Array.from({length:n*n},(_,i)=>sample(i))
+  const horizontal=Uint32Array.from({length:n*n},(_,i)=>sample(Math.floor(i/n)))
+  const columns=probe(m,1,vertical),rows=probe(m,1,horizontal)
+  assert.deepEqual(columns.words,rows.words)
+  assert.deepEqual(columns.data,rows.data)
+  assert.equal(columns.ids.byteLength+columns.lines.byteLength,n)
+  assert.equal(rows.ids.byteLength+rows.lines.byteLength,3*n)
+})
+
 test('high diversity widens both lookup tables without truncating an ID',()=>{
   for (const [side,ID,Line] of [[16,Uint8Array,Uint8Array],[32,Uint16Array,Uint8Array],
     [256,Uint16Array,Uint8Array],[512,Uint32Array,Uint16Array]]) {

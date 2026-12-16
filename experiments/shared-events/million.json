@@ -1,0 +1,121 @@
+{
+  "profile": "mixed",
+  "side": 1024,
+  "trace": [
+    "ea335b5480d2731032c2ab8386fe19b0ed190534fb660a7bb879bcce9bd25b8d",
+    "3a67b5719092120de1a69f075397bde74da2b64e8229c14fb20911be5a9bd845",
+    "5e4114e62c3a2d12410b394181942b7e0b9d0c39a53642b28e0ad25bfdcf2c94",
+    "4f46b9b3d2a61a855eadf5ffb4db88f885ffda6d048b1c50f43fa0c4424bbebe",
+    "105ccfbdbaff96dc6d72cb101801f1c47641b16122f76b4d609ec3b35b7501f0",
+    "38543c5ee00dfe300fdecbf81e8dc0852ac27e43d837df8837a541545196b266",
+    "a780beb79dcc6034ad9d2a0f4821c7a48df5bed75622e70a35d55f0522449726",
+    "b544d02bc21b8fda9bef94a35b0c2926297c9547a688c3b2cbb584a22e815830",
+    "de4f407ddab0b141252dd7c58c3717ad9491f82452d8067379726e2bef9e868c"
+  ],
+  "queryHash": "5121522df9fe0313fa771d933b6191da0390cb071be6a04cb7e933d3d59f52c3",
+  "samples": 128,
+  "priorRun": false,
+  "tip": {
+    "step": 9,
+    "commitment": "de4f407ddab0b141252dd7c58c3717ad9491f82452d8067379726e2bef9e868c",
+    "mapping": "98279003a9f3927fdd496a15bc8ec46d632d178ce8ce0c60e2100f9291bcd90e"
+  },
+  "batches": [
+    {
+      "applications": 1048576,
+      "events": 2,
+      "templates": 1,
+      "payloadBytes": 48,
+      "mapBytes": 1024
+    },
+    {
+      "applications": 1048576,
+      "events": 2,
+      "templates": 1,
+      "payloadBytes": 48,
+      "mapBytes": 1024
+    },
+    {
+      "applications": 1048576,
+      "events": 2,
+      "templates": 1,
+      "payloadBytes": 48,
+      "mapBytes": 1024
+    },
+    {
+      "applications": 1048576,
+      "events": 2,
+      "templates": 1,
+      "payloadBytes": 48,
+      "mapBytes": 1024
+    },
+    {
+      "applications": 1048576,
+      "events": 2,
+      "templates": 1,
+      "payloadBytes": 48,
+      "mapBytes": 1024
+    },
+    {
+      "applications": 1048576,
+      "events": 1,
+      "templates": 1,
+      "payloadBytes": 24,
+      "mapBytes": 0
+    },
+    {
+      "applications": 1048576,
+      "events": 1,
+      "templates": 1,
+      "payloadBytes": 24,
+      "mapBytes": 0
+    },
+    {
+      "applications": 1048576,
+      "events": 1,
+      "templates": 1,
+      "payloadBytes": 24,
+      "mapBytes": 0
+    },
+    {
+      "applications": 1048576,
+      "events": 1,
+      "templates": 1,
+      "payloadBytes": 24,
+      "mapBytes": 0
+    }
+  ],
+  "finalBuffers": {
+    "fields": 8,
+    "events": 336,
+    "mapping": 5120,
+    "buffers": 5464
+  },
+  "serializedBytes": 12137,
+  "regrowth": {
+    "sites": 1048576,
+    "first": 524288,
+    "regrown": 524288,
+    "event": {
+      "step": 9,
+      "slot": 0,
+      "rule": "keyed-square/v1",
+      "dt": 1,
+      "drive": 1,
+      "before": 65536,
+      "after": 1,
+      "reason": "permitted",
+      "delta": 1,
+      "receipts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

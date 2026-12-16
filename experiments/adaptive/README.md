@@ -110,4 +110,6 @@ These observations concern execution cost and equivalence for a fixed, closed, i
 
 ## Next question
 
+The [shared-event experiment](../shared-events/README.md) now tests this question on the fixed plane.
+
 Can the ledger share work when it writes a uniform event across many sites with different parents? The current recorded path still expands fields and rows, hashes the full canonical sequence and rebuilds the history index. A useful next test would keep the records grouped through publication and require the same per-site answers and canonical commitments. The mixed regrowth case is a direct check against accidentally erasing an earlier event.

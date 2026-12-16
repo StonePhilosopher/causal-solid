@@ -1,0 +1,2427 @@
+{
+  "runtime": "v24.15.0",
+  "platform": "win32",
+  "arch": "x64",
+  "methods": [
+    "flat",
+    "shared",
+    "adaptive",
+    "events"
+  ],
+  "orders": [
+    "0132",
+    "1203",
+    "2310",
+    "3021"
+  ],
+  "results": [
+    {
+      "profile": "mixed",
+      "side": 4,
+      "loops": 32,
+      "reference": {
+        "profile": "mixed",
+        "side": 4,
+        "trace": [
+          "01d87248c4b0055f610725be7439902d2b78e61aa379332c633f66b5a658118e",
+          "b5386765ce07f9bdc475d08c23374cf77ad1914485b48084697bd33c24ea659a",
+          "6a744509016bada1bcae2edbd865dedf67c3b6fabe6de119a58123160b9b1e47",
+          "608edff4c429795148254741bf610a699e3d8b239a26a3a859048eb5adc4ec92",
+          "ea8bf1bee68f940b6d9de4ba9b869ce51ee71fabba3805825391b005eafe9fe7",
+          "14f344efe3a3149c81724e3bfc5ea757faeb9ed20cc64e9ec73f50280d77ab46",
+          "a557723dcf974254c40b113c91d6e9c47f0a6b609fc68327978ce0de5bd2ccc4",
+          "5a9d876c4ff2da25ed7ccf028a274ae3394b0b911b5bf6198b7c5684eb4c722b",
+          "3fe82d1a22eadbd5b47172248d6c062a8d560ed44008eb6f5693dd77846ee69a"
+        ],
+        "queryHash": "fbce126c8678c754ec8a2df368a68cf2811ca1f83e23fb55846da3836aa597d3",
+        "samples": 16,
+        "priorRun": true,
+        "tip": {
+          "step": 9,
+          "commitment": "3fe82d1a22eadbd5b47172248d6c062a8d560ed44008eb6f5693dd77846ee69a",
+          "mapping": "ccbd9c15a7b655f8d64bd212f718dbcc9863023cd9bae3287ecc8940e612e577"
+        },
+        "batches": [
+          {
+            "applications": 16,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 4
+          },
+          {
+            "applications": 16,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 4
+          },
+          {
+            "applications": 16,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 4
+          },
+          {
+            "applications": 16,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 4
+          },
+          {
+            "applications": 16,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 4
+          },
+          {
+            "applications": 16,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 16,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 16,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 16,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 336,
+          "mapping": 20,
+          "buffers": 364
+        },
+        "serializedBytes": 7031
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            0.012703472222222246,
+            0.013084722222222171,
+            0.014754513888888808,
+            0.013773958333333367
+          ],
+          "replayMs": [
+            0.09949999999997772,
+            0.10669999999998936,
+            0.10919999999998709,
+            0.10939999999999372
+          ],
+          "buffers": {
+            "fields": 64,
+            "heads": 0,
+            "pages": 2880,
+            "buffers": 2944
+          },
+          "saved": 8609,
+          "stepMedianMs": 0.01342934027777777,
+          "replayMedianMs": 0.10794999999998822,
+          "whyMedianUs": 26.399999999995316,
+          "whyP95Us": 63.299999999998136,
+          "queryCount": 64
+        },
+        "shared": {
+          "stepMs": [
+            0.020190972222222214,
+            0.016245486111111183,
+            0.0172329861111111,
+            0.013680208333333214
+          ],
+          "replayMs": [
+            0.1453999999999951,
+            0.136099999999999,
+            0.14869999999999095,
+            0.143100000000004
+          ],
+          "buffers": {
+            "fields": 64,
+            "heads": 64,
+            "pages": 432,
+            "buffers": 560
+          },
+          "saved": 6310,
+          "stepMedianMs": 0.016739236111111142,
+          "replayMedianMs": 0.14424999999999955,
+          "whyMedianUs": 26.499999999998636,
+          "whyP95Us": 74.29999999999382,
+          "queryCount": 64
+        },
+        "adaptive": {
+          "stepMs": [
+            0.02878333333333336,
+            0.022201041666666674,
+            0.018992361111111085,
+            0.019379861111111216
+          ],
+          "replayMs": [
+            0.2541000000000224,
+            0.15209999999999013,
+            0.16159999999999286,
+            0.15069999999997208
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 128,
+            "pages": 432,
+            "buffers": 568
+          },
+          "saved": 6320,
+          "stepMedianMs": 0.020790451388888943,
+          "replayMedianMs": 0.1568499999999915,
+          "whyMedianUs": 26.450000000011187,
+          "whyP95Us": 66.70000000002574,
+          "queryCount": 64
+        },
+        "events": {
+          "stepMs": [
+            0.034517013888888885,
+            0.02849513888888892,
+            0.032857291666666635,
+            0.029084722222222185
+          ],
+          "replayMs": [
+            0.190400000000011,
+            0.19640000000001123,
+            0.22860000000000014,
+            0.15899999999999181
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 336,
+            "mapping": 20,
+            "buffers": 364
+          },
+          "saved": 7031,
+          "stepMedianMs": 0.03097100694444441,
+          "replayMedianMs": 0.19340000000001112,
+          "whyMedianUs": 27.64999999999418,
+          "whyP95Us": 73.5000000000241,
+          "queryCount": 64
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 64,
+      "loops": 4,
+      "reference": {
+        "profile": "mixed",
+        "side": 64,
+        "trace": [
+          "eb85f4a8945c8f352041d95879f7849e02e376ac59716888293a4fc2746746d4",
+          "b1e8cff0759a2a9b147927a8948ba8e7adbfdd197efcb7761859ce5500cd706e",
+          "afbd6f18bd0c84bb33d5fe3cc54c64fae78e817d44d921b47821386b346e4736",
+          "5d628b8246feb0dd0b50af33bfcea8d2340405913db228d891ccfdc45b5c216f",
+          "46f89cde912abcd200f444780a304c14e64a9101497fd06b904b99b005906257",
+          "2123d180096ede3000bd58bed7f1f79be8311fe6140781d058a0cbfbb8228fc2",
+          "09c3c46fd54a0dfdc4ea7d136ea8f906d1c6fc5fbdc4e78b180ff35bb74794b8",
+          "9a65f7f93cc9c3f61df65d0c54e23aac7bb55784109e8c8fe7bc284c59df1f98",
+          "1e4bc7f06b72bcc9e48a83681838a1bd33e8f818b45fe181fdafdc26a6be98e7"
+        ],
+        "queryHash": "d55715fb730a85dd595abc79a11e06326765077f460aaff83a5ddeb592969203",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 9,
+          "commitment": "1e4bc7f06b72bcc9e48a83681838a1bd33e8f818b45fe181fdafdc26a6be98e7",
+          "mapping": "2619641ee7a43eee818862a1731d8f1df3021f12ef8b9cd554be20ced62d0ef9"
+        },
+        "batches": [
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 64
+          },
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 64
+          },
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 64
+          },
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 64
+          },
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 64
+          },
+          {
+            "applications": 4096,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 4096,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 4096,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 4096,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 336,
+          "mapping": 320,
+          "buffers": 664
+        },
+        "serializedBytes": 7332
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            0.4835749999999987,
+            0.5736555555555564,
+            0.48895555555555525,
+            0.47755277777777866
+          ],
+          "replayMs": [
+            3.084699999999998,
+            2.997100000000046,
+            3.0649000000000797,
+            3.0364000000000715
+          ],
+          "buffers": {
+            "fields": 16384,
+            "heads": 0,
+            "pages": 737280,
+            "buffers": 753664
+          },
+          "saved": 759341,
+          "stepMedianMs": 0.48626527777777695,
+          "replayMedianMs": 3.0506500000000756,
+          "whyMedianUs": 24.400000000014188,
+          "whyP95Us": 43.90000000000782,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            0.6525083333333347,
+            0.6002027777777781,
+            0.6178361111111094,
+            0.5697499999999991
+          ],
+          "replayMs": [
+            6.199299999999994,
+            5.589199999999892,
+            7.345900000000029,
+            7.378900000000044
+          ],
+          "buffers": {
+            "fields": 16384,
+            "heads": 16384,
+            "pages": 432,
+            "buffers": 33200
+          },
+          "saved": 38955,
+          "stepMedianMs": 0.6090194444444437,
+          "replayMedianMs": 6.772600000000011,
+          "whyMedianUs": 24.849999999958072,
+          "whyP95Us": 38.90000000001237,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            0.8437277777777771,
+            0.8153249999999983,
+            0.8334277777777762,
+            0.8607805555555564
+          ],
+          "replayMs": [
+            7.780399999999986,
+            7.7228999999999814,
+            5.5692000000000235,
+            5.689799999999991
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 32768,
+            "pages": 432,
+            "buffers": 33208
+          },
+          "saved": 38962,
+          "stepMedianMs": 0.8385777777777766,
+          "replayMedianMs": 6.706349999999986,
+          "whyMedianUs": 26.499999999941792,
+          "whyP95Us": 42.00000000003001,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            0.3620750000000012,
+            0.37224444444444454,
+            0.4261500000000006,
+            0.37002777777777535
+          ],
+          "replayMs": [
+            6.5131000000000085,
+            6.570800000000077,
+            4.392600000000016,
+            6.468500000000063
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 336,
+            "mapping": 320,
+            "buffers": 664
+          },
+          "saved": 7332,
+          "stepMedianMs": 0.37113611111110995,
+          "replayMedianMs": 6.490800000000036,
+          "whyMedianUs": 26.99999999992997,
+          "whyP95Us": 40.70000000001528,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 256,
+      "loops": 1,
+      "reference": {
+        "profile": "mixed",
+        "side": 256,
+        "trace": [
+          "b8fb99e68ef36df363d6debbbba9778f4008ab57c3053160521b96eccd6df880",
+          "ac2d02d28dd5bf39d18e69c4c938a733559f7c369a5c3c9af12ad1a3c2ebcb7a",
+          "2a6822242089b61605ac62877f6667ac397ab74147e918c59d69a8d12c3bb80d",
+          "06f9086b45e41b74ed7eb10c0b63e33478fecc90b48680a598ac1eabf4a1aa68",
+          "be9162153ec0edcf863c3de23a345f77141e89e131b14fc8397101d499d7a3f1",
+          "911942962df475fc4f0ec802845d793bb385df91aeef2583e8a243ec869f6a80",
+          "a4bcdeb52c50d437625a197ea0441c11bbbefd955ff0039a2dbcf5557f59e676",
+          "8681c29258576e3b8e5a518d80fb557042ff33d7c92dcf5a3885f95f6bdddf84",
+          "1b9d654c5c65d545473584ccee064f108ba7cc967213ee2101319ac4c2a7262b"
+        ],
+        "queryHash": "a87ae9d8cdd88937bf240139fcbe32ddddfe9aa363ed76bbdbd749ff9e45a406",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 9,
+          "commitment": "1b9d654c5c65d545473584ccee064f108ba7cc967213ee2101319ac4c2a7262b",
+          "mapping": "67907f78a644a6f2be89f1f30dc8ba994a27bd7f1ac88f3a11b7f8e90f815806"
+        },
+        "batches": [
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 256
+          },
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 256
+          },
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 256
+          },
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 256
+          },
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 256
+          },
+          {
+            "applications": 65536,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 65536,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 65536,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 65536,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 336,
+          "mapping": 1280,
+          "buffers": 1624
+        },
+        "serializedBytes": 8297
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            7.294033333333346,
+            9.144511111111115,
+            7.811799999999999,
+            7.60885555555554
+          ],
+          "replayMs": [
+            53.75509999999986,
+            55.91390000000001,
+            55.14249999999993,
+            55.0613000000003
+          ],
+          "buffers": {
+            "fields": 262144,
+            "heads": 0,
+            "pages": 11796480,
+            "buffers": 12058624
+          },
+          "saved": 12064301,
+          "stepMedianMs": 7.71032777777777,
+          "replayMedianMs": 55.101900000000114,
+          "whyMedianUs": 30.649999999695865,
+          "whyP95Us": 65.39999999995416,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            9.91667777777775,
+            8.992755555555554,
+            10.224255555555525,
+            10.436755555555566
+          ],
+          "replayMs": [
+            68.75379999999996,
+            67.93820000000005,
+            72.40009999999984,
+            80.84770000000026
+          ],
+          "buffers": {
+            "fields": 262144,
+            "heads": 262144,
+            "pages": 432,
+            "buffers": 524720
+          },
+          "saved": 530475,
+          "stepMedianMs": 10.070466666666636,
+          "replayMedianMs": 70.5769499999999,
+          "whyMedianUs": 26.899999999841384,
+          "whyP95Us": 55.90000000029249,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            13.17058888888889,
+            13.351011111111145,
+            13.580544444444412,
+            12.803266666666685
+          ],
+          "replayMs": [
+            68.63099999999986,
+            71.1826000000001,
+            76.32210000000032,
+            75.3177999999998
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 524288,
+            "pages": 432,
+            "buffers": 524728
+          },
+          "saved": 530482,
+          "stepMedianMs": 13.260800000000017,
+          "replayMedianMs": 73.25019999999995,
+          "whyMedianUs": 25.200000000040745,
+          "whyP95Us": 63.59999999995125,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            3.9035555555555623,
+            4.084999999999986,
+            5.440344444444438,
+            5.450755555555588
+          ],
+          "replayMs": [
+            68.55389999999989,
+            73.88239999999996,
+            78.71349999999984,
+            71.51690000000008
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 336,
+            "mapping": 1280,
+            "buffers": 1624
+          },
+          "saved": 8297,
+          "stepMedianMs": 4.762672222222212,
+          "replayMedianMs": 72.69965000000002,
+          "whyMedianUs": 27.399999999943248,
+          "whyP95Us": 62.19999999984793,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "mixed",
+      "side": 512,
+      "loops": 1,
+      "reference": {
+        "profile": "mixed",
+        "side": 512,
+        "trace": [
+          "a321ffc35a76929fdb3a68c2d039204b399a275a999f5e8033ef6b25aadf997b",
+          "54700f75ae37fa250d618b2eb6c09fc4bce3430ea71ea2207e3fd80dc18e5776",
+          "268f0ef0a3d51dc69ab8eff36cd268dc6f96be323ae9ce06908f86796b531c4c",
+          "6816e79b1edd98675a548aa6c7f614b11325d9030df29f4358e27994e20b1f4f",
+          "dde86a5affe986fe646472555b8c22bce0d176c231612cf640c3aad2f55bfa76",
+          "0d8ab8f9cc97f1cea238b9260c35363eeb9200e3c9b55df8b7973992a46e1102",
+          "eb1bc26606c8095498bc3b5c88bd5e4e050bfa8467180a4ced7b51644a98251c",
+          "70398bad048e5fba2208d1583fa4609c04840910482afe88d9fb0050dc90b855",
+          "85cc4f5b65d417fd60d2ec054776bcc95d68c4d3082e9f91332dd5495e4d8e3b"
+        ],
+        "queryHash": "33b7c239b9570cfda82d8c9b71f44fc84a2d2a9a0af13b855b0395c4bc9a34f6",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 9,
+          "commitment": "85cc4f5b65d417fd60d2ec054776bcc95d68c4d3082e9f91332dd5495e4d8e3b",
+          "mapping": "8b11487985fd9d8082d9f7ec5c8d58e2bb77990fef31e074fbffa4ddcf1033b5"
+        },
+        "batches": [
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 512
+          },
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 512
+          },
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 512
+          },
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 512
+          },
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 1,
+            "payloadBytes": 48,
+            "mapBytes": 512
+          },
+          {
+            "applications": 262144,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 262144,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 262144,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          },
+          {
+            "applications": 262144,
+            "events": 1,
+            "templates": 1,
+            "payloadBytes": 24,
+            "mapBytes": 0
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 336,
+          "mapping": 2560,
+          "buffers": 2904
+        },
+        "serializedBytes": 9577
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            31.963144444444374,
+            32.64666666666663,
+            32.33070000000003,
+            35.30076666666678
+          ],
+          "replayMs": [
+            225.53979999999865,
+            222.4462999999996,
+            227.93559999999889,
+            244.1936999999998
+          ],
+          "buffers": {
+            "fields": 1048576,
+            "heads": 0,
+            "pages": 47185920,
+            "buffers": 48234496
+          },
+          "saved": 48240182,
+          "stepMedianMs": 32.48868333333333,
+          "replayMedianMs": 226.73769999999877,
+          "whyMedianUs": 27.900000000954606,
+          "whyP95Us": 63.299999999799184,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            39.624166666666696,
+            41.78627777777769,
+            38.87172222222236,
+            39.175777777778016
+          ],
+          "replayMs": [
+            293.46679999999833,
+            285.6236000000008,
+            275.34429999999884,
+            276.6890000000021
+          ],
+          "buffers": {
+            "fields": 1048576,
+            "heads": 1048576,
+            "pages": 432,
+            "buffers": 2097584
+          },
+          "saved": 2103339,
+          "stepMedianMs": 39.39997222222236,
+          "replayMedianMs": 281.15630000000147,
+          "whyMedianUs": 25.850000000900764,
+          "whyP95Us": 66.70000000121945,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            56.878488888888874,
+            54.87337777777773,
+            56.5826222222222,
+            53.24399999999999
+          ],
+          "replayMs": [
+            299.2573000000011,
+            284.3248000000003,
+            289.28399999999965,
+            285.3780000000006
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 2097152,
+            "pages": 432,
+            "buffers": 2097592
+          },
+          "saved": 2103347,
+          "stepMedianMs": 55.727999999999966,
+          "replayMedianMs": 287.33100000000013,
+          "whyMedianUs": 27.2000000004482,
+          "whyP95Us": 68.90000000203145,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            15.632922222222179,
+            15.399444444444574,
+            15.548366666666576,
+            16.807533333333293
+          ],
+          "replayMs": [
+            289.3904000000002,
+            282.84799999999996,
+            280.6097000000009,
+            292.3744999999999
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 336,
+            "mapping": 2560,
+            "buffers": 2904
+          },
+          "saved": 9577,
+          "stepMedianMs": 15.590644444444377,
+          "replayMedianMs": 286.1192000000001,
+          "whyMedianUs": 27.2000000004482,
+          "whyP95Us": 66.60000000010768,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 4,
+      "loops": 32,
+      "reference": {
+        "profile": "blocks",
+        "side": 4,
+        "trace": [
+          "0e66ed94952a2d092201945f7f39cd0dfea1e2bb44e0912d4c28cf7e0b05485e",
+          "0692af684b06465901388caf99fed029d2c749108c26c8b2665425340956b18a",
+          "4639e8e8e679e4b037eb171f9635b780f188d6d031c99536d3bd7a32c6095eb5",
+          "0afbb89076e2d14d993a933d15d963de953f2d7fa575dddd0c217fb6c6b350d4",
+          "5ef5e585224b721d315f0f9a88d2c3a33098c2ec1fa70dfad8f60b6e8c8ed00a",
+          "5f3e1704f9dc23b57cf989448b6b3925e1b3a151225312ee2d7fe1f7a521a993",
+          "ff5438219d75f6aef102e84015a571a75c18eefcddb52c643132ad56ef79f449",
+          "be0e8c1acd57425deb97c478c39b43ee8ed2dd7782e2d638e7939a2a89c105a6"
+        ],
+        "queryHash": "11848c47e8ccbcf2ca67549eac539a69ac212ec6cdac49adec59fab3b2bba012",
+        "samples": 16,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "be0e8c1acd57425deb97c478c39b43ee8ed2dd7782e2d638e7939a2a89c105a6",
+          "mapping": "7b4a98f97167d65f7b2e790aeec8849443a74ed9b5ba6096d85e2926591acbe1"
+        },
+        "batches": [
+          {
+            "applications": 16,
+            "events": 10,
+            "templates": 4,
+            "payloadBytes": 240,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 15,
+            "templates": 4,
+            "payloadBytes": 360,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 15,
+            "templates": 4,
+            "payloadBytes": 360,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 14,
+            "templates": 4,
+            "payloadBytes": 336,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 10,
+            "templates": 4,
+            "payloadBytes": 240,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 13,
+            "templates": 4,
+            "payloadBytes": 312,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 14,
+            "templates": 4,
+            "payloadBytes": 336,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 15,
+            "templates": 4,
+            "payloadBytes": 360,
+            "mapBytes": 20
+          }
+        ],
+        "finalBuffers": {
+          "fields": 128,
+          "events": 2544,
+          "mapping": 160,
+          "buffers": 2832
+        },
+        "serializedBytes": 8850
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            0.02502070312500848,
+            0.03428906249999386,
+            0.016870312500003593,
+            0.023189843750003547
+          ],
+          "replayMs": [
+            0.09259999999994761,
+            0.09739999999874271,
+            0.08940000000075088,
+            0.19199999999909778
+          ],
+          "buffers": {
+            "fields": 64,
+            "heads": 0,
+            "pages": 2560,
+            "buffers": 2624
+          },
+          "saved": 7730,
+          "stepMedianMs": 0.024105273437506014,
+          "replayMedianMs": 0.09499999999934516,
+          "whyMedianUs": 274.89999999852444,
+          "whyP95Us": 527.3999999990338,
+          "queryCount": 64
+        },
+        "shared": {
+          "stepMs": [
+            0.0309632812500098,
+            0.02209414062500059,
+            0.025226171874990655,
+            0.027895312499992997
+          ],
+          "replayMs": [
+            0.13339999999880092,
+            0.14059999999881256,
+            0.27770000000236905,
+            0.2348999999994703
+          ],
+          "buffers": {
+            "fields": 64,
+            "heads": 64,
+            "pages": 2904,
+            "buffers": 3032
+          },
+          "saved": 8222,
+          "stepMedianMs": 0.026560742187491826,
+          "replayMedianMs": 0.18774999999914144,
+          "whyMedianUs": 236.99999999917054,
+          "whyP95Us": 512.300000002142,
+          "queryCount": 64
+        },
+        "adaptive": {
+          "stepMs": [
+            0.023016796874998136,
+            0.026507812500000227,
+            0.03760546875000159,
+            0.034841796874999886
+          ],
+          "replayMs": [
+            0.2672999999995227,
+            0.22770000000309665,
+            0.2966999999989639,
+            0.27040000000124564
+          ],
+          "buffers": {
+            "fields": 128,
+            "heads": 128,
+            "pages": 2904,
+            "buffers": 3160
+          },
+          "saved": 8353,
+          "stepMedianMs": 0.030674804687500057,
+          "replayMedianMs": 0.26885000000038417,
+          "whyMedianUs": 267.14999999785505,
+          "whyP95Us": 511.8000000002212,
+          "queryCount": 64
+        },
+        "events": {
+          "stepMs": [
+            0.06902734375000819,
+            0.050610546875006435,
+            0.05172187499999836,
+            0.0676140624999988
+          ],
+          "replayMs": [
+            0.30529999999998836,
+            0.17850000000180444,
+            0.1543999999994412,
+            0.207300000001851
+          ],
+          "buffers": {
+            "fields": 128,
+            "events": 2544,
+            "mapping": 160,
+            "buffers": 2832
+          },
+          "saved": 8850,
+          "stepMedianMs": 0.05966796874999858,
+          "replayMedianMs": 0.19290000000182772,
+          "whyMedianUs": 242.2500000011496,
+          "whyP95Us": 566.6000000019267,
+          "queryCount": 64
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 64,
+      "loops": 4,
+      "reference": {
+        "profile": "blocks",
+        "side": 64,
+        "trace": [
+          "8c748751969588072dab3a2629c90d8f8e85fd51aae3a2c4bd2c187d514553c2",
+          "c90f95a0ff588dc63e253a8edf60fd1f2f3992682561975379d1c36841a98e96",
+          "641f5ae8feff07153aa1bba920312e116c2ee6160300e558310361b61f05054b",
+          "d6f9ed301477a9209577a9ed75dcda499ad77128b9b0c9adb7969cb8777d6f33",
+          "ce80fcfa24ba6809f6d5218c624d68e155962e41862c9b511d124d5a93b2e324",
+          "0f5929537a8c0ea1641aa0cf4bb4247ce83b18213cf7c420bde900356fc0d901",
+          "faa8640f990a8f31db430ec981059d497a1d7536f1ead1b2ed059d713f11c427",
+          "1e63621d4fedc5ed0dd1705380445ec84d489634a833db1ad14f8152c1e75677"
+        ],
+        "queryHash": "7e0e30a6835fd5aa2cb4a7339174c4e212520346165d8aa22b1d39b1a2044d32",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "1e63621d4fedc5ed0dd1705380445ec84d489634a833db1ad14f8152c1e75677",
+          "mapping": "65277ef83616a38a5710f3ccf6a970aa8220b00788191ec1af27ab0523d40293"
+        },
+        "batches": [
+          {
+            "applications": 4096,
+            "events": 14,
+            "templates": 6,
+            "payloadBytes": 336,
+            "mapBytes": 448
+          },
+          {
+            "applications": 4096,
+            "events": 17,
+            "templates": 6,
+            "payloadBytes": 408,
+            "mapBytes": 448
+          },
+          {
+            "applications": 4096,
+            "events": 18,
+            "templates": 6,
+            "payloadBytes": 432,
+            "mapBytes": 448
+          },
+          {
+            "applications": 4096,
+            "events": 12,
+            "templates": 6,
+            "payloadBytes": 288,
+            "mapBytes": 448
+          },
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 2,
+            "payloadBytes": 48,
+            "mapBytes": 192
+          },
+          {
+            "applications": 4096,
+            "events": 3,
+            "templates": 2,
+            "payloadBytes": 72,
+            "mapBytes": 192
+          },
+          {
+            "applications": 4096,
+            "events": 3,
+            "templates": 2,
+            "payloadBytes": 72,
+            "mapBytes": 192
+          },
+          {
+            "applications": 4096,
+            "events": 2,
+            "templates": 2,
+            "payloadBytes": 48,
+            "mapBytes": 192
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 1704,
+          "mapping": 2560,
+          "buffers": 4272
+        },
+        "serializedBytes": 10294
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            0.7665687500000331,
+            0.7917562500000486,
+            0.6087250000000495,
+            0.6102656250000109
+          ],
+          "replayMs": [
+            2.817399999999907,
+            3.3531000000002678,
+            5.142200000002049,
+            2.858800000001793
+          ],
+          "buffers": {
+            "fields": 16384,
+            "heads": 0,
+            "pages": 655360,
+            "buffers": 671744
+          },
+          "saved": 676861,
+          "stepMedianMs": 0.688417187500022,
+          "replayMedianMs": 3.1059500000010303,
+          "whyMedianUs": 25.30000000115251,
+          "whyP95Us": 72.19999999870197,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            0.9406374999999798,
+            0.7474718749999738,
+            1.09896875000004,
+            1.018065624999963
+          ],
+          "replayMs": [
+            7.272100000001956,
+            7.520799999998417,
+            9.709800000000541,
+            9.087900000002264
+          ],
+          "buffers": {
+            "fields": 16384,
+            "heads": 16384,
+            "pages": 5208,
+            "buffers": 37976
+          },
+          "saved": 43171,
+          "stepMedianMs": 0.9793515624999714,
+          "replayMedianMs": 8.30435000000034,
+          "whyMedianUs": 27.000000000043656,
+          "whyP95Us": 77.79999999911524,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            1.2388312499999756,
+            1.0584687500000882,
+            1.1992999999999938,
+            1.2019374999999854
+          ],
+          "replayMs": [
+            10.264100000000326,
+            11.410900000002584,
+            8.374800000001414,
+            9.308000000000902
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 14048,
+            "pages": 5208,
+            "buffers": 19264
+          },
+          "saved": 24457,
+          "stepMedianMs": 1.2006187499999896,
+          "replayMedianMs": 9.786050000000614,
+          "whyMedianUs": 48.199999999269494,
+          "whyP95Us": 73.70000000082655,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            0.7842437499999733,
+            0.883021875000054,
+            0.7207406249999622,
+            0.6268031250000377
+          ],
+          "replayMs": [
+            10.672699999999168,
+            10.367799999999988,
+            4.7642999999989115,
+            8.613399999998364
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 1704,
+            "mapping": 2560,
+            "buffers": 4272
+          },
+          "saved": 10294,
+          "stepMedianMs": 0.7524921874999677,
+          "replayMedianMs": 9.490599999999176,
+          "whyMedianUs": 50.750000000334694,
+          "whyP95Us": 81.50000000023283,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 256,
+      "loops": 1,
+      "reference": {
+        "profile": "blocks",
+        "side": 256,
+        "trace": [
+          "e724ca048ea54f3147c63b4f04219a3e85c81a42604b841c2f92e8d45639604a",
+          "6d07d33a70b8ae5ef6d659341ef1974834213fc9ba802cfd2d30ec6a6959d0e0",
+          "c457856e23e599ef3672037591f3c0947ee11fa297c3fb151c68ed746eb3385c",
+          "313fa943cc02cdd9a2db6168b3bce558f99151bcae87d880d1e0555427c36d01",
+          "a570a3c78a0864be77558c686fb8cf60654a15785de49cd08bf9192f67b07b43",
+          "cc88bacaca6c5c137849c5573a05f763d88029962be53b6e3c4e595e1e4b7eea",
+          "91829a4eb53a8abe85ecd0cffbe01995f970b9793fe6b871b70613cdd8b40d5d",
+          "fff8ffe12b2a88c17a843177e54ac573a6f598e43e81b7881d964530f1444087"
+        ],
+        "queryHash": "1c1f0b5e1ce8a04bb77f6eb1715b78663ed79bbaa40d8e6b95950812ee5ba561",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "fff8ffe12b2a88c17a843177e54ac573a6f598e43e81b7881d964530f1444087",
+          "mapping": "e67dbb639ebf6cb3f9daf68c9d8160bc9a6820565e271a5dd90c2e9e6cf57e4f"
+        },
+        "batches": [
+          {
+            "applications": 65536,
+            "events": 14,
+            "templates": 6,
+            "payloadBytes": 336,
+            "mapBytes": 1792
+          },
+          {
+            "applications": 65536,
+            "events": 17,
+            "templates": 6,
+            "payloadBytes": 408,
+            "mapBytes": 1792
+          },
+          {
+            "applications": 65536,
+            "events": 18,
+            "templates": 6,
+            "payloadBytes": 432,
+            "mapBytes": 1792
+          },
+          {
+            "applications": 65536,
+            "events": 12,
+            "templates": 6,
+            "payloadBytes": 288,
+            "mapBytes": 1792
+          },
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 2,
+            "payloadBytes": 48,
+            "mapBytes": 768
+          },
+          {
+            "applications": 65536,
+            "events": 3,
+            "templates": 2,
+            "payloadBytes": 72,
+            "mapBytes": 768
+          },
+          {
+            "applications": 65536,
+            "events": 3,
+            "templates": 2,
+            "payloadBytes": 72,
+            "mapBytes": 768
+          },
+          {
+            "applications": 65536,
+            "events": 2,
+            "templates": 2,
+            "payloadBytes": 48,
+            "mapBytes": 768
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 1704,
+          "mapping": 10240,
+          "buffers": 11952
+        },
+        "serializedBytes": 17982
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            8.392824999999903,
+            8.773787499999798,
+            8.564887500000168,
+            8.333450000000084
+          ],
+          "replayMs": [
+            52.446399999997084,
+            58.062300000001414,
+            48.919599999997445,
+            48.28889999999956
+          ],
+          "buffers": {
+            "fields": 262144,
+            "heads": 0,
+            "pages": 10485760,
+            "buffers": 10747904
+          },
+          "saved": 10753021,
+          "stepMedianMs": 8.478856250000035,
+          "replayMedianMs": 50.682999999997264,
+          "whyMedianUs": 27.2000000004482,
+          "whyP95Us": 66.10000000000582,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            13.42338749999999,
+            13.835837500000252,
+            13.021600000000035,
+            13.357162500000413
+          ],
+          "replayMs": [
+            65.83060000000114,
+            63.87029999999868,
+            64.78110000000015,
+            64.21370000000024
+          ],
+          "buffers": {
+            "fields": 262144,
+            "heads": 262144,
+            "pages": 5208,
+            "buffers": 529496
+          },
+          "saved": 534691,
+          "stepMedianMs": 13.390275000000202,
+          "replayMedianMs": 64.4974000000002,
+          "whyMedianUs": 26.700000002165325,
+          "whyP95Us": 72.4000000009255,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            12.838287499999751,
+            16.08921250000003,
+            12.845012499999939,
+            13.771749999999884
+          ],
+          "replayMs": [
+            66.29160000000047,
+            66.56919999999809,
+            64.36429999999746,
+            77.53150000000096
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 67616,
+            "pages": 5208,
+            "buffers": 72832
+          },
+          "saved": 78026,
+          "stepMedianMs": 13.308381249999911,
+          "replayMedianMs": 66.43039999999928,
+          "whyMedianUs": 26.200000000244472,
+          "whyP95Us": 70.40000000051805,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            3.794012500000008,
+            3.680487500000254,
+            4.031287499999962,
+            3.3931875000002947
+          ],
+          "replayMs": [
+            68.1814000000013,
+            75.50390000000334,
+            67.58870000000024,
+            66.55329999999958
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 1704,
+            "mapping": 10240,
+            "buffers": 11952
+          },
+          "saved": 17982,
+          "stepMedianMs": 3.737250000000131,
+          "replayMedianMs": 67.88505000000077,
+          "whyMedianUs": 27.699999998731073,
+          "whyP95Us": 74.6999999973923,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "blocks",
+      "side": 512,
+      "loops": 1,
+      "reference": {
+        "profile": "blocks",
+        "side": 512,
+        "trace": [
+          "2aef365d4446381e2160c6201d56bcdd2a6f194f8dd5a34133c726c538cda5a2",
+          "3ecc5db5c221356228909eed7df9beb16f8680e693d10a88f14be70f99150f7d",
+          "fd95a68f1393218b32ea280301b2bb58b64b8db2a396af714d79d7b55798f8fd",
+          "60f2765966ab58fb0c27c86eb31bb5d2606122513c00fd3c0cfde47fe84a1f57",
+          "1cc743201be5abf4de605e52c881741e262d8967ac55f05f499d99671da6feaf",
+          "8d16bc398e749af5135be5896c10cca7ea9c04d77ace4cd5feab40671b50cd54",
+          "e74401d9144411155a829d2c5e02d3288bd736d898075ea6754228f774bdc6df",
+          "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3"
+        ],
+        "queryHash": "dd858cf8be858a6646065d96fe9aa9a096b913c5ac7087768e415a6502cd6ef4",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3",
+          "mapping": "51b39ba3b2bf756d1fcf788efec261ceb15fc06f6bac97125cb7859095fe4689"
+        },
+        "batches": [
+          {
+            "applications": 262144,
+            "events": 14,
+            "templates": 6,
+            "payloadBytes": 336,
+            "mapBytes": 3584
+          },
+          {
+            "applications": 262144,
+            "events": 17,
+            "templates": 6,
+            "payloadBytes": 408,
+            "mapBytes": 3584
+          },
+          {
+            "applications": 262144,
+            "events": 18,
+            "templates": 6,
+            "payloadBytes": 432,
+            "mapBytes": 3584
+          },
+          {
+            "applications": 262144,
+            "events": 12,
+            "templates": 6,
+            "payloadBytes": 288,
+            "mapBytes": 3584
+          },
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 2,
+            "payloadBytes": 48,
+            "mapBytes": 1536
+          },
+          {
+            "applications": 262144,
+            "events": 3,
+            "templates": 2,
+            "payloadBytes": 72,
+            "mapBytes": 1536
+          },
+          {
+            "applications": 262144,
+            "events": 3,
+            "templates": 2,
+            "payloadBytes": 72,
+            "mapBytes": 1536
+          },
+          {
+            "applications": 262144,
+            "events": 2,
+            "templates": 2,
+            "payloadBytes": 48,
+            "mapBytes": 1536
+          }
+        ],
+        "finalBuffers": {
+          "fields": 8,
+          "events": 1704,
+          "mapping": 20480,
+          "buffers": 22192
+        },
+        "serializedBytes": 28222
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            38.16278750000038,
+            35.69566250000025,
+            41.96073750000005,
+            35.015625
+          ],
+          "replayMs": [
+            200.51450000000114,
+            200.3073000000004,
+            204.97049999999945,
+            215.8341999999975
+          ],
+          "buffers": {
+            "fields": 1048576,
+            "heads": 0,
+            "pages": 41943040,
+            "buffers": 42991616
+          },
+          "saved": 42996741,
+          "stepMedianMs": 36.929225000000315,
+          "replayMedianMs": 202.7425000000003,
+          "whyMedianUs": 27.699999998731073,
+          "whyP95Us": 73.00000000395812,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            49.12353750000011,
+            42.87192499999992,
+            49.93992500000013,
+            49.5469750000002
+          ],
+          "replayMs": [
+            253.66979999999967,
+            252.84430000000066,
+            254.1857999999993,
+            259.35349999999744
+          ],
+          "buffers": {
+            "fields": 1048576,
+            "heads": 1048576,
+            "pages": 5208,
+            "buffers": 2102360
+          },
+          "saved": 2107555,
+          "stepMedianMs": 49.33525625000016,
+          "replayMedianMs": 253.92779999999948,
+          "whyMedianUs": 25.649999999586726,
+          "whyP95Us": 63.90000000101281,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            46.60972500000025,
+            46.43191250000018,
+            47.032624999999825,
+            48.00018749999981
+          ],
+          "replayMs": [
+            270.9367999999995,
+            286.1163000000015,
+            264.8189999999995,
+            262.5653999999995
+          ],
+          "buffers": {
+            "fields": 8,
+            "heads": 140480,
+            "pages": 5208,
+            "buffers": 145696
+          },
+          "saved": 150890,
+          "stepMedianMs": 46.82117500000004,
+          "replayMedianMs": 267.8778999999995,
+          "whyMedianUs": 26.499999999941792,
+          "whyP95Us": 70.2000000019325,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            8.595837500000016,
+            8.256262499999593,
+            7.905537500000264,
+            8.780862499999785
+          ],
+          "replayMs": [
+            276.7524000000012,
+            294.7357000000011,
+            311.94680000000153,
+            270.5904999999984
+          ],
+          "buffers": {
+            "fields": 8,
+            "events": 1704,
+            "mapping": 20480,
+            "buffers": 22192
+          },
+          "saved": 28222,
+          "stepMedianMs": 8.426049999999805,
+          "replayMedianMs": 285.74405000000115,
+          "whyMedianUs": 27.700000000550062,
+          "whyP95Us": 72.4000000009255,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 4,
+      "loops": 32,
+      "reference": {
+        "profile": "modular",
+        "side": 4,
+        "trace": [
+          "e511ef968beb019e119d6266c7a86ad47b3c37c0dcff9f2141998feaed7e8c99",
+          "71140e17c2ede1287b22902ba0e8e401b2c10f8e7d9aebc527d03537852b06d3",
+          "f1a9a626979e9e423395a61ad9d2285f5917c1edd0dc9170a1793e27d16f1983",
+          "e8536f81ed83d31046a74ab498686fdcb77ab891c180b6b64ee1a8415f04f8c5",
+          "9aedd6fbb67137030c8b4bfa7699d1237ba3430332eb5303dbf25ac2b0cb6db4",
+          "6d3c83aaca773607e2204bb3f492f1d7f9ac1500147dedc25093565f877b82a9",
+          "1992df5c87bd7bbbc844b290e1be28ce7a728c2ceee6249361c23be1d812c212",
+          "f580402bb5f5bfaad2e745205c88815870897bab82e3aecbab078f9b647e6bf5"
+        ],
+        "queryHash": "1980465cef784b9854030f29065a11149fd76e29b25c3290c9d70fdaf685a5af",
+        "samples": 16,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "f580402bb5f5bfaad2e745205c88815870897bab82e3aecbab078f9b647e6bf5",
+          "mapping": "7f70e85e4402d5ab5cfa074d81734eeb89e8c501b184aecc02a77b6d40de5a58"
+        },
+        "batches": [
+          {
+            "applications": 16,
+            "events": 10,
+            "templates": 4,
+            "payloadBytes": 240,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 15,
+            "templates": 4,
+            "payloadBytes": 360,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 15,
+            "templates": 4,
+            "payloadBytes": 360,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 14,
+            "templates": 4,
+            "payloadBytes": 336,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 10,
+            "templates": 4,
+            "payloadBytes": 240,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 13,
+            "templates": 4,
+            "payloadBytes": 312,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 14,
+            "templates": 4,
+            "payloadBytes": 336,
+            "mapBytes": 20
+          },
+          {
+            "applications": 16,
+            "events": 15,
+            "templates": 4,
+            "payloadBytes": 360,
+            "mapBytes": 20
+          }
+        ],
+        "finalBuffers": {
+          "fields": 128,
+          "events": 2544,
+          "mapping": 160,
+          "buffers": 2832
+        },
+        "serializedBytes": 8851
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            0.021189843749993997,
+            0.026713671875000955,
+            0.022670703124987313,
+            0.02318281250001064
+          ],
+          "replayMs": [
+            0.08179999999993015,
+            0.09520000000338769,
+            0.11419999999634456,
+            0.18470000000525033
+          ],
+          "buffers": {
+            "fields": 64,
+            "heads": 0,
+            "pages": 2560,
+            "buffers": 2624
+          },
+          "saved": 7731,
+          "stepMedianMs": 0.022926757812498977,
+          "replayMedianMs": 0.10469999999986612,
+          "whyMedianUs": 237.55000000164728,
+          "whyP95Us": 523.2999999934691,
+          "queryCount": 64
+        },
+        "shared": {
+          "stepMs": [
+            0.0379871093749955,
+            0.018678515624998226,
+            0.02030156249998072,
+            0.023873046874996362
+          ],
+          "replayMs": [
+            0.13100000000122236,
+            0.12859999999636784,
+            0.23590000000695,
+            0.2198999999964144
+          ],
+          "buffers": {
+            "fields": 64,
+            "heads": 64,
+            "pages": 2904,
+            "buffers": 3032
+          },
+          "saved": 8223,
+          "stepMedianMs": 0.02208730468748854,
+          "replayMedianMs": 0.17544999999881838,
+          "whyMedianUs": 192.30000000243308,
+          "whyP95Us": 460.7999999934691,
+          "queryCount": 64
+        },
+        "adaptive": {
+          "stepMs": [
+            0.027791796874993224,
+            0.028545703124990496,
+            0.03572695312499263,
+            0.03936562500001628
+          ],
+          "replayMs": [
+            0.26959999999962747,
+            0.23619999999937136,
+            0.2540000000008149,
+            0.2407999999995809
+          ],
+          "buffers": {
+            "fields": 128,
+            "heads": 128,
+            "pages": 2904,
+            "buffers": 3160
+          },
+          "saved": 8354,
+          "stepMedianMs": 0.032136328124991564,
+          "replayMedianMs": 0.2474000000001979,
+          "whyMedianUs": 295.9499999997206,
+          "whyP95Us": 522.6999999940745,
+          "queryCount": 64
+        },
+        "events": {
+          "stepMs": [
+            0.051819140625013915,
+            0.06691406249998977,
+            0.045598828125008595,
+            0.08051328124997781
+          ],
+          "replayMs": [
+            0.3115999999936321,
+            0.19479999999748543,
+            0.16560000000026776,
+            0.22219999999651918
+          ],
+          "buffers": {
+            "fields": 128,
+            "events": 2544,
+            "mapping": 160,
+            "buffers": 2832
+          },
+          "saved": 8851,
+          "stepMedianMs": 0.05936660156250184,
+          "replayMedianMs": 0.2084999999970023,
+          "whyMedianUs": 274.79999999923166,
+          "whyP95Us": 614.7999999957392,
+          "queryCount": 64
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 64,
+      "loops": 4,
+      "reference": {
+        "profile": "modular",
+        "side": 64,
+        "trace": [
+          "b53b47dc9f61f91592cac921e6e43580c8fcbadbc92d2c9771d04d527fff9910",
+          "04e3a50f54de469601173f071f441daaecdce2c32a73d57074a36657570408d9",
+          "6bbfbbf525440315963b2cb9c54629f336959a63d6c6e930ca80c523c09660be",
+          "49a5f22010defac3debab778af4522dc060880d51bb9d5c1da9e7746657d41f2",
+          "23171ba66ec01b413610c64574be31f2fa600debac64cc7e4f3c422ae7d752ac",
+          "f83ef87e5e6d232aa6e22cd36190d6dc0a5f5968544f8545bf237427e609c0b7",
+          "42a5cd987369073a0f77675b3f0b3159749e6ec60b1055d04ea7ec09134546b2",
+          "94afec707cff5e69672af6a5320cb4207e3ef1e711ce9c5c8327e1686974c324"
+        ],
+        "queryHash": "6a3663c7dbad79b93894b86c4533a612c9872f988f51f92637264088feb3e992",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "94afec707cff5e69672af6a5320cb4207e3ef1e711ce9c5c8327e1686974c324",
+          "mapping": "e6fdf90f65d26422faa83c58ce6d2c47cbefa7e1b0f080d57d2997d049c43d3e"
+        },
+        "batches": [
+          {
+            "applications": 4096,
+            "events": 11,
+            "templates": 4,
+            "payloadBytes": 264,
+            "mapBytes": 320
+          },
+          {
+            "applications": 4096,
+            "events": 28,
+            "templates": 7,
+            "payloadBytes": 672,
+            "mapBytes": 512
+          },
+          {
+            "applications": 4096,
+            "events": 35,
+            "templates": 9,
+            "payloadBytes": 840,
+            "mapBytes": 640
+          },
+          {
+            "applications": 4096,
+            "events": 50,
+            "templates": 10,
+            "payloadBytes": 1200,
+            "mapBytes": 704
+          },
+          {
+            "applications": 4096,
+            "events": 43,
+            "templates": 10,
+            "payloadBytes": 1032,
+            "mapBytes": 704
+          },
+          {
+            "applications": 4096,
+            "events": 54,
+            "templates": 10,
+            "payloadBytes": 1296,
+            "mapBytes": 704
+          },
+          {
+            "applications": 4096,
+            "events": 71,
+            "templates": 11,
+            "payloadBytes": 1704,
+            "mapBytes": 768
+          },
+          {
+            "applications": 4096,
+            "events": 81,
+            "templates": 13,
+            "payloadBytes": 1944,
+            "mapBytes": 896
+          }
+        ],
+        "finalBuffers": {
+          "fields": 32768,
+          "events": 8952,
+          "mapping": 5248,
+          "buffers": 46968
+        },
+        "serializedBytes": 53003
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            1.4773000000000138,
+            1.0648843750000196,
+            1.1008843750000779,
+            1.7202218750001066
+          ],
+          "replayMs": [
+            5.570799999994051,
+            3.3625000000029104,
+            3.4082000000053085,
+            3.288200000002689
+          ],
+          "buffers": {
+            "fields": 16384,
+            "heads": 0,
+            "pages": 655360,
+            "buffers": 671744
+          },
+          "saved": 676862,
+          "stepMedianMs": 1.2890921875000458,
+          "replayMedianMs": 3.3853500000041095,
+          "whyMedianUs": 386.20000000082655,
+          "whyP95Us": 830.6999999986147,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            1.8047562499998548,
+            1.7376781250000022,
+            1.9580062499999258,
+            1.1976250000000164
+          ],
+          "replayMs": [
+            7.903800000000047,
+            7.533199999998033,
+            8.941299999998591,
+            9.234799999998359
+          ],
+          "buffers": {
+            "fields": 16384,
+            "heads": 16384,
+            "pages": 11760,
+            "buffers": 44528
+          },
+          "saved": 49730,
+          "stepMedianMs": 1.7712171874999285,
+          "replayMedianMs": 8.422549999999319,
+          "whyMedianUs": 383.35000000006403,
+          "whyP95Us": 926.2999999991735,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            1.5201062500000262,
+            1.5808968750000076,
+            1.5512781249999534,
+            1.5210562499999014
+          ],
+          "replayMs": [
+            10.012399999999616,
+            9.939299999998184,
+            8.08129999999801,
+            7.177999999999884
+          ],
+          "buffers": {
+            "fields": 32768,
+            "heads": 32768,
+            "pages": 11760,
+            "buffers": 77296
+          },
+          "saved": 82499,
+          "stepMedianMs": 1.5361671874999274,
+          "replayMedianMs": 9.010299999998097,
+          "whyMedianUs": 401.24999999898137,
+          "whyP95Us": 925.7999999972526,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            1.4510437500000535,
+            2.433459374999984,
+            1.3990093749998778,
+            1.3987812499999563
+          ],
+          "replayMs": [
+            9.050899999994726,
+            9.47609999999986,
+            5.472999999998137,
+            8.460399999996298
+          ],
+          "buffers": {
+            "fields": 32768,
+            "events": 8952,
+            "mapping": 5248,
+            "buffers": 46968
+          },
+          "saved": 53003,
+          "stepMedianMs": 1.4250265624999656,
+          "replayMedianMs": 8.755649999995512,
+          "whyMedianUs": 398.39999999821885,
+          "whyP95Us": 936.3000000012107,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 256,
+      "loops": 1,
+      "reference": {
+        "profile": "modular",
+        "side": 256,
+        "trace": [
+          "a767c1537ccc68a2ff1a0769cc2fa8d38b14222e91d0cb39b7f96b16d27595ee",
+          "3115f33c0f22b14067e889c7ac7669db9b6ec0d69eeb7567d0a9d36d32bd31fc",
+          "881db31eeda84327d3835782c1c09c5ae641e8eb7f6d9d8baf53b68aa26b5169",
+          "3ed735c136d00850d5c80e68d02af4e5d841f4c481c627c5afb795a478a95412",
+          "67280d00ae188d06539e74878a761f5d06273d2f14609e437220ceb5680a9e35",
+          "60a82239673b8b9ccca24923e712cf4409cdb6b3af45230a850fc9117ddf942e",
+          "fff4daf4390a98bd117e7848aba40ade1434c676662cbb519ddfbb0877dbd5e4",
+          "997a1cc6e3af5cb3272036a28ea0f2962f0fb6a00a9c81c78aa5d9275ac2c9d1"
+        ],
+        "queryHash": "087f5f5652fd53c76440de0bac677c40dfb63756d9444941b19cdc76c41ac6ae",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "997a1cc6e3af5cb3272036a28ea0f2962f0fb6a00a9c81c78aa5d9275ac2c9d1",
+          "mapping": "a360aabba00ccab6d8eabffbfb878c02cf5f73d8a0053b2b6854e62b1b0e70ee"
+        },
+        "batches": [
+          {
+            "applications": 65536,
+            "events": 11,
+            "templates": 4,
+            "payloadBytes": 264,
+            "mapBytes": 1280
+          },
+          {
+            "applications": 65536,
+            "events": 28,
+            "templates": 7,
+            "payloadBytes": 672,
+            "mapBytes": 2048
+          },
+          {
+            "applications": 65536,
+            "events": 35,
+            "templates": 9,
+            "payloadBytes": 840,
+            "mapBytes": 2560
+          },
+          {
+            "applications": 65536,
+            "events": 50,
+            "templates": 10,
+            "payloadBytes": 1200,
+            "mapBytes": 2816
+          },
+          {
+            "applications": 65536,
+            "events": 43,
+            "templates": 10,
+            "payloadBytes": 1032,
+            "mapBytes": 2816
+          },
+          {
+            "applications": 65536,
+            "events": 54,
+            "templates": 10,
+            "payloadBytes": 1296,
+            "mapBytes": 2816
+          },
+          {
+            "applications": 65536,
+            "events": 71,
+            "templates": 11,
+            "payloadBytes": 1704,
+            "mapBytes": 3072
+          },
+          {
+            "applications": 65536,
+            "events": 81,
+            "templates": 13,
+            "payloadBytes": 1944,
+            "mapBytes": 3584
+          }
+        ],
+        "finalBuffers": {
+          "fields": 524288,
+          "events": 8952,
+          "mapping": 20992,
+          "buffers": 554232
+        },
+        "serializedBytes": 560275
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            16.017762499999662,
+            16.32661250000001,
+            22.142799999999625,
+            21.794425000000047
+          ],
+          "replayMs": [
+            56.424299999998766,
+            62.19350000000122,
+            57.18130000000383,
+            56.64409999999771
+          ],
+          "buffers": {
+            "fields": 262144,
+            "heads": 0,
+            "pages": 10485760,
+            "buffers": 10747904
+          },
+          "saved": 10753022,
+          "stepMedianMs": 19.06051875000003,
+          "replayMedianMs": 56.91270000000077,
+          "whyMedianUs": 412.5499999972817,
+          "whyP95Us": 884.5000000001164,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            23.624187500000517,
+            23.49922499999957,
+            24.614674999999806,
+            18.056300000000192
+          ],
+          "replayMs": [
+            70.73140000000421,
+            72.00389999999607,
+            73.23780000000261,
+            73.06319999999687
+          ],
+          "buffers": {
+            "fields": 262144,
+            "heads": 262144,
+            "pages": 11760,
+            "buffers": 536048
+          },
+          "saved": 541250,
+          "stepMedianMs": 23.561706250000043,
+          "replayMedianMs": 72.53354999999647,
+          "whyMedianUs": 409.75000000253203,
+          "whyP95Us": 998.3999999967637,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            22.967225000000326,
+            28.1965124999997,
+            27.095212500000343,
+            28.497462500000438
+          ],
+          "replayMs": [
+            73.9458999999988,
+            73.10740000000078,
+            72.57209999999759,
+            71.68990000000485
+          ],
+          "buffers": {
+            "fields": 524288,
+            "heads": 524288,
+            "pages": 11760,
+            "buffers": 1060336
+          },
+          "saved": 1065539,
+          "stepMedianMs": 27.64586250000002,
+          "replayMedianMs": 72.83974999999919,
+          "whyMedianUs": 423.9500000003318,
+          "whyP95Us": 946.299999995972,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            22.678287499999897,
+            22.69688750000023,
+            18.716999999999643,
+            15.987412500000573
+          ],
+          "replayMs": [
+            76.55310000000463,
+            76.43089999999938,
+            76.22389999999723,
+            74.37479999999778
+          ],
+          "buffers": {
+            "fields": 524288,
+            "events": 8952,
+            "mapping": 20992,
+            "buffers": 554232
+          },
+          "saved": 560275,
+          "stepMedianMs": 20.69764374999977,
+          "replayMedianMs": 76.3273999999983,
+          "whyMedianUs": 422.69999999916763,
+          "whyP95Us": 996.899999998277,
+          "queryCount": 512
+        }
+      }
+    },
+    {
+      "profile": "modular",
+      "side": 512,
+      "loops": 1,
+      "reference": {
+        "profile": "modular",
+        "side": 512,
+        "trace": [
+          "4429c28db150f3947cc88df413283edc87c98e9e7ff9cce90d78d07c6d0f847e",
+          "4d54f18882d804693274e1ce24f2f7bd0020ceb0c6fd15c45bc3360f0419fa26",
+          "e098af656552453ebcd4a50929a733940d8a068b9b37f2b8621c6bb55d47a3d9",
+          "fe0670ac90efaa5fa5688140edf9af067a11f0a89218833f5b49855212412ddf",
+          "46d4e63a4ef3d549977bfb6a2d000c5d425e3a9b2f21f1809ba2d08a07734494",
+          "0dd2a810ccd5f8f09aaae31f04585b1304fc87294b18617f14df761cbb5fa13e",
+          "a5ddabf43def2d2abdbfb2613a4001a87063f0c74932a17fed79eef6db77070c",
+          "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49"
+        ],
+        "queryHash": "afa4e4dc41cfd3a323b11697bf48179817909076fd5d901d34ae33972fec4ccd",
+        "samples": 128,
+        "priorRun": true,
+        "tip": {
+          "step": 8,
+          "commitment": "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49",
+          "mapping": "31109e1d6ce513826026bdc625d014bb04c77fae86bc14a40a0bf04073231600"
+        },
+        "batches": [
+          {
+            "applications": 262144,
+            "events": 11,
+            "templates": 4,
+            "payloadBytes": 264,
+            "mapBytes": 2560
+          },
+          {
+            "applications": 262144,
+            "events": 28,
+            "templates": 7,
+            "payloadBytes": 672,
+            "mapBytes": 4096
+          },
+          {
+            "applications": 262144,
+            "events": 35,
+            "templates": 9,
+            "payloadBytes": 840,
+            "mapBytes": 5120
+          },
+          {
+            "applications": 262144,
+            "events": 50,
+            "templates": 10,
+            "payloadBytes": 1200,
+            "mapBytes": 5632
+          },
+          {
+            "applications": 262144,
+            "events": 43,
+            "templates": 10,
+            "payloadBytes": 1032,
+            "mapBytes": 5632
+          },
+          {
+            "applications": 262144,
+            "events": 54,
+            "templates": 10,
+            "payloadBytes": 1296,
+            "mapBytes": 5632
+          },
+          {
+            "applications": 262144,
+            "events": 71,
+            "templates": 11,
+            "payloadBytes": 1704,
+            "mapBytes": 6144
+          },
+          {
+            "applications": 262144,
+            "events": 81,
+            "templates": 13,
+            "payloadBytes": 1944,
+            "mapBytes": 7168
+          }
+        ],
+        "finalBuffers": {
+          "fields": 2097152,
+          "events": 8952,
+          "mapping": 41984,
+          "buffers": 2148088
+        },
+        "serializedBytes": 2154132
+      },
+      "observations": {
+        "flat": {
+          "stepMs": [
+            65.9781624999996,
+            76.70128750000003,
+            68.95605000000069,
+            73.70345000000088
+          ],
+          "replayMs": [
+            242.74079999999958,
+            233.97029999999359,
+            234.51030000000173,
+            245.05539999999746
+          ],
+          "buffers": {
+            "fields": 1048576,
+            "heads": 0,
+            "pages": 41943040,
+            "buffers": 42991616
+          },
+          "saved": 42996742,
+          "stepMedianMs": 71.32975000000079,
+          "replayMedianMs": 238.62555000000066,
+          "whyMedianUs": 420.5999999976484,
+          "whyP95Us": 908.4000000002561,
+          "queryCount": 512
+        },
+        "shared": {
+          "stepMs": [
+            84.93279999999959,
+            81.2869499999997,
+            82.4475250000005,
+            73.54362500000025
+          ],
+          "replayMs": [
+            293.7517000000007,
+            301.51660000000265,
+            286.2102999999988,
+            300.16539999999804
+          ],
+          "buffers": {
+            "fields": 1048576,
+            "heads": 1048576,
+            "pages": 11760,
+            "buffers": 2108912
+          },
+          "saved": 2114114,
+          "stepMedianMs": 81.8672375000001,
+          "replayMedianMs": 296.9585499999994,
+          "whyMedianUs": 388.5499999996682,
+          "whyP95Us": 823.9999999932479,
+          "queryCount": 512
+        },
+        "adaptive": {
+          "stepMs": [
+            93.12322500000028,
+            90.12587499999972,
+            91.95307500000035,
+            94.49485000000095
+          ],
+          "replayMs": [
+            309.2930999999953,
+            375.3983999999982,
+            316.0555999999997,
+            297.86900000000605
+          ],
+          "buffers": {
+            "fields": 2097152,
+            "heads": 2097152,
+            "pages": 11760,
+            "buffers": 4206064
+          },
+          "saved": 4211269,
+          "stepMedianMs": 92.53815000000031,
+          "replayMedianMs": 312.6743499999975,
+          "whyMedianUs": 422.55000000295695,
+          "whyP95Us": 910.3000000031898,
+          "queryCount": 512
+        },
+        "events": {
+          "stepMs": [
+            62.03794999999991,
+            71.90658749999966,
+            64.92352500000015,
+            61.435999999999694
+          ],
+          "replayMs": [
+            317.7730999999985,
+            313.6618000000017,
+            322.3145000000004,
+            317.22269999999844
+          ],
+          "buffers": {
+            "fields": 2097152,
+            "events": 8952,
+            "mapping": 41984,
+            "buffers": 2148088
+          },
+          "saved": 2154132,
+          "stepMedianMs": 63.48073750000003,
+          "replayMedianMs": 317.4978999999985,
+          "whyMedianUs": 410.3000000031898,
+          "whyP95Us": 970.500000003085,
+          "queryCount": 512
+        }
+      }
+    }
+  ]
+}

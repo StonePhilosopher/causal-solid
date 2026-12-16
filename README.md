@@ -24,7 +24,8 @@ This repository begins as a design and experiment space. It does not yet claim a
 
 The conserved 2-D keyed-plane experiment now includes dissolution and regrowth,
 a [three-layout comparison](experiments/layouts/README.md) against the plain
-grid, and [adaptive computation on uniform patches](experiments/adaptive/README.md).
+grid, [adaptive computation on uniform patches](experiments/adaptive/README.md),
+and [shared events with individual histories](experiments/shared-events/README.md).
 All fixtures use invented rules. The production representation remains open.
 
 ## Project boundaries
@@ -49,6 +50,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Complete dissolution, missing history and regrowth](experiments/regrowth/README.md)
 - [Measured storage, replay and ancestry queries](experiments/layouts/README.md)
 - [Computing a uniform patch once while preserving individual histories](experiments/adaptive/README.md)
+- [One event definition and a million site-specific applications](experiments/shared-events/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)
