@@ -41,10 +41,13 @@ function group(rows,parents) {
   return {heads,page:{data,links}}
 }
 
-export function header(model,t,prior,field,rows,applied) {
+export function header(model,t,prior,field,rows,applied,directBroth=false) {
   // The chain commits to all information required to reconstruct packet IDs.
   // Local group numbering, physical layout and world placement never enter it.
-  const input_broth_hash=digest('broth/v1',prior,Uint16Array.from(field,broth))
+  // Benchmark control only. Keep the original conversion as the default.
+  const pool=directBroth?new Uint16Array(field.length):Uint16Array.from(field,broth)
+  if (directBroth) for (let i=0;i<field.length;i++) pool[i]=broth(field[i])
+  const input_broth_hash=digest('broth/v1',prior,pool)
   const outputs_hash=digest('batch/v1',prior,rows,applied.next)
   return batchMetadata(model,t,prior,input_broth_hash,outputs_hash,applied)
 }
@@ -106,7 +109,7 @@ export class Store {
     }
     return rows
   }
-  advance(reverse=false,mode='dense') {
+  advance(reverse=false,mode='dense',{directBroth=false}={}) {
     assert(mode==='dense' || (this.#tree && mode==='adaptive'),'adaptive planning requires the Hilbert field')
     const model=this.model
     let rows,applied,newField,field
@@ -124,7 +127,7 @@ export class Store {
       applied=apply(model,field,rows)
       newField=this.#encode(applied.next)
     }
-    const meta=header(model,this.step,this.commitment,field,rows,applied)
+    const meta=header(model,this.step,this.commitment,field,rows,applied,directBroth)
     const {heads,page}=this.#heads?group(rows,this.#dense(this.#heads)):{heads:null,page:{data:rows}}
     const newHeads=heads?this.#encode(heads):null
     if (this.#tree) this.#stats.push(immutable({
