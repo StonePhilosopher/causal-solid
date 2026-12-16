@@ -10,9 +10,12 @@ export function why(store,site,phase='solid') {
   const {side,stock,drive,control,profile}=store.model, N=side**2
   const label=i=>side<=4?String.fromCharCode(65+i):String(i)
   const headers=store.headers, rows=new Map(), memo=new Map(), donors=new Map()
-  function log(i) {
+  // A seekable reader supplies just the application needed here. Existing
+  // stores still return one cached timeline per visited address.
+  function row(i,t) {
+    if (store.readRow) return store.readRow(i,t)
     if (!rows.has(i)) rows.set(i,store.timeline(i))
-    return rows.get(i)
+    return rows.get(i).subarray(t*WIDTH,(t+1)*WIDTH)
   }
   function source(i) {
     const n=Array.isArray(stock)?stock[i]:stock
@@ -27,7 +30,7 @@ export function why(store,site,phase='solid') {
   function react(i,t) {
     const key=t*N+i
     if (donors.has(key)) return donors.get(key)
-    const prev=at(i,t),record=log(i),off=t*WIDTH,delta=record[off+1]
+    const prev=at(i,t),record=row(i,t),delta=record[1]
     const a=prev.solid.slice(),b=prev.broth.slice()
     const kind=delta>0?'growth':'dissolution'
     // Growth appends packets in increasing label order. Removing the tail
@@ -39,7 +42,7 @@ export function why(store,site,phase='solid') {
     const send=[[],[],[],[]]
     let sent=0
     for (let d=0;d<4;d++) {
-      const grant=record[off+3+2*d]
+      const grant=record[3+2*d]
       if (grant<=0) continue
       send[d]=b.slice(sent,sent+grant)
       sent+=grant
@@ -55,10 +58,10 @@ export function why(store,site,phase='solid') {
     let held
     if (step===0) held=source(i)
     else {
-      const t=step-1, local=react(i,t)
+      const t=step-1,local=react(i,t),record=row(i,t)
       held={solid:local.solid,broth:local.broth.slice()}
       for (let d=0;d<4;d++) {
-        const amount=-log(i)[t*WIDTH+3+2*d]
+        const amount=-record[3+2*d]
         if (amount<=0) continue
         const j=neighbor(i,d,side),incoming=react(j,t).send[3-d]
         assert.equal(incoming.length,amount)
@@ -74,28 +77,27 @@ export function why(store,site,phase='solid') {
 
   const evidence=new Map()
   function brothParent(i,t) {
-    const record=log(i)
     for (let step=t;step>0;step--) {
-      const off=(step-1)*WIDTH
+      const record=row(i,step-1)
       // A net zero exchange still changes the broth's packet ancestry.
-      for (let k=1;k<WIDTH;k+=2) if (record[off+k]) return step
+      for (let k=1;k<WIDTH;k+=2) if (record[k]) return step
     }
     return 0
   }
   function account(t,from,d) {
     const key=(t*N+from)*4+d
     if (evidence.has(key)) return
-    const record=log(from),off=t*WIDTH,donor_dA=record[off+1]
+    const record=row(from,t),donor_dA=record[1]
     const donor_before=at(from,t).broth.length
-    const requested=record[off+2+2*d],granted=record[off+3+2*d]
+    const requested=record[2+2*d],granted=record[3+2*d]
     const donor_after=donor_before-donor_dA
     const competing=[]
     let total=requested
     for (let k=0;k<4;k++) {
-      const r=record[off+2+2*k]
+      const r=record[2+2*k]
       if (k===d || r<=0) continue
       total+=r
-      competing.push({to:label(neighbor(from,k,side)),requested:r,granted:record[off+3+2*k]})
+      competing.push({to:label(neighbor(from,k,side)),requested:r,granted:record[3+2*k]})
     }
     evidence.set(key,{event:t+1,from:label(from),to:label(neighbor(from,d,side)),
       donor_before,donor_dA,donor_after,donor_broth_parent:brothParent(from,t),
@@ -112,11 +114,11 @@ export function why(store,site,phase='solid') {
       return event
     })
   }))
-  const history=[],surface_to_substrate=[0],record=log(site)
+  const history=[],surface_to_substrate=[0]
   let latest_encounter_event=null,last_material_edit=0,erased=false
   const cls=surface(store.model,site)
   for (let t=0;t<store.step;t++) {
-    const offset=t*WIDTH,code=record[offset],dA=record[offset+1]
+    const record=row(site,t),code=record[0],dA=record[1]
     const prior=at(site,t), aligned=cls===t%4
     const available=drive[t]<0?prior.solid.length:prior.broth.length
     const bypass=!aligned && (profile==='mixed'||control==='bypass-predicate')
@@ -124,7 +126,7 @@ export function why(store,site,phase='solid') {
     for (let d=0;d<4;d++) {
       const j=neighbor(site,d,side)
       if (j<0) continue
-      const r=record[offset+2+2*d],g=record[offset+3+2*d]
+      const r=record[2+2*d],g=record[3+2*d]
       if (r<0 && !g && phase==='broth') account(t,j,3-d)
       edges.push({neighbor:label(j),direction:r<0?'in':r>0?'out':'idle',
         requested:Math.abs(r),granted:Math.abs(g),shortfall:Math.abs(r)-Math.abs(g)})
