@@ -41,11 +41,15 @@ function group(rows,parents) {
   return {heads,page:{data,links}}
 }
 
-function header(model,t,prior,field,rows,applied) {
+export function header(model,t,prior,field,rows,applied) {
   // The chain commits to all information required to reconstruct packet IDs.
   // Local group numbering, physical layout and world placement never enter it.
   const input_broth_hash=digest('broth/v1',prior,Uint16Array.from(field,broth))
   const outputs_hash=digest('batch/v1',prior,rows,applied.next)
+  return batchMetadata(model,t,prior,input_broth_hash,outputs_hash,applied)
+}
+
+export function batchMetadata(model,t,prior,input_broth_hash,outputs_hash,applied) {
   return immutable({id:t+1,parent:t,inputs_hash:prior,input_broth_hash,outputs_hash,
     rule:model.rule,step_order_id:model.step_order_id,dt:model.dt,
     totals:applied.totals,residual:applied.residual,E:{Ca:0,C:0,O:0,charge:0}})

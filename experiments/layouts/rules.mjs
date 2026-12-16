@@ -24,8 +24,11 @@ const versions={
   dt:1,rate:1,area:1,volume:1,transform:'flat',phase:'M',species:'M',rng:null,evidence:'invented',
 }
 
+// Extend only the one-packet regrowth control to a million-site stress test.
+const maxSide=profile=>profile==='mixed'?1024:512
+
 export function program(side,profile='modular') {
-  assert(Number.isInteger(side) && side>=4 && side<=512 && !(side & (side-1)))
+  assert(Number.isInteger(side) && side>=4 && side<=maxSide(profile) && !(side & (side-1)))
   assert(['modular','blocks','mixed'].includes(profile))
   const mixed=profile==='mixed'
   return {...versions,side,profile,control:'normal',stock:mixed?1:4,
@@ -44,7 +47,7 @@ export function fromFixture({sites,model}) {
 export function initial(model) {
   for (const [k,v] of Object.entries(versions)) assert.deepEqual(model[k],v,k)
   const n=model.side
-  assert(n>=2 && n<=512 && Number.isInteger(n) && !(n & (n-1)))
+  assert(n>=2 && n<=maxSide(model.profile) && Number.isInteger(n) && !(n & (n-1)))
   // Bound the local integer range even if all stock within reach converges.
   assert(model.drive.length<=9 && model.drive.every(v=>Number.isInteger(v) && Math.abs(v)<=8))
   if (model.profile==='reference') {
