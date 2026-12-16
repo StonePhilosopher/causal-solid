@@ -7,7 +7,7 @@ import { deserialize, serialize } from 'node:v8'
 import { controls, initial as four } from '../four-node/plane.mjs'
 import { cases, initial as donor } from '../interior-donor/fixture.mjs'
 import { specimen as regrowth } from '../regrowth/fixture.mjs'
-import { fromFixture, program } from '../layouts/rules.mjs'
+import { digest, fromFixture, program } from '../layouts/rules.mjs'
 import { Store } from '../layouts/store.mjs'
 import { why } from '../layouts/why.mjs'
 import { EventStore } from '../shared-events/store.mjs'
@@ -169,4 +169,28 @@ test('an exporter requires a verified source and independent expected tip',()=>{
   assert.throws(()=>exportArchive(serialize(raw),s.tip))
   const other=record(m,9,true)
   assert.deepEqual(exportArchive(bytes,s.tip),exportArchive(other.save(),s.tip))
+})
+
+test('the two shipped files reproduce their published answer digests with empty caches',()=>{
+  const read=name=>JSON.parse(fs.readFileSync(new URL(name,import.meta.url)))
+  const {results}=read('measurements.json')
+  const prior=read('../shared-events/million.json')
+  for (const name of ['million','denied']) {
+    const r=results.find(x=>name==='million'?x.side===1024:x.profile==='denied')
+    const path=new URL(name+'.csr',import.meta.url),n=r.side**2
+    const ids=Array.from({length:r.queries/2},(_,i)=>(i*7321+17)%n)
+    const answers=ids.map(i=>['solid','broth'].map(phase=>{
+      const {answer,stats,tip}=query(path,r.pin,i,phase)
+      assert.deepEqual(tip,r.tip)
+      if (name==='million') {
+        assert.deepEqual(tip,prior.tip)
+        assert.equal(stats.sites,1)
+        assert.equal(stats.replayed,9)
+        assert(stats.bytes<stats.fileBytes)
+      }
+      return answer
+    }))
+    assert.equal(digest(JSON.stringify(answers)),r.queryHash)
+    if (name==='million') assert.equal(r.queryHash,prior.queryHash)
+  }
 })

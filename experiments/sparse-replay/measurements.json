@@ -1,0 +1,1327 @@
+{
+  "runtime": "v24.15.0",
+  "platform": "win32",
+  "arch": "x64",
+  "repeats": 3,
+  "results": [
+    {
+      "profile": "four",
+      "side": 2,
+      "tip": {
+        "step": 5,
+        "commitment": "90dadefb115e92b18a75ac5b3cebd75862034b14b82e1d3750ff946b6ec08c06",
+        "mapping": "6527d6a1f6a772c7b9bff23670e2756f79c7c499e819e1eb3a4acdc5ef2a99b5"
+      },
+      "pin": "355068e0b3bf59cd897410cc6a67092e387b42bf9165bd7e1a3d88fa6d33e773",
+      "originalBytes": 4142,
+      "archiveBytes": 1687,
+      "sizes": {
+        "manifest": 1129,
+        "directory": 96,
+        "data": 462
+      },
+      "exportMs": 3.026699999999991,
+      "fullMs": [
+        1.4459000000000088,
+        1.25,
+        1.033699999999996
+      ],
+      "fullMedianMs": 1.25,
+      "sparseMs": {
+        "min": 0.35439999999999827,
+        "median": 0.4461999999999975,
+        "p95": 0.5782999999999987,
+        "max": 0.5782999999999987
+      },
+      "queries": 8,
+      "queryHash": "e9aa18c489b16a9a7d88057980483b2ccb166591d1cab31b3821a88b761c8184",
+      "matchedPublishedReference": false,
+      "metrics": {
+        "fileBytes": {
+          "min": 1687,
+          "median": 1687,
+          "p95": 1687,
+          "max": 1687
+        },
+        "bytes": {
+          "min": 1687,
+          "median": 1687,
+          "p95": 1687,
+          "max": 1687
+        },
+        "reads": {
+          "min": 6,
+          "median": 6,
+          "p95": 6,
+          "max": 6
+        },
+        "manifestBytes": {
+          "min": 1129,
+          "median": 1129,
+          "p95": 1129,
+          "max": 1129
+        },
+        "proofBytes": {
+          "min": 96,
+          "median": 96,
+          "p95": 96,
+          "max": 96
+        },
+        "dataBytes": {
+          "min": 462,
+          "median": 462,
+          "p95": 462,
+          "max": 462
+        },
+        "blocks": {
+          "min": 3,
+          "median": 3,
+          "p95": 3,
+          "max": 3
+        },
+        "events": {
+          "min": 5,
+          "median": 7,
+          "p95": 7,
+          "max": 7
+        },
+        "sites": {
+          "min": 1,
+          "median": 3,
+          "p95": 3,
+          "max": 3
+        },
+        "applications": {
+          "min": 5,
+          "median": 7,
+          "p95": 7,
+          "max": 7
+        },
+        "replayed": {
+          "min": 5,
+          "median": 5.5,
+          "p95": 6,
+          "max": 6
+        }
+      },
+      "probes": [
+        {
+          "site": 1,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            2,
+            0
+          ],
+          "outcomes": [
+            [
+              "transfer"
+            ],
+            [
+              "growth"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 1687,
+            "bytes": 1687,
+            "reads": 6,
+            "manifestBytes": 1129,
+            "proofBytes": 96,
+            "dataBytes": 462,
+            "blocks": 3,
+            "events": 7,
+            "sites": 3,
+            "applications": 7,
+            "replayed": 6
+          }
+        }
+      ]
+    },
+    {
+      "profile": "denied",
+      "side": 4,
+      "tip": {
+        "step": 1,
+        "commitment": "16651b3bd19404285ae8f65631d69d23b79b981d58dc94b60f56cbfe4a537450",
+        "mapping": "02f117f69c7837eb3cd915ce2a1269c81496cefa29503db141a16264998fb214"
+      },
+      "pin": "23185f53d421170442b2c1a4d9907f4dbffbb5794ee9b059bdf8e73e93e57990",
+      "originalBytes": 1637,
+      "archiveBytes": 936,
+      "sizes": {
+        "manifest": 716,
+        "directory": 32,
+        "data": 188
+      },
+      "exportMs": 1.9861999999999966,
+      "fullMs": [
+        0.9675999999999902,
+        0.7560000000000002,
+        0.6371000000000038
+      ],
+      "fullMedianMs": 0.7560000000000002,
+      "sparseMs": {
+        "min": 0.2504999999999882,
+        "median": 0.2806500000000014,
+        "p95": 0.35200000000000387,
+        "max": 0.3626999999999896
+      },
+      "queries": 32,
+      "queryHash": "fbeb9378cc1f49a5e2be14133a39fbc1870dc82bb2c0b442e80c36d4e302fe3d",
+      "matchedPublishedReference": false,
+      "metrics": {
+        "fileBytes": {
+          "min": 936,
+          "median": 936,
+          "p95": 936,
+          "max": 936
+        },
+        "bytes": {
+          "min": 936,
+          "median": 936,
+          "p95": 936,
+          "max": 936
+        },
+        "reads": {
+          "min": 4,
+          "median": 4,
+          "p95": 4,
+          "max": 4
+        },
+        "manifestBytes": {
+          "min": 716,
+          "median": 716,
+          "p95": 716,
+          "max": 716
+        },
+        "proofBytes": {
+          "min": 32,
+          "median": 32,
+          "p95": 32,
+          "max": 32
+        },
+        "dataBytes": {
+          "min": 188,
+          "median": 188,
+          "p95": 188,
+          "max": 188
+        },
+        "blocks": {
+          "min": 1,
+          "median": 1,
+          "p95": 1,
+          "max": 1
+        },
+        "events": {
+          "min": 1,
+          "median": 1,
+          "p95": 5,
+          "max": 5
+        },
+        "sites": {
+          "min": 1,
+          "median": 1,
+          "p95": 5,
+          "max": 5
+        },
+        "applications": {
+          "min": 1,
+          "median": 1,
+          "p95": 5,
+          "max": 5
+        },
+        "replayed": {
+          "min": 1,
+          "median": 1,
+          "p95": 2,
+          "max": 2
+        }
+      },
+      "probes": [
+        {
+          "site": 1,
+          "phase": "broth",
+          "status": "known_absence",
+          "edits": [
+            0
+          ],
+          "outcomes": [
+            [
+              "known_inactivity"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 936,
+            "bytes": 936,
+            "reads": 4,
+            "manifestBytes": 716,
+            "proofBytes": 32,
+            "dataBytes": 188,
+            "blocks": 1,
+            "events": 1,
+            "sites": 1,
+            "applications": 1,
+            "replayed": 1
+          }
+        },
+        {
+          "site": 10,
+          "phase": "broth",
+          "status": "known_absence",
+          "edits": [
+            0
+          ],
+          "outcomes": [
+            [
+              "prevented_transfer"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 936,
+            "bytes": 936,
+            "reads": 4,
+            "manifestBytes": 716,
+            "proofBytes": 32,
+            "dataBytes": 188,
+            "blocks": 1,
+            "events": 5,
+            "sites": 5,
+            "applications": 5,
+            "replayed": 2
+          }
+        }
+      ]
+    },
+    {
+      "profile": "blocks",
+      "side": 512,
+      "tip": {
+        "step": 8,
+        "commitment": "30f1790342ebd105f4e8290073c0bd85b9194981df93c2e19a479baf7460c1f3",
+        "mapping": "51b39ba3b2bf756d1fcf788efec261ceb15fc06f6bac97125cb7859095fe4689"
+      },
+      "pin": "31bc539c309e4a2e6c82bc7ca462005b4e1138eb96dfa56641a6f07ce1f815d0",
+      "originalBytes": 28201,
+      "archiveBytes": 27678,
+      "sizes": {
+        "manifest": 1782,
+        "directory": 3712,
+        "data": 22184
+      },
+      "exportMs": 480.52150000000006,
+      "fullMs": [
+        426.1859999999999,
+        442.403,
+        433.8589999999999
+      ],
+      "fullMedianMs": 433.8589999999999,
+      "sparseMs": {
+        "min": 0.4191000000000713,
+        "median": 0.4736999999998943,
+        "p95": 0.6157000000000608,
+        "max": 3.8979000000003907
+      },
+      "queries": 256,
+      "queryHash": "dd858cf8be858a6646065d96fe9aa9a096b913c5ac7087768e415a6502cd6ef4",
+      "matchedPublishedReference": true,
+      "metrics": {
+        "fileBytes": {
+          "min": 27678,
+          "median": 27678,
+          "p95": 27678,
+          "max": 27678
+        },
+        "bytes": {
+          "min": 8886,
+          "median": 9718,
+          "p95": 9718,
+          "max": 10294
+        },
+        "reads": {
+          "min": 29,
+          "median": 32,
+          "p95": 32,
+          "max": 35
+        },
+        "manifestBytes": {
+          "min": 1782,
+          "median": 1782,
+          "p95": 1782,
+          "max": 1782
+        },
+        "proofBytes": {
+          "min": 3072,
+          "median": 3712,
+          "p95": 3712,
+          "max": 3712
+        },
+        "dataBytes": {
+          "min": 4032,
+          "median": 4224,
+          "p95": 4224,
+          "max": 4800
+        },
+        "blocks": {
+          "min": 21,
+          "median": 22,
+          "p95": 22,
+          "max": 25
+        },
+        "events": {
+          "min": 8,
+          "median": 8,
+          "p95": 8,
+          "max": 10
+        },
+        "sites": {
+          "min": 1,
+          "median": 1,
+          "p95": 1,
+          "max": 2
+        },
+        "applications": {
+          "min": 8,
+          "median": 8,
+          "p95": 8,
+          "max": 12
+        },
+        "replayed": {
+          "min": 8,
+          "median": 8,
+          "p95": 8,
+          "max": 12
+        }
+      },
+      "probes": [
+        {
+          "site": 0,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            5,
+            1,
+            0
+          ],
+          "outcomes": [
+            [
+              "growth"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "dissolution"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 27678,
+            "bytes": 9398,
+            "reads": 30,
+            "manifestBytes": 1782,
+            "proofBytes": 3584,
+            "dataBytes": 4032,
+            "blocks": 21,
+            "events": 8,
+            "sites": 1,
+            "applications": 8,
+            "replayed": 8
+          }
+        },
+        {
+          "site": 1,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            5,
+            1,
+            0
+          ],
+          "outcomes": [
+            [
+              "growth"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "dissolution"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 27678,
+            "bytes": 9398,
+            "reads": 30,
+            "manifestBytes": 1782,
+            "proofBytes": 3584,
+            "dataBytes": 4032,
+            "blocks": 21,
+            "events": 8,
+            "sites": 1,
+            "applications": 8,
+            "replayed": 8
+          }
+        },
+        {
+          "site": 127,
+          "phase": "broth",
+          "status": "present",
+          "edits": [
+            5,
+            1,
+            0
+          ],
+          "outcomes": [
+            [
+              "growth",
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "dissolution"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 27678,
+            "bytes": 9590,
+            "reads": 31,
+            "manifestBytes": 1782,
+            "proofBytes": 3584,
+            "dataBytes": 4224,
+            "blocks": 22,
+            "events": 10,
+            "sites": 2,
+            "applications": 10,
+            "replayed": 9
+          }
+        }
+      ]
+    },
+    {
+      "profile": "modular",
+      "side": 512,
+      "tip": {
+        "step": 8,
+        "commitment": "6bbfae43d9855566ed73c55f38438ee5319ac444a0c2abc8ae2e1aaa01a5ac49",
+        "mapping": "31109e1d6ce513826026bdc625d014bb04c77fae86bc14a40a0bf04073231600"
+      },
+      "pin": "20a0590416797f25953b17951f51ec0adf2db313d6cac36237420be7079c9665",
+      "originalBytes": 2154132,
+      "archiveBytes": 61568,
+      "sizes": {
+        "manifest": 2120,
+        "directory": 8512,
+        "data": 50936
+      },
+      "exportMs": 694.1848,
+      "fullMs": [
+        800.3841000000002,
+        731.6683000000003,
+        716.7461000000003
+      ],
+      "fullMedianMs": 731.6683000000003,
+      "sparseMs": {
+        "min": 0.9609000000000378,
+        "median": 1.3756499999994958,
+        "p95": 2.412000000000262,
+        "max": 3.808899999999994
+      },
+      "queries": 256,
+      "queryHash": "afa4e4dc41cfd3a323b11697bf48179817909076fd5d901d34ae33972fec4ccd",
+      "matchedPublishedReference": true,
+      "metrics": {
+        "fileBytes": {
+          "min": 61568,
+          "median": 61568,
+          "p95": 61568,
+          "max": 61568
+        },
+        "bytes": {
+          "min": 18568,
+          "median": 18952,
+          "p95": 20104,
+          "max": 22792
+        },
+        "reads": {
+          "min": 61,
+          "median": 63,
+          "p95": 69,
+          "max": 84
+        },
+        "manifestBytes": {
+          "min": 2120,
+          "median": 2120,
+          "p95": 2120,
+          "max": 2120
+        },
+        "proofBytes": {
+          "min": 7168,
+          "median": 8192,
+          "p95": 8192,
+          "max": 8192
+        },
+        "dataBytes": {
+          "min": 8256,
+          "median": 8640,
+          "p95": 9792,
+          "max": 13056
+        },
+        "blocks": {
+          "min": 43,
+          "median": 45,
+          "p95": 51,
+          "max": 68
+        },
+        "events": {
+          "min": 30,
+          "median": 31,
+          "p95": 36,
+          "max": 82
+        },
+        "sites": {
+          "min": 53,
+          "median": 80,
+          "p95": 100,
+          "max": 100
+        },
+        "applications": {
+          "min": 187,
+          "median": 273,
+          "p95": 387,
+          "max": 387
+        },
+        "replayed": {
+          "min": 131,
+          "median": 187,
+          "p95": 276,
+          "max": 276
+        }
+      },
+      "probes": [
+        {
+          "site": 0,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            5,
+            1,
+            0
+          ],
+          "outcomes": [
+            [
+              "growth",
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "dissolution"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "known_inactivity"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 61568,
+            "bytes": 13896,
+            "reads": 45,
+            "manifestBytes": 2120,
+            "proofBytes": 5632,
+            "dataBytes": 6144,
+            "blocks": 32,
+            "events": 24,
+            "sites": 8,
+            "applications": 24,
+            "replayed": 16
+          }
+        },
+        {
+          "site": 1,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            6,
+            2,
+            0
+          ],
+          "outcomes": [
+            [
+              "transfer"
+            ],
+            [
+              "growth",
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "known_inactivity"
+            ],
+            [
+              "dissolution",
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 61568,
+            "bytes": 21960,
+            "reads": 82,
+            "manifestBytes": 2120,
+            "proofBytes": 7168,
+            "dataBytes": 12672,
+            "blocks": 66,
+            "events": 81,
+            "sites": 32,
+            "applications": 128,
+            "replayed": 92
+          }
+        },
+        {
+          "site": 127,
+          "phase": "broth",
+          "status": "present",
+          "edits": [
+            8,
+            4,
+            0
+          ],
+          "outcomes": [
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "growth",
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "transfer"
+            ],
+            [
+              "dissolution",
+              "transfer"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 61568,
+            "bytes": 21960,
+            "reads": 82,
+            "manifestBytes": 2120,
+            "proofBytes": 7168,
+            "dataBytes": 12672,
+            "blocks": 66,
+            "events": 73,
+            "sites": 62,
+            "applications": 223,
+            "replayed": 160
+          }
+        }
+      ]
+    },
+    {
+      "profile": "mixed",
+      "side": 512,
+      "tip": {
+        "step": 9,
+        "commitment": "85cc4f5b65d417fd60d2ec054776bcc95d68c4d3082e9f91332dd5495e4d8e3b",
+        "mapping": "8b11487985fd9d8082d9f7ec5c8d58e2bb77990fef31e074fbffa4ddcf1033b5"
+      },
+      "pin": "4bc3d2468d7c9394562768ffc9fc5c726f1ede2d47bb08dc4a766456380cb064",
+      "originalBytes": 9577,
+      "archiveBytes": 4916,
+      "sizes": {
+        "manifest": 1508,
+        "directory": 512,
+        "data": 2896
+      },
+      "exportMs": 458.5560999999998,
+      "fullMs": [
+        443.58250000000044,
+        428.28009999999995,
+        430.3843999999999
+      ],
+      "fullMedianMs": 430.3843999999999,
+      "sparseMs": {
+        "min": 0.30010000000038417,
+        "median": 0.3463999999994485,
+        "p95": 0.5110999999997148,
+        "max": 0.6565000000009604
+      },
+      "queries": 256,
+      "queryHash": "33b7c239b9570cfda82d8c9b71f44fc84a2d2a9a0af13b855b0395c4bc9a34f6",
+      "matchedPublishedReference": true,
+      "metrics": {
+        "fileBytes": {
+          "min": 4916,
+          "median": 4916,
+          "p95": 4916,
+          "max": 4916
+        },
+        "bytes": {
+          "min": 3172,
+          "median": 3364,
+          "p95": 3364,
+          "max": 3364
+        },
+        "reads": {
+          "min": 9,
+          "median": 10,
+          "p95": 10,
+          "max": 10
+        },
+        "manifestBytes": {
+          "min": 1508,
+          "median": 1508,
+          "p95": 1508,
+          "max": 1508
+        },
+        "proofBytes": {
+          "min": 512,
+          "median": 512,
+          "p95": 512,
+          "max": 512
+        },
+        "dataBytes": {
+          "min": 1152,
+          "median": 1344,
+          "p95": 1344,
+          "max": 1344
+        },
+        "blocks": {
+          "min": 6,
+          "median": 7,
+          "p95": 7,
+          "max": 7
+        },
+        "events": {
+          "min": 9,
+          "median": 9,
+          "p95": 9,
+          "max": 9
+        },
+        "sites": {
+          "min": 1,
+          "median": 1,
+          "p95": 1,
+          "max": 1
+        },
+        "applications": {
+          "min": 9,
+          "median": 9,
+          "p95": 9,
+          "max": 9
+        },
+        "replayed": {
+          "min": 9,
+          "median": 9,
+          "p95": 9,
+          "max": 9
+        }
+      },
+      "probes": [
+        {
+          "site": 0,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            9,
+            5,
+            1,
+            0
+          ],
+          "outcomes": [
+            [
+              "growth"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "dissolution"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "growth"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 4916,
+            "bytes": 3172,
+            "reads": 9,
+            "manifestBytes": 1508,
+            "proofBytes": 512,
+            "dataBytes": 1152,
+            "blocks": 6,
+            "events": 9,
+            "sites": 1,
+            "applications": 9,
+            "replayed": 9
+          }
+        },
+        {
+          "site": 1,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            9,
+            0
+          ],
+          "outcomes": [
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "growth"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 4916,
+            "bytes": 3172,
+            "reads": 9,
+            "manifestBytes": 1508,
+            "proofBytes": 512,
+            "dataBytes": 1152,
+            "blocks": 6,
+            "events": 9,
+            "sites": 1,
+            "applications": 9,
+            "replayed": 9
+          }
+        },
+        {
+          "site": 127,
+          "phase": "broth",
+          "status": "known_absence",
+          "edits": [
+            9,
+            0
+          ],
+          "outcomes": [
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "growth"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 4916,
+            "bytes": 3364,
+            "reads": 10,
+            "manifestBytes": 1508,
+            "proofBytes": 512,
+            "dataBytes": 1344,
+            "blocks": 7,
+            "events": 9,
+            "sites": 1,
+            "applications": 9,
+            "replayed": 9
+          }
+        }
+      ]
+    },
+    {
+      "profile": "mixed",
+      "side": 1024,
+      "tip": {
+        "step": 9,
+        "commitment": "de4f407ddab0b141252dd7c58c3717ad9491f82452d8067379726e2bef9e868c",
+        "mapping": "98279003a9f3927fdd496a15bc8ec46d632d178ce8ce0c60e2100f9291bcd90e"
+      },
+      "pin": "fd9efc141931c5b9021d5e9fc14e643a25e54fcdd4ffe398b6dcc757670e1f99",
+      "originalBytes": 12137,
+      "archiveBytes": 7949,
+      "sizes": {
+        "manifest": 1565,
+        "directory": 928,
+        "data": 5456
+      },
+      "exportMs": 1695.3908999999985,
+      "fullMs": [
+        1729.7654000000002,
+        1711.4827999999998,
+        1683.8680000000004
+      ],
+      "fullMedianMs": 1711.4827999999998,
+      "sparseMs": {
+        "min": 0.29030000000057044,
+        "median": 0.35084999999980937,
+        "p95": 0.530800000000454,
+        "max": 0.6257999999997992
+      },
+      "queries": 256,
+      "queryHash": "5121522df9fe0313fa771d933b6191da0390cb071be6a04cb7e933d3d59f52c3",
+      "matchedPublishedReference": true,
+      "metrics": {
+        "fileBytes": {
+          "min": 7949,
+          "median": 7949,
+          "p95": 7949,
+          "max": 7949
+        },
+        "bytes": {
+          "min": 3645,
+          "median": 3837,
+          "p95": 3837,
+          "max": 3837
+        },
+        "reads": {
+          "min": 10,
+          "median": 11,
+          "p95": 11,
+          "max": 11
+        },
+        "manifestBytes": {
+          "min": 1565,
+          "median": 1565,
+          "p95": 1565,
+          "max": 1565
+        },
+        "proofBytes": {
+          "min": 928,
+          "median": 928,
+          "p95": 928,
+          "max": 928
+        },
+        "dataBytes": {
+          "min": 1152,
+          "median": 1344,
+          "p95": 1344,
+          "max": 1344
+        },
+        "blocks": {
+          "min": 6,
+          "median": 7,
+          "p95": 7,
+          "max": 7
+        },
+        "events": {
+          "min": 9,
+          "median": 9,
+          "p95": 9,
+          "max": 9
+        },
+        "sites": {
+          "min": 1,
+          "median": 1,
+          "p95": 1,
+          "max": 1
+        },
+        "applications": {
+          "min": 9,
+          "median": 9,
+          "p95": 9,
+          "max": 9
+        },
+        "replayed": {
+          "min": 9,
+          "median": 9,
+          "p95": 9,
+          "max": 9
+        }
+      },
+      "probes": [
+        {
+          "site": 0,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            9,
+            5,
+            1,
+            0
+          ],
+          "outcomes": [
+            [
+              "growth"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "dissolution"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "growth"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 7949,
+            "bytes": 3645,
+            "reads": 10,
+            "manifestBytes": 1565,
+            "proofBytes": 928,
+            "dataBytes": 1152,
+            "blocks": 6,
+            "events": 9,
+            "sites": 1,
+            "applications": 9,
+            "replayed": 9
+          }
+        },
+        {
+          "site": 1,
+          "phase": "solid",
+          "status": "present",
+          "edits": [
+            9,
+            0
+          ],
+          "outcomes": [
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "growth"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 7949,
+            "bytes": 3645,
+            "reads": 10,
+            "manifestBytes": 1565,
+            "proofBytes": 928,
+            "dataBytes": 1152,
+            "blocks": 6,
+            "events": 9,
+            "sites": 1,
+            "applications": 9,
+            "replayed": 9
+          }
+        },
+        {
+          "site": 255,
+          "phase": "broth",
+          "status": "known_absence",
+          "edits": [
+            9,
+            0
+          ],
+          "outcomes": [
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "reaction_blocked"
+            ],
+            [
+              "growth"
+            ]
+          ],
+          "stats": {
+            "fileBytes": 7949,
+            "bytes": 3837,
+            "reads": 11,
+            "manifestBytes": 1565,
+            "proofBytes": 928,
+            "dataBytes": 1344,
+            "blocks": 7,
+            "events": 9,
+            "sites": 1,
+            "applications": 9,
+            "replayed": 9
+          }
+        }
+      ]
+    }
+  ]
+}

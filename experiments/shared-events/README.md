@@ -81,3 +81,5 @@ The million-node command runs the dense reference and queries both phases at eve
 Storage cost depends on the direction of repeated patterns. In a separate 512 × 512 encoding check, alternating vertical stripes needed one 512-byte sequence of slots. Transposing the input to horizontal stripes needed two such sequences and a 512-byte selector. The mapping tripled to 1,536 bytes. Both cases had the same two definitions and reproduced the dense decisions for their own inputs.
 
 A changing address, a remeshed surface or a page omitting inactive sites would need a different predecessor rule. The current format cannot silently skip a page. SHA-256 still reads the complete canonical byte sequence, even when the underlying rows repeat.
+
+The [sparse replay experiment](../sparse-replay/README.md) keeps that complete coverage and tests how much evidence a reader needs to retrieve for one node.
