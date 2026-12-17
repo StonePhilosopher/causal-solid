@@ -1,0 +1,189 @@
+{
+  "model": {
+    "rule": "home-packet/v1",
+    "step_order_id": "one-operation/v1",
+    "root": "square-2x2/v1",
+    "address": "intrinsic-uv/v1",
+    "lineage": "spatial-predecessor/v1",
+    "boundary": "closed",
+    "transform": "flat",
+    "phase": "M",
+    "species": "M",
+    "formula": {
+      "Ca": 1,
+      "C": 1,
+      "O": 3,
+      "charge": 0
+    },
+    "transport": "off",
+    "area_per_site": 1,
+    "volume_per_site": 1,
+    "rate": 1,
+    "dt": 1,
+    "evidence": "invented"
+  },
+  "step": 6,
+  "live": {
+    "A": {
+      "born": 6,
+      "area": 1,
+      "volume": 1,
+      "solid": 1,
+      "broth": 0,
+      "packets": 1,
+      "head": "0436b451b18d8fe2e96d59e3b3960dcecace5264f94d0f1e544d09c203dce872"
+    },
+    "B": {
+      "born": 6,
+      "area": 1,
+      "volume": 1,
+      "solid": 1,
+      "broth": 0,
+      "packets": 2,
+      "head": "0436b451b18d8fe2e96d59e3b3960dcecace5264f94d0f1e544d09c203dce872"
+    },
+    "C": {
+      "born": 6,
+      "area": 1,
+      "volume": 1,
+      "solid": 1,
+      "broth": 0,
+      "packets": 4,
+      "head": "0436b451b18d8fe2e96d59e3b3960dcecace5264f94d0f1e544d09c203dce872"
+    },
+    "D": {
+      "born": 6,
+      "area": 1,
+      "volume": 1,
+      "solid": 1,
+      "broth": 0,
+      "packets": 8,
+      "head": "0436b451b18d8fe2e96d59e3b3960dcecace5264f94d0f1e544d09c203dce872"
+    }
+  },
+  "events": {
+    "172b9c08ac11d8653a62fd922d7c507238344bb8525d74ce8bebcaf3626715e0": {
+      "step": 0,
+      "pre": null,
+      "command": {
+        "kind": "initial"
+      },
+      "from": {}
+    },
+    "f40936fa07e52f594a2026941f656db3f58b50be1f16e69d902def6f4d1f1f29": {
+      "step": 1,
+      "pre": "99e80cf06f3a8ed11cb48686071f0964cd20e7f496e86d09536ae8d50f2c6b2b",
+      "command": {
+        "kind": "split"
+      },
+      "from": {
+        "P": {
+          "born": 0,
+          "head": "172b9c08ac11d8653a62fd922d7c507238344bb8525d74ce8bebcaf3626715e0"
+        }
+      }
+    },
+    "6cc6b2ea21a782ca8eba95febbda376c950aef84e33676a1554304375a5cfce7": {
+      "step": 2,
+      "pre": "bd03b441d56226ed42b0c31b0395b2c08c4a7d055a9dbec96d7433ebecf282d4",
+      "command": {
+        "kind": "growth",
+        "sites": "A"
+      },
+      "from": {
+        "A": {
+          "born": 1,
+          "head": "f40936fa07e52f594a2026941f656db3f58b50be1f16e69d902def6f4d1f1f29"
+        }
+      },
+      "receipts": {
+        "A": {
+          "key_fit": true,
+          "reason": "permitted",
+          "delta": 1
+        }
+      }
+    },
+    "a5ab0f99c884a256ba4d42f22c83bc4d84615c27bee507bc3cf60017ea769f0d": {
+      "step": 3,
+      "pre": "4db5fb51e0c03e825be6f2c31ddbf50107eda0aef6267545f551eea003166bdb",
+      "command": {
+        "kind": "dissolution",
+        "sites": "A"
+      },
+      "from": {
+        "A": {
+          "born": 1,
+          "head": "6cc6b2ea21a782ca8eba95febbda376c950aef84e33676a1554304375a5cfce7"
+        }
+      },
+      "receipts": {
+        "A": {
+          "key_fit": true,
+          "reason": "permitted",
+          "delta": -1
+        }
+      }
+    },
+    "28231a8f497630265798aeada0e95900a9bcd38c8faf0da248704a94f86415f6": {
+      "step": 4,
+      "pre": "69aee9d04b9276a3639164cb31a016c22139e2aa44c73c04e754d3ecffae9477",
+      "command": {
+        "kind": "merge"
+      },
+      "from": {
+        "A": {
+          "born": 1,
+          "head": "a5ab0f99c884a256ba4d42f22c83bc4d84615c27bee507bc3cf60017ea769f0d"
+        },
+        "B": {
+          "born": 1,
+          "head": "f40936fa07e52f594a2026941f656db3f58b50be1f16e69d902def6f4d1f1f29"
+        },
+        "C": {
+          "born": 1,
+          "head": "f40936fa07e52f594a2026941f656db3f58b50be1f16e69d902def6f4d1f1f29"
+        },
+        "D": {
+          "born": 1,
+          "head": "f40936fa07e52f594a2026941f656db3f58b50be1f16e69d902def6f4d1f1f29"
+        }
+      }
+    },
+    "9c1200c24c1daf59df532a37a32041d4f0f4e886704f77f47ce79ca9587291f7": {
+      "step": 5,
+      "pre": "37122890c34d9c2fd1b9742c05d4b8da56bb058106a1b68a94719f48badd29a3",
+      "command": {
+        "kind": "growth",
+        "sites": "ABCD"
+      },
+      "from": {
+        "P": {
+          "born": 4,
+          "head": "28231a8f497630265798aeada0e95900a9bcd38c8faf0da248704a94f86415f6"
+        }
+      },
+      "receipts": {
+        "P": {
+          "key_fit": true,
+          "reason": "permitted",
+          "delta": 4
+        }
+      }
+    },
+    "0436b451b18d8fe2e96d59e3b3960dcecace5264f94d0f1e544d09c203dce872": {
+      "step": 6,
+      "pre": "469057fa75eb428bbb7e831e1a05ad83414a1cec858e5d1bc6822244ec7c9dd3",
+      "command": {
+        "kind": "split"
+      },
+      "from": {
+        "P": {
+          "born": 4,
+          "head": "9c1200c24c1daf59df532a37a32041d4f0f4e886704f77f47ce79ca9587291f7"
+        }
+      }
+    }
+  },
+  "tip": "7931cfb4ce20c3ff10a8cba69544737c59ee62dbcca8ed6c1fa74afe48ed95c4"
+}

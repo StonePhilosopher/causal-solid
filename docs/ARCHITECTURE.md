@@ -193,3 +193,18 @@ The [regrowth control](../experiments/regrowth/README.md) directly checks
 that boundary. In these tests phase, measure, transform, chemistry and rules
 are uniform or recoverable from coordinates. Heterogeneous versions would
 need explicit compatibility checks before merging.
+
+### Location and node lifetime
+
+The [reversible subdivision fixture](../experiments/resolution/README.md)
+keeps the address of a location stable while its live owner changes.
+The owner of A follows `P@0 → A@1 → P@4 → A@6`. The birth step
+distinguishes successive lifetimes of the same named patch.
+
+A merge retains a predecessor for every child address. The next shared
+reaction can read just the parent quantities when all inputs to its rule
+are uniform. Later, a query carries its address back across the merge to
+select the appropriate predecessor. Structural changes belong to the
+ownership history. Only actual packet movement enters material ancestry.
+This condition would need revisiting for any rule that depends on local
+history, including a rate that changes after prior dissolution.
