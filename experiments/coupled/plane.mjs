@@ -97,7 +97,7 @@ export function initial(input=cases.coupled,{layout=grid}={}) {
 }
 
 // Evaluate once per live reactive node. A pulse is uniform across Q.
-function decide(n,{height:target,drive}) {
+export function decide(n,{height:target,drive}) {
   const surface=n.solid/n.area,broth=n.broth/n.volume
   const aligned=surface===target
   const available=drive<0?surface:broth
@@ -112,8 +112,7 @@ function decide(n,{height:target,drive}) {
 
 function react(state,order) {
   const {model}=state,step=state.step+1
-  const live={...state.live},fluid={...state.fluid},solid={...state.solid}
-  const decisions={},applications={}
+  const live={...state.live},decisions={}
   const sites=[...order].filter(s=>quadrant.includes(s))
   for (const name of live.Q?['Q']:sites) {
     const n=state.live[name]
@@ -121,10 +120,16 @@ function react(state,order) {
     decisions[name]=d
     live[name]=node(n.born,d.surface+d.dA,d.broth+d.dB,n.area)
   }
+  const {solid,fluid,applications}=applyReactions(state,sites,s=>decisions[patchAt(state.live,s)].dA)
+  return {post:{model,step,live,solid,fluid},decisions,applications}
+}
+
+export function applyReactions(state,sites,amount) {
+  const step=state.step+1,fluid={...state.fluid},solid={...state.solid},applications={}
   // Choose every packet from the unchanged phase maps. Layer birth is
   // current state because later dissolution needs it even with no archive.
   for (const s of sites) {
-    const {dA}=decisions[patchAt(state.live,s)]
+    const dA=amount(s)
     if (!dA) continue
     const pool=dA>0?Object.keys(state.fluid).filter(id=>state.fluid[id]===s).sort():
       Object.keys(state.solid).filter(id=>state.solid[id].site===s).sort().reverse()
@@ -137,7 +142,7 @@ function react(state,order) {
       else { delete solid[id]; fluid[id]=s }
     }
   }
-  return {post:{model,step,live,solid,fluid},decisions,applications}
+  return {solid,fluid,applications}
 }
 
 function partition({live,step},delta) {

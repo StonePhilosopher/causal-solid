@@ -6,8 +6,8 @@ import { quadrant } from '../coarse-fine/faces.mjs'
 import { hash } from '../four-node/plane.mjs'
 import { check } from './plane.mjs'
 
-function chain(state,pin) {
-  check(state,pin)
+export function chain(state,pin,verify=check) {
+  verify(state,pin)
   const events=[]
   let head=state.head
   for (let t=state.step;t>=0;t--) {
@@ -23,7 +23,7 @@ const decision=(event,s)=>quadrant.includes(s)?event.decisions.Q ?? event.decisi
 
 // Either end can have created the gradient. Preserve both, even when a
 // claim lost its allocation and there is no material to trace.
-function supply(e,r,broth,prior) {
+function supply(e,r,broth,prior,decision) {
   const {edge,from,to,requested,granted,shortfall,available,total_requested,base,remainder}=r
   const donor=decision(e,from),receiver=decision(e,to)
   const result={event:e.step,from,to,requested,granted,shortfall,
@@ -42,12 +42,21 @@ function supply(e,r,broth,prior) {
 
 function read(state,pin,at) {
   const events=chain(state,pin)
+  return histories(events,at,state.model.transport,{
+    reactive:quadrant,decision,
+    initialOwner:site=>(quadrant.includes(site)?'Q':site)+'@0',
+    nextOwner:(e,site,current)=>e.change==='keep'?current:(e.change==='merge'?'Q':site)+'@'+e.step,
+  })
+}
+
+// The ledger describes motion and phase changes. The spatial representation
+// supplies the decision and owner at each permanent address.
+export function histories(events,at,transport,{reactive,decision,initialOwner,nextOwner}) {
   const sites={},packets={},prior={},claims=[],broth={...events[0].stock}
   for (const site of grid) {
-    const owner=quadrant.includes(site)?'Q':site
-    sites[site]={site,owner:owner+'@0',checks:[],latest_encounter_event:null,
+    sites[site]={site,owner:initialOwner(site),checks:[],latest_encounter_event:null,
       material_origin_event:null,last_material_edit:0,surface_to_substrate:[0],
-      transport_enabled:state.model.transport}
+      transport_enabled:transport}
     prior[site]=0
     for (let i=1;i<=broth[site];i++) {
       const packet=site+'.'+i
@@ -56,8 +65,8 @@ function read(state,pin,at) {
   }
   for (let t=1;t<=at;t++) {
     const e=events[t]
-    for (const r of e.rows) if (r.requested) claims.push({row:r,info:supply(e,r,broth,prior)})
-    for (const site of quadrant) {
+    for (const r of e.rows) if (r.requested) claims.push({row:r,info:supply(e,r,broth,prior,decision)})
+    for (const site of reactive) {
       const q=sites[site],d=decision(e,site),ids=e.applications[site] ?? []
       assert.equal(ids.length,Math.abs(d.dA))
       q.checks.push({event:t,owner:q.owner,...d,packet_ids:ids})
@@ -74,7 +83,7 @@ function read(state,pin,at) {
           p.path.push({event:t,kind:d.reaction,site,delta:d.dA})
         }
       }
-      if (e.change!=='keep') q.owner=(e.change==='merge'?'Q':site)+'@'+t
+      q.owner=nextOwner(e,site,q.owner)
     }
     for (const {from,to,packet_ids,granted} of e.rows) {
       assert.equal(packet_ids.length,granted)

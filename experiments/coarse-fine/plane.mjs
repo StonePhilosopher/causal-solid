@@ -80,9 +80,13 @@ export function initial(stock,{layout=grid}={}) {
 // A coarse face has as many independent unit requests as its overlap length.
 // Budget and label each request at its actual donor location.
 export function planTransport({live,locations},options) {
-  const rows=contacts(live,options), outgoing=new Map()
+  return allocateFaces(contacts(live,options),s=>concentration(live,s),locations)
+}
+
+export function allocateFaces(rows,read,locations) {
+  const outgoing=new Map()
   for (const r of rows) {
-    const [a,b]=r.edge, left=concentration(live,a), right=concentration(live,b)
+    const [a,b]=r.edge, left=read(a), right=read(b)
     const gap=left-right
     const from=gap===0?null:gap>0?a:b, to=gap===0?null:gap>0?b:a
     const requested=r.length*Math.floor(Math.abs(gap)/2)
@@ -92,7 +96,7 @@ export function planTransport({live,locations},options) {
     outgoing.get(from).push(r)
   }
   for (const [s,requests] of outgoing) {
-    const available=concentration(live,s)
+    const available=read(s)
     const total_requested=requests.reduce((n,r)=>n+r.requested,0)
     for (const grant of apportion(available,requests)) {
       const r=requests.find(r=>r.edge===grant.edge)

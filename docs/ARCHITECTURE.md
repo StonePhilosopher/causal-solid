@@ -237,3 +237,20 @@ broth can conceal unequal heights. Even when both phases are uniform,
 a newest-layer-first rule needs the local deposition order for packet
 selection. The live state in this fixture retains deposition steps while
 the full event chain can stay detached.
+
+### Letting the key request finer inspection
+
+The [spatial key experiment](../experiments/spatial-key/README.md) separates
+the squares needed to check an encounter from the squares needed to store
+its physical result. Start each pulse at the current physical nodes. A
+spatial equation can bound its targets on a whole square. If every target
+lies above or below the uniform surface and drive is constant, one failed
+decision covers the square. If alignment remains possible and targets
+vary, subdivide before choosing any packets. Varying drive also requires
+inspection because two equal deposits can have different limiting causes.
+
+The plan belongs to the encounter. Rebuild the physical cover from both
+phases after transport. With the drive off, seven planned regions leave
+the original parent intact. A query still distinguishes K's aligned but
+blocked encounter from L's mismatch. With drive on, the same pattern of
+checks leads to growth at K and thirteen live nodes after transport.

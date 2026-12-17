@@ -1,0 +1,1266 @@
+{
+  "model": {
+    "rules": {
+      "rule": "height-key/v1",
+      "order": "prepare-react-transport-publish/v1",
+      "planning": "height-range-and-drive/v1",
+      "partition": "both-phases/v1",
+      "root": "square-4x4/v1",
+      "address": "intrinsic-uv/v1",
+      "reactive": "ABCDEFGHIJKLMNOP",
+      "formula": {
+        "Ca": 1,
+        "C": 1,
+        "O": 3,
+        "charge": 0
+      },
+      "transport": "half-difference-limited/v1",
+      "allocation": "largest-remainder-intrinsic-edge/v1",
+      "ownership": "packet-id/v1",
+      "dissolve": "newest-then-highest-id/v1",
+      "boundary": "closed",
+      "phase": "M",
+      "species": "M",
+      "area": 1,
+      "volume": 1,
+      "dt": 1,
+      "evidence": "invented"
+    },
+    "transport": true
+  },
+  "step": 2,
+  "solid": {
+    "K.1": {
+      "site": "K",
+      "born": 1
+    },
+    "K.2": {
+      "site": "K",
+      "born": 1
+    },
+    "G.1": {
+      "site": "K",
+      "born": 2
+    }
+  },
+  "fluid": {
+    "A.1": "A",
+    "A.2": "A",
+    "B.1": "B",
+    "B.2": "B",
+    "C.1": "C",
+    "C.2": "C",
+    "D.1": "D",
+    "D.2": "D",
+    "E.1": "E",
+    "E.2": "E",
+    "F.1": "F",
+    "F.2": "F",
+    "G.2": "G",
+    "H.1": "H",
+    "H.2": "H",
+    "I.1": "I",
+    "I.2": "I",
+    "J.1": "G",
+    "J.2": "J",
+    "L.1": "J",
+    "L.2": "L",
+    "M.1": "M",
+    "M.2": "M",
+    "N.1": "N",
+    "N.2": "N",
+    "O.1": "L",
+    "O.2": "O",
+    "P.1": "P",
+    "P.2": "P"
+  },
+  "live": {
+    "NW": {
+      "born": 1,
+      "area": 4,
+      "volume": 4,
+      "solid": 0,
+      "broth": 8
+    },
+    "NE": {
+      "born": 2,
+      "area": 4,
+      "volume": 4,
+      "solid": 0,
+      "broth": 8
+    },
+    "SW": {
+      "born": 2,
+      "area": 4,
+      "volume": 4,
+      "solid": 0,
+      "broth": 8
+    },
+    "K": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 3,
+      "broth": 0
+    },
+    "L": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 2
+    },
+    "O": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "P": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 2
+    }
+  },
+  "head": "e5424024175d70723561211d9dd6f6abd28cb1a82255c18f6d2de53e96102456",
+  "events": {
+    "606bc1cd24e040178e101f1614b1e2d1f984967b202868f4b5fd83b7a6b4ace4": {
+      "step": 0,
+      "stock": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2,
+        "F": 2,
+        "G": 2,
+        "H": 2,
+        "I": 2,
+        "J": 2,
+        "K": 2,
+        "L": 2,
+        "M": 2,
+        "N": 2,
+        "O": 2,
+        "P": 2
+      },
+      "cover": [
+        "R"
+      ]
+    },
+    "575798f5aa6325f3b4b14b93680c93afc44157d460253bfb9a21a864e3dc0a97": {
+      "step": 1,
+      "prior": "606bc1cd24e040178e101f1614b1e2d1f984967b202868f4b5fd83b7a6b4ace4",
+      "key": {
+        "kind": "squared-distance/v1",
+        "focus": "K",
+        "offset": 0,
+        "drive": 2
+      },
+      "plan": {
+        "step": 1,
+        "pre": "5caa4055d53b5ae26d7a226aa4ebdba72da72efcb64352f4fc4abcb9162ec71a",
+        "key_hash": "1e890aa5a315eabbf66b503dcb21534a9b849fd96c3c77ebb591eef7dd1c9be9",
+        "splits": {
+          "R": {
+            "source": "R",
+            "range": {
+              "lo": 0,
+              "hi": 8,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "surface": 0,
+            "reason": "possible_alignment"
+          },
+          "SE": {
+            "source": "R",
+            "range": {
+              "lo": 0,
+              "hi": 2,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "surface": 0,
+            "reason": "possible_alignment"
+          }
+        },
+        "work": {
+          "NW": {
+            "source": "R",
+            "range": {
+              "lo": 2,
+              "hi": 8,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "outside_range",
+            "area": 4,
+            "volume": 4,
+            "solid": 0,
+            "broth": 8
+          },
+          "NE": {
+            "source": "R",
+            "range": {
+              "lo": 1,
+              "hi": 5,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "outside_range",
+            "area": 4,
+            "volume": 4,
+            "solid": 0,
+            "broth": 8
+          },
+          "SW": {
+            "source": "R",
+            "range": {
+              "lo": 1,
+              "hi": 5,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "outside_range",
+            "area": 4,
+            "volume": 4,
+            "solid": 0,
+            "broth": 8
+          },
+          "K": {
+            "source": "R",
+            "range": {
+              "lo": 0,
+              "hi": 0,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "L": {
+            "source": "R",
+            "range": {
+              "lo": 1,
+              "hi": 1,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "O": {
+            "source": "R",
+            "range": {
+              "lo": 1,
+              "hi": 1,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "P": {
+            "source": "R",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 2,
+              "maxDrive": 2
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          }
+        },
+        "digest": "6f835fe8e356caaa0f977958d98c8c0ac321fe5f26458dd57288ce9a6a4cafe6"
+      },
+      "decisions": {
+        "NW": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "NE": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "SW": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "K": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": true,
+          "inventory_sufficient": true,
+          "drive_permitted": true,
+          "key_fit": true,
+          "dA": 2,
+          "dB": -2,
+          "reaction": "growth",
+          "reason": "permitted"
+        },
+        "L": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "O": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "P": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 2,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        }
+      },
+      "applications": {
+        "K": [
+          "K.1",
+          "K.2"
+        ]
+      },
+      "reacted": {
+        "area": 16,
+        "volume": 16,
+        "solid": 2,
+        "broth": 30,
+        "Ca": 32,
+        "C": 32,
+        "O": 96,
+        "charge": 0
+      },
+      "rows": [
+        {
+          "edge": "BC",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "EI",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FG",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FJ",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GK",
+          "length": 1,
+          "from": "G",
+          "to": "K",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "G.1"
+          ],
+          "base": 1,
+          "remainder": 0,
+          "available": 2,
+          "total_requested": 1
+        },
+        {
+          "edge": "HL",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "JK",
+          "length": 1,
+          "from": "J",
+          "to": "K",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "J.1"
+          ],
+          "base": 1,
+          "remainder": 0,
+          "available": 2,
+          "total_requested": 1
+        },
+        {
+          "edge": "KL",
+          "length": 1,
+          "from": "L",
+          "to": "K",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "L.1"
+          ],
+          "base": 1,
+          "remainder": 0,
+          "available": 2,
+          "total_requested": 1
+        },
+        {
+          "edge": "KO",
+          "length": 1,
+          "from": "O",
+          "to": "K",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "O.1"
+          ],
+          "base": 1,
+          "remainder": 0,
+          "available": 2,
+          "total_requested": 1
+        },
+        {
+          "edge": "LP",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "NO",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "OP",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        }
+      ],
+      "after": {
+        "area": 16,
+        "volume": 16,
+        "solid": 2,
+        "broth": 30,
+        "Ca": 32,
+        "C": 32,
+        "O": 96,
+        "charge": 0
+      },
+      "cover": [
+        "C",
+        "D",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "NW",
+        "O",
+        "P"
+      ]
+    },
+    "e5424024175d70723561211d9dd6f6abd28cb1a82255c18f6d2de53e96102456": {
+      "step": 2,
+      "prior": "575798f5aa6325f3b4b14b93680c93afc44157d460253bfb9a21a864e3dc0a97",
+      "key": {
+        "A": {
+          "height": 2,
+          "drive": 1
+        },
+        "B": {
+          "height": 2,
+          "drive": 1
+        },
+        "C": {
+          "height": 2,
+          "drive": 1
+        },
+        "D": {
+          "height": 2,
+          "drive": 1
+        },
+        "E": {
+          "height": 2,
+          "drive": 1
+        },
+        "F": {
+          "height": 2,
+          "drive": 1
+        },
+        "G": {
+          "height": 2,
+          "drive": 1
+        },
+        "H": {
+          "height": 2,
+          "drive": 1
+        },
+        "I": {
+          "height": 2,
+          "drive": 1
+        },
+        "J": {
+          "height": 2,
+          "drive": 1
+        },
+        "K": {
+          "height": 2,
+          "drive": 1
+        },
+        "L": {
+          "height": 2,
+          "drive": 1
+        },
+        "M": {
+          "height": 2,
+          "drive": 1
+        },
+        "N": {
+          "height": 2,
+          "drive": 1
+        },
+        "O": {
+          "height": 2,
+          "drive": 1
+        },
+        "P": {
+          "height": 2,
+          "drive": 1
+        }
+      },
+      "plan": {
+        "step": 2,
+        "pre": "c4e341f46ecd7e2a035aa3d20b8b7d2210f2e16d05fdc6088cdce0f377b1a5f8",
+        "key_hash": "b414285459dc41a5d90de452e1c610ef79fc86f65c5584c133970f1672c66863",
+        "splits": {},
+        "work": {
+          "NW": {
+            "source": "NW",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 4,
+            "volume": 4,
+            "solid": 0,
+            "broth": 8
+          },
+          "C": {
+            "source": "C",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "D": {
+            "source": "D",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "G": {
+            "source": "G",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 1
+          },
+          "H": {
+            "source": "H",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "I": {
+            "source": "I",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "J": {
+            "source": "J",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 1
+          },
+          "M": {
+            "source": "M",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "N": {
+            "source": "N",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          },
+          "K": {
+            "source": "K",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 2,
+            "broth": 4
+          },
+          "L": {
+            "source": "L",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 1
+          },
+          "O": {
+            "source": "O",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 1
+          },
+          "P": {
+            "source": "P",
+            "range": {
+              "lo": 2,
+              "hi": 2,
+              "minDrive": 1,
+              "maxDrive": 1
+            },
+            "proof": "uniform_key",
+            "area": 1,
+            "volume": 1,
+            "solid": 0,
+            "broth": 2
+          }
+        },
+        "digest": "0a347f6a91a763c61b802f95d52dc6eb385ba7dc2d2c75d1c3c6bbbbbcf5168b"
+      },
+      "decisions": {
+        "NW": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "C": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "D": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "G": {
+          "surface": 0,
+          "broth": 1,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "H": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "I": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "J": {
+          "surface": 0,
+          "broth": 1,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "K": {
+          "surface": 2,
+          "broth": 4,
+          "drive": 1,
+          "predicate_aligned": true,
+          "inventory_sufficient": true,
+          "drive_permitted": true,
+          "key_fit": true,
+          "dA": 1,
+          "dB": -1,
+          "reaction": "growth",
+          "reason": "permitted"
+        },
+        "L": {
+          "surface": 0,
+          "broth": 1,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "M": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "N": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "O": {
+          "surface": 0,
+          "broth": 1,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        },
+        "P": {
+          "surface": 0,
+          "broth": 2,
+          "drive": 1,
+          "predicate_aligned": false,
+          "inventory_sufficient": true,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "predicate_mismatch"
+        }
+      },
+      "applications": {
+        "K": [
+          "G.1"
+        ]
+      },
+      "reacted": {
+        "area": 16,
+        "volume": 16,
+        "solid": 3,
+        "broth": 29,
+        "Ca": 32,
+        "C": 32,
+        "O": 96,
+        "charge": 0
+      },
+      "rows": [
+        {
+          "edge": "BC",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "CD",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "CG",
+          "length": 1,
+          "from": "C",
+          "to": "G",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "DH",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "EI",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FG",
+          "length": 1,
+          "from": "F",
+          "to": "G",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FJ",
+          "length": 1,
+          "from": "F",
+          "to": "J",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GH",
+          "length": 1,
+          "from": "H",
+          "to": "G",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GK",
+          "length": 1,
+          "from": "K",
+          "to": "G",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "J.1"
+          ],
+          "base": 0,
+          "remainder": 3,
+          "available": 3,
+          "total_requested": 4
+        },
+        {
+          "edge": "HL",
+          "length": 1,
+          "from": "H",
+          "to": "L",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "IJ",
+          "length": 1,
+          "from": "I",
+          "to": "J",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "IM",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "JK",
+          "length": 1,
+          "from": "K",
+          "to": "J",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "L.1"
+          ],
+          "base": 0,
+          "remainder": 3,
+          "available": 3,
+          "total_requested": 4
+        },
+        {
+          "edge": "JN",
+          "length": 1,
+          "from": "N",
+          "to": "J",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "KL",
+          "length": 1,
+          "from": "K",
+          "to": "L",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "O.1"
+          ],
+          "base": 0,
+          "remainder": 3,
+          "available": 3,
+          "total_requested": 4
+        },
+        {
+          "edge": "KO",
+          "length": 1,
+          "from": "K",
+          "to": "O",
+          "requested": 1,
+          "granted": 0,
+          "shortfall": 1,
+          "packet_ids": [],
+          "base": 0,
+          "remainder": 3,
+          "available": 3,
+          "total_requested": 4
+        },
+        {
+          "edge": "LP",
+          "length": 1,
+          "from": "P",
+          "to": "L",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "MN",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "NO",
+          "length": 1,
+          "from": "N",
+          "to": "O",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "OP",
+          "length": 1,
+          "from": "P",
+          "to": "O",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        }
+      ],
+      "after": {
+        "area": 16,
+        "volume": 16,
+        "solid": 3,
+        "broth": 29,
+        "Ca": 32,
+        "C": 32,
+        "O": 96,
+        "charge": 0
+      },
+      "cover": [
+        "K",
+        "L",
+        "NE",
+        "NW",
+        "O",
+        "P",
+        "SW"
+      ]
+    }
+  },
+  "tip": "9dadc302a6f1a8f832585a6cf00c5fe4dfd34274d7225ae3ffc93ef5cd2f3ef6"
+}

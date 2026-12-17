@@ -12,11 +12,11 @@ import { concentration } from '../coarse-fine/plane.mjs'
 
 export { permanent }
 
-function choose(cell,site,pulse) {
+export function choose(cell,site,pulse,reactive=quadrant.includes(site)) {
   const solid=cell.solid.packets,fluid=cell.broth.packets
   const surface=Object.keys(solid).length,broth=Object.keys(fluid).length
   const {height:target,drive}=pulse
-  const aligned=quadrant.includes(site) && target===surface
+  const aligned=reactive && target===surface
   const source=drive<0?Object.keys(solid):Object.keys(fluid)
   if (drive<0) source.sort((a,b)=>solid[b]-solid[a] || (a<b?1:-1))
   else source.sort()
@@ -68,7 +68,7 @@ function expectedCheck(flat,s,i) {
   return {event:i+1,owner:owner(flat,s,i),...fields}
 }
 
-function expectedSupply(flat,flow) {
+export function expectedSupply(flat,flow) {
   const c=flat.events[flow.event-1].checks[flow.to]
   return {...flow,receiver_before:c.dissolved_before,receiver_after:c.dissolved_before+c.dB,
     receiver_dA:c.dA,receiver_reaction:c.reaction,receiver_broth_parent:c.broth_parent}
