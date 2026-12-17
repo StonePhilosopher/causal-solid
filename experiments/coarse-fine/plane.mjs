@@ -79,7 +79,7 @@ export function initial(stock,{layout=grid}={}) {
 
 // A coarse face has as many independent unit requests as its overlap length.
 // Budget and label each request at its actual donor location.
-function plan({live,locations},options) {
+export function planTransport({live,locations},options) {
   const rows=contacts(live,options), outgoing=new Map()
   for (const r of rows) {
     const [a,b]=r.edge, left=concentration(live,a), right=concentration(live,b)
@@ -123,20 +123,25 @@ function repartition(live,delta,step) {
   return next
 }
 
-export function advance(state,options={}) {
-  const before=check(state,state.tip)
-  const rows=plan(state,options),step=state.step+1
-  const locations={...state.locations},delta={},spent=new Set()
+export function movePackets(previous,rows) {
+  const locations={...previous},delta={},spent=new Set()
   for (const r of rows) {
     assert.equal(r.packet_ids.length,r.granted)
     for (const id of r.packet_ids) {
-      assert(!spent.has(id) && state.locations[id]===r.from,'double spend or wrong owner')
+      assert(!spent.has(id) && previous[id]===r.from,'double spend or wrong owner')
       spent.add(id)
       locations[id]=r.to
       delta[r.from]=(delta[r.from] ?? 0)-1
       delta[r.to]=(delta[r.to] ?? 0)+1
     }
   }
+  return {locations,delta}
+}
+
+export function advance(state,options={}) {
+  const before=check(state,state.tip)
+  const rows=planTransport(state,options),step=state.step+1
+  const {locations,delta}=movePackets(state.locations,rows)
   const live=repartition(state.live,delta,step)
   const after=totals({live,locations})
   assert.deepEqual(Object.keys(locations).sort(),Object.keys(state.locations).sort())

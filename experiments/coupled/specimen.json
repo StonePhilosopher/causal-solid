@@ -1,0 +1,844 @@
+{
+  "model": {
+    "rules": {
+      "rule": "height-key/v1",
+      "step_order_id": "reaction-then-transport/v1",
+      "transport_rule": "half-difference-limited/v1",
+      "allocation": "largest-remainder-intrinsic-edge/v1",
+      "ownership": "packet-id/v1",
+      "dissolve": "newest-then-highest-id/v1",
+      "partition": "both-phases/v1",
+      "root": "square-4x4/v1",
+      "address": "intrinsic-uv/v1",
+      "reactive": "KLOP",
+      "formula": {
+        "Ca": 1,
+        "C": 1,
+        "O": 3,
+        "charge": 0
+      },
+      "phase": "M",
+      "species": "M",
+      "boundary": "closed",
+      "area": 1,
+      "volume": 1,
+      "dt": 1,
+      "evidence": "invented"
+    },
+    "pulses": [
+      {
+        "height": 0,
+        "drive": 2
+      },
+      {
+        "height": 2,
+        "drive": 1
+      }
+    ],
+    "transport": true
+  },
+  "step": 2,
+  "live": {
+    "A": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "B": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "C": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "D": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "E": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "F": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "G": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "H": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "I": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "J": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "K": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 3,
+      "broth": 0
+    },
+    "L": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 3,
+      "broth": 0
+    },
+    "M": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "N": {
+      "born": 0,
+      "area": 1,
+      "volume": 1,
+      "solid": 0,
+      "broth": 1
+    },
+    "O": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 2,
+      "broth": 0
+    },
+    "P": {
+      "born": 1,
+      "area": 1,
+      "volume": 1,
+      "solid": 2,
+      "broth": 0
+    }
+  },
+  "solid": {
+    "K.1": {
+      "site": "K",
+      "born": 1
+    },
+    "K.2": {
+      "site": "K",
+      "born": 1
+    },
+    "L.1": {
+      "site": "L",
+      "born": 1
+    },
+    "L.2": {
+      "site": "L",
+      "born": 1
+    },
+    "O.1": {
+      "site": "O",
+      "born": 1
+    },
+    "O.2": {
+      "site": "O",
+      "born": 1
+    },
+    "P.1": {
+      "site": "P",
+      "born": 1
+    },
+    "P.2": {
+      "site": "P",
+      "born": 1
+    },
+    "G.1": {
+      "site": "K",
+      "born": 2
+    },
+    "H.1": {
+      "site": "L",
+      "born": 2
+    }
+  },
+  "fluid": {
+    "A.1": "A",
+    "B.1": "B",
+    "C.1": "C",
+    "D.1": "D",
+    "E.1": "E",
+    "F.1": "F",
+    "G.2": "G",
+    "H.2": "H",
+    "I.1": "I",
+    "J.1": "J",
+    "M.1": "M",
+    "N.1": "N"
+  },
+  "head": "1b4c5c37af4dd33896a072ccf4a90170f13721e3955fd11009fbe46b5ea74ef1",
+  "events": {
+    "acadc50b0d1a913af9090ee725a632364d7c89a6de7e47ee123a6f3b8aa01596": {
+      "step": 0,
+      "stock": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "E": 1,
+        "F": 1,
+        "G": 2,
+        "H": 2,
+        "I": 1,
+        "J": 1,
+        "K": 2,
+        "L": 2,
+        "M": 1,
+        "N": 1,
+        "O": 2,
+        "P": 2
+      }
+    },
+    "9628ff041b844fdaa6a72e063ceae2f9e53829825243992f0067e7874a25bca6": {
+      "step": 1,
+      "prior": "acadc50b0d1a913af9090ee725a632364d7c89a6de7e47ee123a6f3b8aa01596",
+      "pre": "489bf263bfa95d4c38cb1544546c4c70b4e540a383352c63f1f9442676d9a760",
+      "decisions": {
+        "Q": {
+          "surface": 0,
+          "broth": 2,
+          "target": 0,
+          "drive": 2,
+          "predicate_aligned": true,
+          "inventory_sufficient": true,
+          "drive_permitted": true,
+          "key_fit": true,
+          "dA": 2,
+          "dB": -2,
+          "reaction": "growth",
+          "reason": "permitted"
+        }
+      },
+      "applications": {
+        "K": [
+          "K.1",
+          "K.2"
+        ],
+        "L": [
+          "L.1",
+          "L.2"
+        ],
+        "O": [
+          "O.1",
+          "O.2"
+        ],
+        "P": [
+          "P.1",
+          "P.2"
+        ]
+      },
+      "reacted": {
+        "area": 16,
+        "volume": 16,
+        "solid": 8,
+        "broth": 14,
+        "Ca": 22,
+        "C": 22,
+        "O": 66,
+        "charge": 0
+      },
+      "rows": [
+        {
+          "edge": "AB",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "AE",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "BC",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "BF",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "CD",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "CG",
+          "length": 1,
+          "from": "G",
+          "to": "C",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "DH",
+          "length": 1,
+          "from": "H",
+          "to": "D",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "EF",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "EI",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FG",
+          "length": 1,
+          "from": "G",
+          "to": "F",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FJ",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GH",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GK",
+          "length": 1,
+          "from": "G",
+          "to": "K",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "G.1"
+          ],
+          "base": 1,
+          "remainder": 0,
+          "available": 2,
+          "total_requested": 1
+        },
+        {
+          "edge": "HL",
+          "length": 1,
+          "from": "H",
+          "to": "L",
+          "requested": 1,
+          "granted": 1,
+          "shortfall": 0,
+          "packet_ids": [
+            "H.1"
+          ],
+          "base": 1,
+          "remainder": 0,
+          "available": 2,
+          "total_requested": 1
+        },
+        {
+          "edge": "IJ",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "IM",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "JK",
+          "length": 1,
+          "from": "J",
+          "to": "K",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "JN",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "MN",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "NO",
+          "length": 1,
+          "from": "N",
+          "to": "O",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        }
+      ],
+      "change": "split",
+      "after": {
+        "area": 16,
+        "volume": 16,
+        "solid": 8,
+        "broth": 14,
+        "Ca": 22,
+        "C": 22,
+        "O": 66,
+        "charge": 0
+      }
+    },
+    "1b4c5c37af4dd33896a072ccf4a90170f13721e3955fd11009fbe46b5ea74ef1": {
+      "step": 2,
+      "prior": "9628ff041b844fdaa6a72e063ceae2f9e53829825243992f0067e7874a25bca6",
+      "pre": "be8adbe04d65fc978e6328c47cc4545d43021050c95b828abe8d76cc750b1de5",
+      "decisions": {
+        "K": {
+          "surface": 2,
+          "broth": 1,
+          "target": 2,
+          "drive": 1,
+          "predicate_aligned": true,
+          "inventory_sufficient": true,
+          "drive_permitted": true,
+          "key_fit": true,
+          "dA": 1,
+          "dB": -1,
+          "reaction": "growth",
+          "reason": "permitted"
+        },
+        "L": {
+          "surface": 2,
+          "broth": 1,
+          "target": 2,
+          "drive": 1,
+          "predicate_aligned": true,
+          "inventory_sufficient": true,
+          "drive_permitted": true,
+          "key_fit": true,
+          "dA": 1,
+          "dB": -1,
+          "reaction": "growth",
+          "reason": "permitted"
+        },
+        "O": {
+          "surface": 2,
+          "broth": 0,
+          "target": 2,
+          "drive": 1,
+          "predicate_aligned": true,
+          "inventory_sufficient": false,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "stock_exhausted"
+        },
+        "P": {
+          "surface": 2,
+          "broth": 0,
+          "target": 2,
+          "drive": 1,
+          "predicate_aligned": true,
+          "inventory_sufficient": false,
+          "drive_permitted": "not_evaluated",
+          "key_fit": false,
+          "dA": 0,
+          "dB": 0,
+          "reaction": "none",
+          "reason": "stock_exhausted"
+        }
+      },
+      "applications": {
+        "K": [
+          "G.1"
+        ],
+        "L": [
+          "H.1"
+        ]
+      },
+      "reacted": {
+        "area": 16,
+        "volume": 16,
+        "solid": 10,
+        "broth": 12,
+        "Ca": 22,
+        "C": 22,
+        "O": 66,
+        "charge": 0
+      },
+      "rows": [
+        {
+          "edge": "AB",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "AE",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "BC",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "BF",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "CD",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "CG",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "DH",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "EF",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "EI",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FG",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "FJ",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GH",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "GK",
+          "length": 1,
+          "from": "G",
+          "to": "K",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "HL",
+          "length": 1,
+          "from": "H",
+          "to": "L",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "IJ",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "IM",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "JK",
+          "length": 1,
+          "from": "J",
+          "to": "K",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "JN",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "KL",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "KO",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "LP",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "MN",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "NO",
+          "length": 1,
+          "from": "N",
+          "to": "O",
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        },
+        {
+          "edge": "OP",
+          "length": 1,
+          "from": null,
+          "to": null,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "packet_ids": []
+        }
+      ],
+      "change": "keep",
+      "after": {
+        "area": 16,
+        "volume": 16,
+        "solid": 10,
+        "broth": 12,
+        "Ca": 22,
+        "C": 22,
+        "O": 66,
+        "charge": 0
+      }
+    }
+  },
+  "tip": "b3f2840366d2baccd76b0a226c5df6783e3c16a88195f2b0ded37caade2b72e2"
+}

@@ -28,7 +28,8 @@ grid, [adaptive computation on uniform patches](experiments/adaptive/README.md),
 [shared events with individual histories](experiments/shared-events/README.md),
 [sparse replay from a saved specimen](experiments/sparse-replay/README.md),
 [reversible subdivision with separate histories](experiments/resolution/README.md),
-and [transport across a coarse–fine boundary](experiments/coarse-fine/README.md).
+[transport across a coarse–fine boundary](experiments/coarse-fine/README.md),
+and [coupled growth and transport on an adaptive patch](experiments/coupled/README.md).
 All fixtures use invented rules. The production representation remains open.
 
 ## Project boundaries
@@ -57,6 +58,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Opening one node's history from a saved specimen](experiments/sparse-replay/README.md)
 - [One parent, four histories through a split, merge and second split](experiments/resolution/README.md)
 - [Two fine neighbors, one coarse donor and exact packet ownership](experiments/coarse-fine/README.md)
+- [Where the next layer grows after reaction creates a gradient](experiments/coupled/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)

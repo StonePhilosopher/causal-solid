@@ -222,3 +222,18 @@ can conceal a new gradient inside a patch. Even if the concentrations remain
 uniform, the packet at a particular location may have changed. The next
 transport step reads that ownership from current state. The older chain of
 transfers can stay in the archive.
+
+### When the receiver creates the gradient
+
+In the [coupled fixture](../experiments/coupled/README.md), growth at K
+consumes its dissolved stock. G's supply stays constant during reaction. The difference
+between those two locations now draws `G.1` across the face. Record the
+reaction and broth amounts at both ends of a transfer. K's first growth
+belongs to the explanation of demand. The packet enters the solid only
+on the next pulse.
+
+Repartition after transport using both the solid and the broth. Uniform
+broth can conceal unequal heights. Even when both phases are uniform,
+a newest-layer-first rule needs the local deposition order for packet
+selection. The live state in this fixture retains deposition steps while
+the full event chain can stay detached.
