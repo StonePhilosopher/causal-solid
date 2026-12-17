@@ -208,3 +208,17 @@ select the appropriate predecessor. Structural changes belong to the
 ownership history. Only actual packet movement enters material ancestry.
 This condition would need revisiting for any rule that depends on local
 history, including a rate that changes after prior dissolution.
+
+### Shared faces and packet ownership
+
+In the [coarse–fine transport fixture](../experiments/coarse-fine/README.md),
+a coarse patch stores one uniform concentration through its amount and
+volume. Contact geometry determines which intrinsic locations supply each
+unit of shared length. Those locations keep separate budgets, and two faces
+touching the same location compete for the same budget.
+
+Recheck uniformity after all transfers. Equal incoming and outgoing totals
+can conceal a new gradient inside a patch. Even if the concentrations remain
+uniform, the packet at a particular location may have changed. The next
+transport step reads that ownership from current state. The older chain of
+transfers can stay in the archive.
