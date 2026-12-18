@@ -1,0 +1,3239 @@
+{
+  "runtime": "v24.15.0",
+  "platform": "win32",
+  "arch": "x64",
+  "cpu": "AMD Ryzen 7 5800X 8-Core Processor",
+  "repeats": 4,
+  "results": [
+    {
+      "config": {
+        "profile": "uniform",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "24ce5bbbf357d01faf1fe38cc53e5c30fe92f4998c2561d30954b990c2d650d6",
+        "trace": "d074ad7518fdb50b49b99f3f1161011998de8e1ca7908c6876ccbb1ce673588d",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 32768,
+          "changed": 32768,
+          "deposited": 32768,
+          "released": 32768,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "e1605db1e9bcf937cd9b05527064440b78464380c137cf77a373913810442ae9"
+        },
+        "adaptive": {
+          "checks": 8,
+          "decisions": 8,
+          "contacts": 0,
+          "aligned": 32768,
+          "changed": 32768,
+          "deposited": 32768,
+          "released": 32768,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1,
+          "peakLive": 1,
+          "finalLive": 1,
+          "workHash": "b73234f636535825ee7f6e1616766e956fce6e0b33f1938ce1669731930c713c"
+        }
+      },
+      "replayMs": [
+        5.3844,
+        2.7249
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00058,
+          "react": 0.14799,
+          "transport": 0.09885,
+          "pack": 0.00026,
+          "solve": 0.29439,
+          "record": 0.17292,
+          "total": 0.46917
+        },
+        "solveTrials": [
+          0.41975,
+          0.16904,
+          0.13723,
+          0.42838
+        ],
+        "totalTrials": [
+          0.59865,
+          0.33969,
+          0.27128,
+          0.76026
+        ],
+        "pulseP95": 1.4967,
+        "pulseMax": 1.6745,
+        "maxSampledRss": 55533568
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.00453,
+          "react": 0.00529,
+          "transport": 0.00167,
+          "pack": 0.02445,
+          "solve": 0.03594,
+          "record": 0.17248,
+          "total": 0.21537
+        },
+        "solveTrials": [
+          0.05299,
+          0.04256,
+          0.02932,
+          0.02468
+        ],
+        "totalTrials": [
+          0.23061,
+          0.23585,
+          0.20012,
+          0.16024
+        ],
+        "pulseP95": 0.3139,
+        "pulseMax": 0.455,
+        "maxSampledRss": 54284288
+      }
+    },
+    {
+      "config": {
+        "profile": "point",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "4c7e6d1223da20369144b8e2c9891119542669b00c42ef5b5e4490fc028a3812",
+        "trace": "25a077891ad4e039ca3f7cdf1b93bd30f2d305640e9d85b7cae86361aa85ed98",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 8,
+          "changed": 8,
+          "deposited": 12,
+          "released": 0,
+          "requested": 74,
+          "granted": 64,
+          "shortfall": 10,
+          "denied": 10,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "5794157c1fb70763ce93e4768b96e48ee1291f2f2ecaf5ce33c5590608f389ed"
+        },
+        "adaptive": {
+          "checks": 516,
+          "decisions": 497,
+          "contacts": 4040,
+          "aligned": 8,
+          "changed": 8,
+          "deposited": 12,
+          "released": 0,
+          "requested": 74,
+          "granted": 64,
+          "shortfall": 10,
+          "denied": 10,
+          "firstDecisions": 19,
+          "peakLive": 112,
+          "finalLive": 70,
+          "workHash": "b7201bee7239394976ca2eab4ab40be0e8ac39612875fffef48bbf40c493a82d"
+        }
+      },
+      "replayMs": [
+        3.7442,
+        3.0769
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00032,
+          "react": 0.0942,
+          "transport": 0.11457,
+          "pack": 0.00027,
+          "solve": 0.21385,
+          "record": 0.15146,
+          "total": 0.36673
+        },
+        "solveTrials": [
+          0.46867,
+          0.31884,
+          0.10669,
+          0.10886
+        ],
+        "totalTrials": [
+          0.72478,
+          0.4952,
+          0.22359,
+          0.23826
+        ],
+        "pulseP95": 0.9329,
+        "pulseMax": 1.1422,
+        "maxSampledRss": 55959552
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.01327,
+          "react": 0.00843,
+          "transport": 0.01326,
+          "pack": 0.02368,
+          "solve": 0.0715,
+          "record": 0.12604,
+          "total": 0.21894
+        },
+        "solveTrials": [
+          0.16558,
+          0.08835,
+          0.05465,
+          0.05123
+        ],
+        "totalTrials": [
+          0.2924,
+          0.25715,
+          0.18072,
+          0.17846
+        ],
+        "pulseP95": 0.3685,
+        "pulseMax": 0.497,
+        "maxSampledRss": 57282560
+      }
+    },
+    {
+      "config": {
+        "profile": "band",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "597aa3bc3ed8a6fa5cfb91dcf127dec5d3e4c82e1e42ca9ef3ecaf97a194c772",
+        "trace": "d4674eeebc4a5f801ef0a06ad52e190bf447aeab9b356b57950668421fd205fe",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 440,
+          "changed": 380,
+          "deposited": 380,
+          "released": 380,
+          "requested": 15643,
+          "granted": 9102,
+          "shortfall": 6541,
+          "denied": 1,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "5146227042e697665416e2d8409e76ba6b545c8d1f8d80c3607c435b418e31fe"
+        },
+        "adaptive": {
+          "checks": 5819,
+          "decisions": 5756,
+          "contacts": 16160,
+          "aligned": 440,
+          "changed": 380,
+          "deposited": 380,
+          "released": 380,
+          "requested": 15643,
+          "granted": 9102,
+          "shortfall": 6541,
+          "denied": 1,
+          "firstDecisions": 190,
+          "peakLive": 1138,
+          "finalLive": 1138,
+          "workHash": "c0293da2ba93d3bc1c470c3499349e3fc9581660e1649c15c0486353fb1b232b"
+        }
+      },
+      "replayMs": [
+        1.9106,
+        4.3488
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00027,
+          "react": 0.12501,
+          "transport": 0.06686,
+          "pack": 0.00014,
+          "solve": 0.20015,
+          "record": 0.12975,
+          "total": 0.33148
+        },
+        "solveTrials": [
+          0.11061,
+          0.5012,
+          0.28969,
+          0.10996
+        ],
+        "totalTrials": [
+          0.24031,
+          0.6465,
+          0.42264,
+          0.23486
+        ],
+        "pulseP95": 1.1977,
+        "pulseMax": 1.2672,
+        "maxSampledRss": 55820288
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.08596,
+          "react": 0.03297,
+          "transport": 0.10041,
+          "pack": 0.06831,
+          "solve": 0.29964,
+          "record": 0.16114,
+          "total": 0.4623
+        },
+        "solveTrials": [
+          0.19556,
+          0.69731,
+          0.40373,
+          0.16322
+        ],
+        "totalTrials": [
+          0.3507,
+          0.99437,
+          0.5739,
+          0.30806
+        ],
+        "pulseP95": 1.2421,
+        "pulseMax": 1.2741,
+        "maxSampledRss": 56631296
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "89eb1c634e8bf88874f8dea646b4834150e6d81146b86a97bc2f873e0acc9e2b",
+        "trace": "ed7cee5fd052b56fce6a0291b1c19deaa963a7403d12941f985962491961feac",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 16378,
+          "changed": 16372,
+          "deposited": 16372,
+          "released": 16372,
+          "requested": 1044,
+          "granted": 1032,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "46fca7e390d6fbd30214d264c282f5c15eb7d0731743a08f31991a9033ac8789"
+        },
+        "adaptive": {
+          "checks": 2949,
+          "decisions": 2948,
+          "contacts": 10768,
+          "aligned": 16378,
+          "changed": 16372,
+          "deposited": 16372,
+          "released": 16372,
+          "requested": 1044,
+          "granted": 1032,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 4,
+          "peakLive": 688,
+          "finalLive": 64,
+          "workHash": "a94b09980b2280dbeaac6f3231fc5f802a1a0190db5c5db7972cd4c635c16eab"
+        }
+      },
+      "replayMs": [
+        3.7175,
+        5.3616
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00029,
+          "react": 0.15114,
+          "transport": 0.02969,
+          "pack": 0.00014,
+          "solve": 0.18087,
+          "record": 0.13661,
+          "total": 0.32068
+        },
+        "solveTrials": [
+          0.24752,
+          0.11421,
+          0.11356,
+          0.6063
+        ],
+        "totalTrials": [
+          0.39068,
+          0.25068,
+          0.24681,
+          0.74545
+        ],
+        "pulseP95": 1.3786,
+        "pulseMax": 1.5058,
+        "maxSampledRss": 55107584
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.05244,
+          "react": 0.03264,
+          "transport": 0.01705,
+          "pack": 0.01444,
+          "solve": 0.12067,
+          "record": 0.1531,
+          "total": 0.36013
+        },
+        "solveTrials": [
+          0.12103,
+          0.12031,
+          0.10653,
+          0.61092
+        ],
+        "totalTrials": [
+          0.25416,
+          0.27657,
+          0.44369,
+          0.76332
+        ],
+        "pulseP95": 0.9451,
+        "pulseMax": 1.3314,
+        "maxSampledRss": 55656448
+      }
+    },
+    {
+      "config": {
+        "profile": "checker",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "034ffc590ebfec132d0db9742142c4f0cf75b9870589871a78a0970956ae93f5",
+        "trace": "147c2ce19a0aad89444cac33ce37b1180f7a806435669b54cdea42449754862f",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 10240,
+          "changed": 4096,
+          "deposited": 4096,
+          "released": 4096,
+          "requested": 119680,
+          "granted": 61440,
+          "shortfall": 58240,
+          "denied": 3968,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "c8ff559de5f8a9a15ecea2c7008c87d4973df93a4f738dd7a6128e7dc91ecc04"
+        },
+        "adaptive": {
+          "checks": 34133,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 10240,
+          "changed": 4096,
+          "deposited": 4096,
+          "released": 4096,
+          "requested": 119680,
+          "granted": 61440,
+          "shortfall": 58240,
+          "denied": 3968,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "c0e688f8668aa8568c0f367ab5f99d463f2f280ff27b62651bd1c2b06d589b92"
+        }
+      },
+      "replayMs": [
+        5.5553,
+        1.515
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00034,
+          "react": 0.08779,
+          "transport": 0.12778,
+          "pack": 0.0002,
+          "solve": 0.21613,
+          "record": 0.17764,
+          "total": 0.39506
+        },
+        "solveTrials": [
+          0.19286,
+          0.1834,
+          0.2394,
+          0.55796
+        ],
+        "totalTrials": [
+          0.36235,
+          0.33706,
+          0.42777,
+          0.75261
+        ],
+        "pulseP95": 0.8825,
+        "pulseMax": 1.1227,
+        "maxSampledRss": 56918016
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.16901,
+          "react": 0.10739,
+          "transport": 0.142,
+          "pack": 0.02263,
+          "solve": 0.51788,
+          "record": 0.1822,
+          "total": 0.70147
+        },
+        "solveTrials": [
+          0.59989,
+          0.30612,
+          0.43588,
+          1.38435
+        ],
+        "totalTrials": [
+          0.80969,
+          0.46357,
+          0.59325,
+          1.86557
+        ],
+        "pulseP95": 3.5206,
+        "pulseMax": 4.1145,
+        "maxSampledRss": 57909248
+      }
+    },
+    {
+      "config": {
+        "profile": "sampled",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "bd70e83ee8a96c5947297a437d79b205cbd45657f6b31d754a80c9890869fd97",
+        "trace": "2bd30a8c3548d4c14723cdedcc0d64ac8bc4044b09f6e57b4e1ce46d72bda9a7",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 13928,
+          "changed": 12444,
+          "deposited": 12506,
+          "released": 11346,
+          "requested": 45030,
+          "granted": 35544,
+          "shortfall": 9486,
+          "denied": 2990,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "4a1b01d7606d1fad9a74de4be22942cf53ec7784c3bc4e49e896e3bb2f7fb7a6"
+        },
+        "adaptive": {
+          "checks": 33693,
+          "decisions": 32402,
+          "contacts": 64024,
+          "aligned": 13928,
+          "changed": 12444,
+          "deposited": 12506,
+          "released": 11346,
+          "requested": 45030,
+          "granted": 35544,
+          "shortfall": 9486,
+          "denied": 2990,
+          "firstDecisions": 3766,
+          "peakLive": 4096,
+          "finalLive": 4084,
+          "workHash": "cdf5e8cf9bd095f1e6fd45a33d1c6dc26dbf5601c21a4690a03f2a93081c6fb6"
+        }
+      },
+      "replayMs": [
+        5.9377,
+        2.7986
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00317,
+          "react": 0.12178,
+          "transport": 0.15744,
+          "pack": 0.00021,
+          "solve": 0.27681,
+          "record": 0.22984,
+          "total": 0.50603
+        },
+        "solveTrials": [
+          0.28744,
+          0.26131,
+          1.0679,
+          0.26619
+        ],
+        "totalTrials": [
+          0.52499,
+          0.48707,
+          1.5153,
+          0.46728
+        ],
+        "pulseP95": 2.8814,
+        "pulseMax": 3.527,
+        "maxSampledRss": 55644160
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.25643,
+          "react": 0.11873,
+          "transport": 0.25861,
+          "pack": 0.04832,
+          "solve": 0.69898,
+          "record": 0.23944,
+          "total": 0.94007
+        },
+        "solveTrials": [
+          0.61569,
+          0.40412,
+          1.20245,
+          0.78226
+        ],
+        "totalTrials": [
+          0.8594,
+          0.60404,
+          1.45734,
+          1.02074
+        ],
+        "pulseP95": 2.995,
+        "pulseMax": 3.1385,
+        "maxSampledRss": 57393152
+      }
+    },
+    {
+      "config": {
+        "profile": "straddle",
+        "side": 64,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "9d8dfa9239d516f56d0f66eaf223d933ae21555b46f00fe0422e16768a00d6c3",
+        "trace": "8e55fb024f47686b7166c35206a764ae487bcf8bc0b7b21f517dfa03dec60a82",
+        "receiptBytes": 294912,
+        "gridFixed": 172038,
+        "adaptiveFixed": 197979,
+        "grid": {
+          "checks": 0,
+          "decisions": 32768,
+          "contacts": 64512,
+          "aligned": 4096,
+          "changed": 4096,
+          "deposited": 4096,
+          "released": 0,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 4096,
+          "peakLive": 4096,
+          "finalLive": 4096,
+          "workHash": "077f295c63686608d32be53eabe82109d6584f875ff468fcd1d6f027364b5457"
+        },
+        "adaptive": {
+          "checks": 38228,
+          "decisions": 28673,
+          "contacts": 56448,
+          "aligned": 4096,
+          "changed": 4096,
+          "deposited": 4096,
+          "released": 0,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1,
+          "peakLive": 1,
+          "finalLive": 1,
+          "workHash": "1c635461eec771f2eee2cacb9920bb4ddafbf24c0b7f3857b41c17a368b97367"
+        }
+      },
+      "replayMs": [
+        3.6937,
+        2.1951
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00032,
+          "react": 0.10612,
+          "transport": 0.01959,
+          "pack": 0.00012,
+          "solve": 0.12623,
+          "record": 0.12951,
+          "total": 0.25839
+        },
+        "solveTrials": [
+          0.11484,
+          0.11539,
+          0.14325,
+          0.13708
+        ],
+        "totalTrials": [
+          0.2338,
+          0.23704,
+          0.28278,
+          0.27974
+        ],
+        "pulseP95": 0.3781,
+        "pulseMax": 0.4111,
+        "maxSampledRss": 55848960
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.20599,
+          "react": 0.09453,
+          "transport": 0.03071,
+          "pack": 0.01504,
+          "solve": 0.34275,
+          "record": 0.12428,
+          "total": 0.53704
+        },
+        "solveTrials": [
+          0.43362,
+          0.2886,
+          0.38985,
+          0.29565
+        ],
+        "totalTrials": [
+          0.56338,
+          0.58818,
+          0.5107,
+          0.41702
+        ],
+        "pulseP95": 0.9842,
+        "pulseMax": 0.9978,
+        "maxSampledRss": 56516608
+      }
+    },
+    {
+      "config": {
+        "profile": "uniform",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "475be9e559ba85aef7a0e7604cbb5b2cc2d2cddd92c980ca6038c9590de4fee2",
+        "trace": "21b5696b2552960cdb7ac86088db01bf6709576139dd8fe14f76021e709034bb",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 524288,
+          "changed": 524288,
+          "deposited": 524288,
+          "released": 524288,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "1da8ffd3e20c68dd8b4d74bfdafa2ee53fc611a44837ae235a5f879d089b0151"
+        },
+        "adaptive": {
+          "checks": 8,
+          "decisions": 8,
+          "contacts": 0,
+          "aligned": 524288,
+          "changed": 524288,
+          "deposited": 524288,
+          "released": 524288,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1,
+          "peakLive": 1,
+          "finalLive": 1,
+          "workHash": "89c132a6e01c40c15af92a18ed23b316485bac4faf877ae51bf058a8618acfa0"
+        }
+      },
+      "replayMs": [
+        30.2965,
+        23.0627
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00051,
+          "react": 2.48368,
+          "transport": 0.85605,
+          "pack": 0.00031,
+          "solve": 3.34062,
+          "record": 2.21216,
+          "total": 5.59404
+        },
+        "solveTrials": [
+          3.32064,
+          3.60292,
+          1.81734,
+          3.3606
+        ],
+        "totalTrials": [
+          5.58949,
+          5.79448,
+          3.99985,
+          5.59859
+        ],
+        "pulseP95": 11.4898,
+        "pulseMax": 11.6961,
+        "maxSampledRss": 62980096
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.00242,
+          "react": 0.03302,
+          "transport": 0.02574,
+          "pack": 0.41031,
+          "solve": 0.46696,
+          "record": 2.17448,
+          "total": 2.78365
+        },
+        "solveTrials": [
+          0.28378,
+          0.70844,
+          0.65014,
+          0.28245
+        ],
+        "totalTrials": [
+          3.08039,
+          2.82488,
+          2.74242,
+          2.51835
+        ],
+        "pulseP95": 5.0338,
+        "pulseMax": 6.1567,
+        "maxSampledRss": 64069632
+      }
+    },
+    {
+      "config": {
+        "profile": "point",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "f1c7c600138ecb362fe5f1c2c18d3ca2d0817d3d9338bf28d6873a84107ee4cc",
+        "trace": "1d3926cdd9378b8f3d6e2ba0a069c56f101e905e8a44a95b9f339fd930159f6e",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 8,
+          "changed": 8,
+          "deposited": 12,
+          "released": 0,
+          "requested": 74,
+          "granted": 64,
+          "shortfall": 10,
+          "denied": 10,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "6901c3302eff5ba074b985be1858390248935796f5f345da7df4f703bc63bb4c"
+        },
+        "adaptive": {
+          "checks": 620,
+          "decisions": 599,
+          "contacts": 13384,
+          "aligned": 8,
+          "changed": 8,
+          "deposited": 12,
+          "released": 0,
+          "requested": 74,
+          "granted": 64,
+          "shortfall": 10,
+          "denied": 10,
+          "firstDecisions": 25,
+          "peakLive": 133,
+          "finalLive": 76,
+          "workHash": "9faf325a4d73ac12e6d3a67c85d6a28614b3aee7a2dd4b7de064cab70b25b301"
+        }
+      },
+      "replayMs": [
+        23.5362,
+        19.8596
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00065,
+          "react": 2.01074,
+          "transport": 0.45443,
+          "pack": 0.00022,
+          "solve": 2.4697,
+          "record": 1.75071,
+          "total": 4.22247
+        },
+        "solveTrials": [
+          2.54494,
+          2.48872,
+          1.93365,
+          2.45067
+        ],
+        "totalTrials": [
+          4.2687,
+          4.24151,
+          3.70001,
+          4.20344
+        ],
+        "pulseP95": 5.6287,
+        "pulseMax": 5.6911,
+        "maxSampledRss": 63602688
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.01441,
+          "react": 0.03829,
+          "transport": 0.31039,
+          "pack": 0.43842,
+          "solve": 0.79787,
+          "record": 1.82575,
+          "total": 2.73359
+        },
+        "solveTrials": [
+          0.4523,
+          1.26427,
+          1.13961,
+          0.45612
+        ],
+        "totalTrials": [
+          2.56305,
+          3.08098,
+          2.90414,
+          2.29496
+        ],
+        "pulseP95": 5.9148,
+        "pulseMax": 6.9328,
+        "maxSampledRss": 65765376
+      }
+    },
+    {
+      "config": {
+        "profile": "band",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "5a9daedf2036258da420e7395fc6bd59edd8f313a47c72a73249b9b4eea0f907",
+        "trace": "d244f606c179ab7308abc16ea7b694c53709da330ddf6766178b65b848c96587",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 1784,
+          "changed": 1532,
+          "deposited": 1532,
+          "released": 1532,
+          "requested": 65563,
+          "granted": 37902,
+          "shortfall": 27661,
+          "denied": 1,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "e8b301775539024c881b8ace2595b267cab9346187c598a2815e03b1b1e28de7"
+        },
+        "adaptive": {
+          "checks": 24647,
+          "decisions": 24392,
+          "contacts": 87840,
+          "aligned": 1784,
+          "changed": 1532,
+          "deposited": 1532,
+          "released": 1532,
+          "requested": 65563,
+          "granted": 37902,
+          "shortfall": 27661,
+          "denied": 1,
+          "firstDecisions": 766,
+          "peakLive": 4870,
+          "finalLive": 4870,
+          "workHash": "f21ed37b1b9a938982a1df279fc0e3c90222bed75e1d50a2dd9a076aa85c847c"
+        }
+      },
+      "replayMs": [
+        23.8866,
+        20.5504
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00056,
+          "react": 1.45555,
+          "transport": 0.48978,
+          "pack": 0.00021,
+          "solve": 1.96266,
+          "record": 1.76359,
+          "total": 3.73457
+        },
+        "solveTrials": [
+          1.9703,
+          2.49489,
+          1.95501,
+          1.88745
+        ],
+        "totalTrials": [
+          3.73078,
+          4.26774,
+          3.73837,
+          3.62929
+        ],
+        "pulseP95": 5.2119,
+        "pulseMax": 5.4186,
+        "maxSampledRss": 63590400
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.2089,
+          "react": 0.24218,
+          "transport": 0.47902,
+          "pack": 0.4189,
+          "solve": 1.36268,
+          "record": 1.87001,
+          "total": 3.38971
+        },
+        "solveTrials": [
+          0.88065,
+          2.09579,
+          1.84471,
+          0.80704
+        ],
+        "totalTrials": [
+          3.0843,
+          3.9906,
+          3.69513,
+          2.56025
+        ],
+        "pulseP95": 6.0911,
+        "pulseMax": 6.1733,
+        "maxSampledRss": 65515520
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "f6e96cecc91bab182e47a8e6c180ac364c93e26f003fa26a4b56fd2bb694d64f",
+        "trace": "94cb51fd56f48a89bc2c010d194dcfffe00e9234f68e9487ef2945dff10abdda",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 262138,
+          "changed": 262132,
+          "deposited": 262132,
+          "released": 262132,
+          "requested": 4116,
+          "granted": 4104,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "4e33e46bf45638f200d074e43c9b5f318f014e2d856ff5052f29dc911bb64c6c"
+        },
+        "adaptive": {
+          "checks": 12141,
+          "decisions": 12140,
+          "contacts": 59408,
+          "aligned": 262138,
+          "changed": 262132,
+          "deposited": 262132,
+          "released": 262132,
+          "requested": 4116,
+          "granted": 4104,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 4,
+          "peakLive": 2968,
+          "finalLive": 88,
+          "workHash": "d45a022d6ea23b47fe58f1185403c35714d525f496509f3ae2a221aed68d6e75"
+        }
+      },
+      "replayMs": [
+        26.2367,
+        22.2393
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00062,
+          "react": 1.99669,
+          "transport": 0.46645,
+          "pack": 0.00024,
+          "solve": 2.46825,
+          "record": 1.97377,
+          "total": 4.44468
+        },
+        "solveTrials": [
+          2.59812,
+          2.41008,
+          1.99865,
+          2.52642
+        ],
+        "totalTrials": [
+          4.6135,
+          4.38566,
+          3.94452,
+          4.5037
+        ],
+        "pulseP95": 6.0159,
+        "pulseMax": 7.1705,
+        "maxSampledRss": 64512000
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.14658,
+          "react": 0.34898,
+          "transport": 0.32817,
+          "pack": 0.40699,
+          "solve": 1.31344,
+          "record": 1.99044,
+          "total": 3.43239
+        },
+        "solveTrials": [
+          0.71772,
+          1.86091,
+          0.76597,
+          1.97396
+        ],
+        "totalTrials": [
+          3.04046,
+          3.82431,
+          2.69749,
+          3.99672
+        ],
+        "pulseP95": 6.8215,
+        "pulseMax": 7.7586,
+        "maxSampledRss": 65986560
+      }
+    },
+    {
+      "config": {
+        "profile": "checker",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "f009c1f6002f27f0457ea7146e3530d51541a75ee3e5e0272bb0dc2e3a46ea2c",
+        "trace": "a2547c0555c90c2dbc74c6e857dd90d8b06b02eda56e6c60fed4d47470b5719d",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 163840,
+          "changed": 65536,
+          "deposited": 65536,
+          "released": 65536,
+          "requested": 1953088,
+          "granted": 983040,
+          "shortfall": 970048,
+          "denied": 65024,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "da67e1e12752b56867d240664d9ca647876b08785f75084765c39fd8fbb90ee1"
+        },
+        "adaptive": {
+          "checks": 546133,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 163840,
+          "changed": 65536,
+          "deposited": 65536,
+          "released": 65536,
+          "requested": 1953088,
+          "granted": 983040,
+          "shortfall": 970048,
+          "denied": 65024,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "915cdaddf710cd152183ccc9ca94d5bcbdfc1c588de35d24a86828d36cfacbd5"
+        }
+      },
+      "replayMs": [
+        32.4402,
+        28.1689
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00089,
+          "react": 1.61376,
+          "transport": 1.78014,
+          "pack": 0.00054,
+          "solve": 3.39262,
+          "record": 2.50356,
+          "total": 5.89888
+        },
+        "solveTrials": [
+          3.27724,
+          3.44171,
+          3.73555,
+          3.34352
+        ],
+        "totalTrials": [
+          5.69872,
+          5.98708,
+          6.35404,
+          5.81068
+        ],
+        "pulseP95": 6.9912,
+        "pulseMax": 8.3486,
+        "maxSampledRss": 64077824
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 2.64966,
+          "react": 2.62053,
+          "transport": 2.76109,
+          "pack": 0.417,
+          "solve": 8.58708,
+          "record": 2.58054,
+          "total": 11.32813
+        },
+        "solveTrials": [
+          6.57251,
+          10.3602,
+          10.3273,
+          6.84685
+        ],
+        "totalTrials": [
+          9.76375,
+          12.89251,
+          12.95049,
+          9.39721
+        ],
+        "pulseP95": 31.3518,
+        "pulseMax": 31.9653,
+        "maxSampledRss": 65536000
+      }
+    },
+    {
+      "config": {
+        "profile": "sampled",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "aeab805f0e94c301bafca74a43ee97fc180384987f3d7fe16e360676b4f462d5",
+        "trace": "65d59fea6e489caf8f38c8307a7896bb2c1f73ad93a6bfc69a7b133d43936927",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 220726,
+          "changed": 197033,
+          "deposited": 198158,
+          "released": 179934,
+          "requested": 727096,
+          "granted": 571845,
+          "shortfall": 155251,
+          "denied": 46357,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "ec9817570428a1f68024899a2b85b96a7dc2ae8ae305c69981aa2acbb8f2adc3"
+        },
+        "adaptive": {
+          "checks": 537796,
+          "decisions": 517529,
+          "contacts": 1035468,
+          "aligned": 220726,
+          "changed": 197033,
+          "deposited": 198158,
+          "released": 179934,
+          "requested": 727096,
+          "granted": 571845,
+          "shortfall": 155251,
+          "denied": 46357,
+          "firstDecisions": 59431,
+          "peakLive": 65515,
+          "finalLive": 65362,
+          "workHash": "95a0ae597f98e38ef01ceac47e98c55882b9d6dfeaa8cb18d8a9a4bba46f4c24"
+        }
+      },
+      "replayMs": [
+        43.5227,
+        38.0452
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.04787,
+          "react": 1.86849,
+          "transport": 2.37341,
+          "pack": 0.00058,
+          "solve": 4.24093,
+          "record": 3.20966,
+          "total": 7.44904
+        },
+        "solveTrials": [
+          4.35598,
+          4.1167,
+          4.30384,
+          4.17802
+        ],
+        "totalTrials": [
+          7.5062,
+          7.39189,
+          7.56241,
+          7.34474
+        ],
+        "pulseP95": 8.2504,
+        "pulseMax": 8.311,
+        "maxSampledRss": 67031040
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 2.7057,
+          "react": 2.9085,
+          "transport": 3.16949,
+          "pack": 0.41794,
+          "solve": 9.15956,
+          "record": 3.37101,
+          "total": 12.89424
+        },
+        "solveTrials": [
+          7.87074,
+          10.44837,
+          11.10221,
+          7.74156
+        ],
+        "totalTrials": [
+          11.93269,
+          13.85579,
+          14.44711,
+          11.05779
+        ],
+        "pulseP95": 27.9305,
+        "pulseMax": 31.3412,
+        "maxSampledRss": 69369856
+      }
+    },
+    {
+      "config": {
+        "profile": "straddle",
+        "side": 256,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "952ff6c3cb49051702e88cc73ac3f9d5878bdfaec8d2e352ba7c156942a15c4f",
+        "trace": "a766d071fd538b2ddda368a9f3c0e832e1110ceccaa5113d7d545f7b666f32da",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 65536,
+          "changed": 65536,
+          "deposited": 65536,
+          "released": 0,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "3609145eac5ad607be82479bcd9c236421fd97cf31b84e36b7c24078c7e6853a"
+        },
+        "adaptive": {
+          "checks": 611668,
+          "decisions": 458753,
+          "contacts": 913920,
+          "aligned": 65536,
+          "changed": 65536,
+          "deposited": 65536,
+          "released": 0,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1,
+          "peakLive": 1,
+          "finalLive": 1,
+          "workHash": "1c85e1b2386561fdfcad9ae86aa3a4bfa13f6958705bff25f3ed477a9b7ca1f3"
+        }
+      },
+      "replayMs": [
+        29.592,
+        21.0602
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00068,
+          "react": 1.69096,
+          "transport": 0.32259,
+          "pack": 0.00034,
+          "solve": 2.01341,
+          "record": 1.85841,
+          "total": 3.89226
+        },
+        "solveTrials": [
+          2.16399,
+          1.98809,
+          2.03872,
+          1.9679
+        ],
+        "totalTrials": [
+          4.01994,
+          3.81029,
+          3.95081,
+          3.83371
+        ],
+        "pulseP95": 4.8535,
+        "pulseMax": 4.9862,
+        "maxSampledRss": 67411968
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 2.47471,
+          "react": 2.3279,
+          "transport": 0.85202,
+          "pack": 0.40648,
+          "solve": 6.06016,
+          "record": 1.91904,
+          "total": 8.29477
+        },
+        "solveTrials": [
+          4.93725,
+          7.81567,
+          7.18306,
+          4.61897
+        ],
+        "totalTrials": [
+          7.50016,
+          9.71972,
+          9.08938,
+          6.55795
+        ],
+        "pulseP95": 17.9548,
+        "pulseMax": 22.1191,
+        "maxSampledRss": 70221824
+      }
+    },
+    {
+      "config": {
+        "profile": "uniform",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "4cdacca92cdc10934db3e540fa2d7ca7a38018de9bffbad67a4ca2c0aa11cb19",
+        "trace": "93a9bff525bf8c0eb30ca49260ec0b650b525cb57d6a86b3b5dbcf912edd1fee",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 8388608,
+          "changed": 8388608,
+          "deposited": 8388608,
+          "released": 8388608,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "bdb76d84713d5054c0ab2f017932d2d6ee485c2ad63b2dbe81b47ec1ae8f72dd"
+        },
+        "adaptive": {
+          "checks": 8,
+          "decisions": 8,
+          "contacts": 0,
+          "aligned": 8388608,
+          "changed": 8388608,
+          "deposited": 8388608,
+          "released": 8388608,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1,
+          "peakLive": 1,
+          "finalLive": 1,
+          "workHash": "8ba554025c16da8368b7270c1b4d392b285dd89d4978a57e4d8cc887b6269dfc"
+        }
+      },
+      "replayMs": [
+        379.9577,
+        369.5091
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00216,
+          "react": 32.14859,
+          "transport": 9.82732,
+          "pack": 0.00214,
+          "solve": 41.95839,
+          "record": 40.69866,
+          "total": 82.44819
+        },
+        "solveTrials": [
+          42.87081,
+          41.04597,
+          38.80109,
+          43.48709
+        ],
+        "totalTrials": [
+          83.05761,
+          81.83876,
+          79.78176,
+          84.1067
+        ],
+        "pulseP95": 109.7746,
+        "pulseMax": 112.8348,
+        "maxSampledRss": 181006336
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.00971,
+          "react": 0.79144,
+          "transport": 0.68347,
+          "pack": 5.75296,
+          "solve": 7.24828,
+          "record": 40.54758,
+          "total": 47.78375
+        },
+        "solveTrials": [
+          7.36982,
+          7.20465,
+          7.29191,
+          7.16411
+        ],
+        "totalTrials": [
+          48.14658,
+          46.98243,
+          48.00225,
+          47.56525
+        ],
+        "pulseP95": 57.0998,
+        "pulseMax": 57.6462,
+        "maxSampledRss": 182267904
+      }
+    },
+    {
+      "config": {
+        "profile": "point",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "a172a45eb5e3a4b2cbbad5b01cbbdc677e01fdb057225b521d654df35694cf93",
+        "trace": "e91cbb9117dbe25c217311972918cb5aa12d4bc65d4509d21edb9d0028c0fc24",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 8,
+          "changed": 8,
+          "deposited": 12,
+          "released": 0,
+          "requested": 74,
+          "granted": 64,
+          "shortfall": 10,
+          "denied": 10,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "443254fbec615f6673ca0966922570b72bc1d275e09ab101ad386e0f9ce6300d"
+        },
+        "adaptive": {
+          "checks": 718,
+          "decisions": 695,
+          "contacts": 50248,
+          "aligned": 8,
+          "changed": 8,
+          "deposited": 12,
+          "released": 0,
+          "requested": 74,
+          "granted": 64,
+          "shortfall": 10,
+          "denied": 10,
+          "firstDecisions": 31,
+          "peakLive": 151,
+          "finalLive": 82,
+          "workHash": "2e70dc7b7054b36e0f42434fb53cec0dc62624a2cc91b728ffa1fb3f96866afa"
+        }
+      },
+      "replayMs": [
+        276.8682,
+        285.3931
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00242,
+          "react": 29.20364,
+          "transport": 8.79696,
+          "pack": 0.00171,
+          "solve": 37.84131,
+          "record": 28.76536,
+          "total": 66.36529
+        },
+        "solveTrials": [
+          38.0645,
+          38.71677,
+          35.95474,
+          37.61812
+        ],
+        "totalTrials": [
+          66.24484,
+          67.60561,
+          64.63611,
+          66.48574
+        ],
+        "pulseP95": 89.685,
+        "pulseMax": 94.091,
+        "maxSampledRss": 181178368
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.03431,
+          "react": 0.18277,
+          "transport": 3.87984,
+          "pack": 5.81989,
+          "solve": 9.91841,
+          "record": 28.67054,
+          "total": 38.46724
+        },
+        "solveTrials": [
+          8.54764,
+          10.96061,
+          11.77812,
+          8.87621
+        ],
+        "totalTrials": [
+          37.43581,
+          39.10909,
+          40.24631,
+          37.82539
+        ],
+        "pulseP95": 49.2963,
+        "pulseMax": 51.0177,
+        "maxSampledRss": 182579200
+      }
+    },
+    {
+      "config": {
+        "profile": "band",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "d495e819e06dba3d8aa3de1d5c598a522dc5c8eb7ea2661692a3fdfe7e1f00b0",
+        "trace": "7053741abcdd8695f570779988ee7f53b0d97a72463b632b2534184fc2f414c0",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 7160,
+          "changed": 6140,
+          "deposited": 6140,
+          "released": 6140,
+          "requested": 265243,
+          "granted": 153102,
+          "shortfall": 112141,
+          "denied": 1,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "4716fc16eed1b2083f09d7c9b0892c81223e22f4c2ddd594efce73bab07ab1e9"
+        },
+        "adaptive": {
+          "checks": 100211,
+          "decisions": 99188,
+          "contacts": 442144,
+          "aligned": 7160,
+          "changed": 6140,
+          "deposited": 6140,
+          "released": 6140,
+          "requested": 265243,
+          "granted": 153102,
+          "shortfall": 112141,
+          "denied": 1,
+          "firstDecisions": 3070,
+          "peakLive": 19834,
+          "finalLive": 19834,
+          "workHash": "76e200d3122cccc430647590430d71db8a7861a548c5df17fbdf596eabefd6c4"
+        }
+      },
+      "replayMs": [
+        277.7121,
+        281.588
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00223,
+          "react": 25.74373,
+          "transport": 9.02879,
+          "pack": 0.00176,
+          "solve": 35.10456,
+          "record": 28.90391,
+          "total": 64.01703
+        },
+        "solveTrials": [
+          33.2111,
+          34.30481,
+          35.9894,
+          35.90431
+        ],
+        "totalTrials": [
+          61.59452,
+          63.02469,
+          65.67904,
+          65.00937
+        ],
+        "pulseP95": 83.9642,
+        "pulseMax": 85.0213,
+        "maxSampledRss": 182673408
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 1.07756,
+          "react": 1.219,
+          "transport": 4.89472,
+          "pack": 5.70188,
+          "solve": 13.05373,
+          "record": 29.09424,
+          "total": 42.10964
+        },
+        "solveTrials": [
+          12.213,
+          13.94039,
+          13.89446,
+          11.77801
+        ],
+        "totalTrials": [
+          41.40943,
+          42.80985,
+          42.90161,
+          41.24846
+        ],
+        "pulseP95": 52.0374,
+        "pulseMax": 52.1741,
+        "maxSampledRss": 182923264
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "2559593b3c1952ea5083103c16f29ebc3589b5b38810a34d8f17174135976665",
+        "trace": "6b49955251a3f118df20c0d71ced72fa8ded362a25f4d9ac3197d98dd7324b22",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 4194298,
+          "changed": 4194292,
+          "deposited": 4194292,
+          "released": 4194292,
+          "requested": 16404,
+          "granted": 16392,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "072d84579c8395532f874990f2f1b610ddfbfbfa652509df6cf184d32d58d49a"
+        },
+        "adaptive": {
+          "checks": 48981,
+          "decisions": 48980,
+          "contacts": 303120,
+          "aligned": 4194298,
+          "changed": 4194292,
+          "deposited": 4194292,
+          "released": 4194292,
+          "requested": 16404,
+          "granted": 16392,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 4,
+          "peakLive": 12160,
+          "finalLive": 112,
+          "workHash": "e8a138025fbd78046498e70e484e0cc7eab1c24ee71456a862e69249b81efcb3"
+        }
+      },
+      "replayMs": [
+        307.7572,
+        308.9628
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.0021,
+          "react": 28.03341,
+          "transport": 8.49181,
+          "pack": 0.00085,
+          "solve": 36.52808,
+          "record": 33.0737,
+          "total": 69.50566
+        },
+        "solveTrials": [
+          35.08327,
+          35.95389,
+          37.10227,
+          40.38133
+        ],
+        "totalTrials": [
+          67.73524,
+          69.47477,
+          69.53655,
+          74.12115
+        ],
+        "pulseP95": 86.9557,
+        "pulseMax": 88.0678,
+        "maxSampledRss": 182562816
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.59541,
+          "react": 2.2173,
+          "transport": 4.13655,
+          "pack": 5.72889,
+          "solve": 12.55712,
+          "record": 32.77815,
+          "total": 45.70814
+        },
+        "solveTrials": [
+          10.3493,
+          15.81426,
+          13.84724,
+          11.267
+        ],
+        "totalTrials": [
+          43.12369,
+          48.61099,
+          46.30423,
+          45.11206
+        ],
+        "pulseP95": 55.3229,
+        "pulseMax": 60.0039,
+        "maxSampledRss": 183005184
+      }
+    },
+    {
+      "config": {
+        "profile": "checker",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "34f6f593364d494db8b4e13fe5332d2efd2b9014b05e40cf4159391fb0bab46d",
+        "trace": "f96d15049c853b02c543bf65f466bb81e849e15666bf7a9e3df0cc77de7ce20c",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 2621440,
+          "changed": 1048576,
+          "deposited": 1048576,
+          "released": 1048576,
+          "requested": 31405120,
+          "granted": 15728640,
+          "shortfall": 15676480,
+          "denied": 1046528,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "6c60e33d599f7b286574fe384ba48d225e44634fa1fe33a3349fff8c18764098"
+        },
+        "adaptive": {
+          "checks": 8738133,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 2621440,
+          "changed": 1048576,
+          "deposited": 1048576,
+          "released": 1048576,
+          "requested": 31405120,
+          "granted": 15728640,
+          "shortfall": 15676480,
+          "denied": 1046528,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "60eedd07b25a9e8d74959d5422b9c4c42bb7fdbc616c29392bddf2c070366ce4"
+        }
+      },
+      "replayMs": [
+        377.2069,
+        385.1614
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00208,
+          "react": 30.0197,
+          "transport": 35.43765,
+          "pack": 0.00139,
+          "solve": 65.54072,
+          "record": 39.46049,
+          "total": 104.92342
+        },
+        "solveTrials": [
+          65.47531,
+          65.20825,
+          66.09554,
+          65.60612
+        ],
+        "totalTrials": [
+          104.94724,
+          104.67513,
+          105.6521,
+          104.8996
+        ],
+        "pulseP95": 119.7226,
+        "pulseMax": 122.4631,
+        "maxSampledRss": 181764096
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 35.57173,
+          "react": 34.85878,
+          "transport": 41.38849,
+          "pack": 4.02902,
+          "solve": 114.96701,
+          "record": 39.7682,
+          "total": 154.72487
+        },
+        "solveTrials": [
+          114.72672,
+          113.95339,
+          118.87932,
+          115.20729
+        ],
+        "totalTrials": [
+          154.45756,
+          153.7224,
+          159.50424,
+          154.99218
+        ],
+        "pulseP95": 186.4366,
+        "pulseMax": 192.9481,
+        "maxSampledRss": 188891136
+      }
+    },
+    {
+      "config": {
+        "profile": "sampled",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "28db8befd2202c088726602c5a931efe6d0d69997e8c9a244c97e0ef3fc2b8bf",
+        "trace": "4c6b0d13d751b246c0bc27b71b42b2d8974a710380da449c82030d382e6108aa",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 3531524,
+          "changed": 3148945,
+          "deposited": 3167054,
+          "released": 2878044,
+          "requested": 11656100,
+          "granted": 9166157,
+          "shortfall": 2489943,
+          "denied": 740885,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "0ad2436806ab6d3f7ecb0a76c7107b5b4f2013626497a14c97c984accf10a35f"
+        },
+        "adaptive": {
+          "checks": 8603376,
+          "decisions": 8278991,
+          "contacts": 16614672,
+          "aligned": 3531524,
+          "changed": 3148945,
+          "deposited": 3167054,
+          "released": 2878044,
+          "requested": 11656100,
+          "granted": 9166157,
+          "shortfall": 2489943,
+          "denied": 740885,
+          "firstDecisions": 950254,
+          "peakLive": 1048285,
+          "finalLive": 1045813,
+          "workHash": "db187af55bec36cb1b54bdef10cb91c3399a3cc531f8c79d8d6e1d703c951758"
+        }
+      },
+      "replayMs": [
+        528.8487,
+        590.6254
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.75641,
+          "react": 34.54712,
+          "transport": 42.70796,
+          "pack": 0.00148,
+          "solve": 78.35666,
+          "record": 53.90616,
+          "total": 132.26866
+        },
+        "solveTrials": [
+          78.57878,
+          78.13455,
+          78.62223,
+          77.98622
+        ],
+        "totalTrials": [
+          132.25572,
+          132.06873,
+          132.51829,
+          132.2816
+        ],
+        "pulseP95": 146.1816,
+        "pulseMax": 146.6946,
+        "maxSampledRss": 182837248
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 39.98991,
+          "react": 39.47231,
+          "transport": 49.0953,
+          "pack": 5.85072,
+          "solve": 134.47309,
+          "record": 54.83046,
+          "total": 189.85057
+        },
+        "solveTrials": [
+          133.11899,
+          140.08379,
+          135.82719,
+          131.36836
+        ],
+        "totalTrials": [
+          189.30554,
+          193.90104,
+          190.3956,
+          186.47915
+        ],
+        "pulseP95": 215.0097,
+        "pulseMax": 215.6153,
+        "maxSampledRss": 195428352
+      }
+    },
+    {
+      "config": {
+        "profile": "straddle",
+        "side": 1024,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "1c759fe2b38e3b65df77fee937e1e16ddd672f83a190f53692b63682013522d8",
+        "trace": "b6470d8d5fc04c70e596fba084d7768b51608a20b773b5efb35705dedf260d49",
+        "receiptBytes": 75497472,
+        "gridFixed": 44040198,
+        "adaptiveFixed": 50681179,
+        "grid": {
+          "checks": 0,
+          "decisions": 8388608,
+          "contacts": 16760832,
+          "aligned": 1048576,
+          "changed": 1048576,
+          "deposited": 1048576,
+          "released": 0,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1048576,
+          "peakLive": 1048576,
+          "finalLive": 1048576,
+          "workHash": "36d64e83ccec8c7a6043a0975b47bb33dbd67dacb5c2fd56ec1e482630fbdeda"
+        },
+        "adaptive": {
+          "checks": 9786708,
+          "decisions": 7340033,
+          "contacts": 14665728,
+          "aligned": 1048576,
+          "changed": 1048576,
+          "deposited": 1048576,
+          "released": 0,
+          "requested": 0,
+          "granted": 0,
+          "shortfall": 0,
+          "denied": 0,
+          "firstDecisions": 1,
+          "peakLive": 1,
+          "finalLive": 1,
+          "workHash": "c727570375537ba686885c28eb13995d5b0c1a87847b82b7b7348bc7d434bee5"
+        }
+      },
+      "replayMs": [
+        281.9011,
+        282.7129
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00212,
+          "react": 31.90262,
+          "transport": 9.90422,
+          "pack": 0.00114,
+          "solve": 41.69387,
+          "record": 29.11311,
+          "total": 71.14734
+        },
+        "solveTrials": [
+          41.44054,
+          40.87299,
+          42.65553,
+          41.94721
+        ],
+        "totalTrials": [
+          70.90979,
+          69.64735,
+          71.38489,
+          74.23069
+        ],
+        "pulseP95": 87.7589,
+        "pulseMax": 96.5723,
+        "maxSampledRss": 182333440
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 37.5259,
+          "react": 33.65751,
+          "transport": 13.21368,
+          "pack": 5.78607,
+          "solve": 91.62754,
+          "record": 28.83296,
+          "total": 120.76619
+        },
+        "solveTrials": [
+          92.88515,
+          92.30614,
+          90.94894,
+          86.00108
+        ],
+        "totalTrials": [
+          121.39666,
+          121.85825,
+          120.13571,
+          114.42876
+        ],
+        "pulseP95": 167.2219,
+        "pulseMax": 169.0067,
+        "maxSampledRss": 189558784
+      }
+    },
+    {
+      "config": {
+        "profile": "band",
+        "side": 2048,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "b482a2741b5c5aaa6f92bd3291422a1240a9e7d9fd8ae3eaf2c6debb844ae53b",
+        "trace": "3e76a18c400860bb5dcb49b1380890d1580f404fde6badefbc43bb396abc0925",
+        "receiptBytes": 301989888,
+        "gridFixed": 176160774,
+        "adaptiveFixed": 202724699,
+        "grid": {
+          "checks": 0,
+          "decisions": 33554432,
+          "contacts": 67076096,
+          "aligned": 14328,
+          "changed": 12284,
+          "deposited": 12284,
+          "released": 12284,
+          "requested": 531483,
+          "granted": 306702,
+          "shortfall": 224781,
+          "denied": 1,
+          "firstDecisions": 4194304,
+          "peakLive": 4194304,
+          "finalLive": 4194304,
+          "workHash": "bebaa85f8313683ddf366353e7d655690c05623f2dbe5d6ae817305b974a82f6"
+        },
+        "adaptive": {
+          "checks": 201033,
+          "decisions": 198986,
+          "contacts": 974624,
+          "aligned": 14328,
+          "changed": 12284,
+          "deposited": 12284,
+          "released": 12284,
+          "requested": 531483,
+          "granted": 306702,
+          "shortfall": 224781,
+          "denied": 1,
+          "firstDecisions": 6142,
+          "peakLive": 39796,
+          "finalLive": 39796,
+          "workHash": "23f9b5cd800f000635c36f6b97fe48dcb5312388cc2a9b8f80a1f8a404e2cb85"
+        }
+      },
+      "replayMs": [
+        1190.5776,
+        1360.8791
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00496,
+          "react": 114.28126,
+          "transport": 37.53406,
+          "pack": 0.00147,
+          "solve": 154.57442,
+          "record": 131.29279,
+          "total": 288.21402
+        },
+        "solveTrials": [
+          159.66256,
+          149.48628,
+          164.33451,
+          136.64008
+        ],
+        "totalTrials": [
+          302.71039,
+          283.49843,
+          292.92961,
+          263.66626
+        ],
+        "pulseP95": 330.7598,
+        "pulseMax": 357.1064,
+        "maxSampledRss": 541073408
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 2.70591,
+          "react": 3.1466,
+          "transport": 17.01768,
+          "pack": 22.36366,
+          "solve": 44.85204,
+          "record": 130.33195,
+          "total": 175.19438
+        },
+        "solveTrials": [
+          44.02971,
+          52.45613,
+          45.67436,
+          40.98974
+        ],
+        "totalTrials": [
+          176.28548,
+          203.73105,
+          174.10327,
+          166.87149
+        ],
+        "pulseP95": 217.3653,
+        "pulseMax": 228.0133,
+        "maxSampledRss": 543752192
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 2048,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "c789af9cf9c45ebc0fbb15c8718230a895b82ed58764557487fc318b878a144c",
+        "trace": "68ead987a56637587af695d75f05052d267ab6f08a7c1e9464e6df9164176727",
+        "receiptBytes": 301989888,
+        "gridFixed": 176160774,
+        "adaptiveFixed": 202724699,
+        "grid": {
+          "checks": 0,
+          "decisions": 33554432,
+          "contacts": 67076096,
+          "aligned": 16777210,
+          "changed": 16777204,
+          "deposited": 16777204,
+          "released": 16777204,
+          "requested": 32788,
+          "granted": 32776,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 4194304,
+          "peakLive": 4194304,
+          "finalLive": 4194304,
+          "workHash": "ec0bf2a2378a59f25b692f59f28ead11e66392794a7d3433c44a5ae88bc6e8b2"
+        },
+        "adaptive": {
+          "checks": 98121,
+          "decisions": 98120,
+          "contacts": 671760,
+          "aligned": 16777210,
+          "changed": 16777204,
+          "deposited": 16777204,
+          "released": 16777204,
+          "requested": 32788,
+          "granted": 32776,
+          "shortfall": 12,
+          "denied": 0,
+          "firstDecisions": 4,
+          "peakLive": 24436,
+          "finalLive": 124,
+          "workHash": "c56df0eeff9dab944ccbfa906f5ea93ec2b2875b3b2496ed87e915428d747f56"
+        }
+      },
+      "replayMs": [
+        1387.1241,
+        1328.3287
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00469,
+          "react": 124.96699,
+          "transport": 32.43544,
+          "pack": 0.00139,
+          "solve": 159.8404,
+          "record": 146.86627,
+          "total": 307.18818
+        },
+        "solveTrials": [
+          158.59752,
+          134.59579,
+          171.07687,
+          161.08327
+        ],
+        "totalTrials": [
+          304.95375,
+          275.14256,
+          318.47495,
+          309.42261
+        ],
+        "pulseP95": 441.4236,
+        "pulseMax": 442.0516,
+        "maxSampledRss": 542208000
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 1.44443,
+          "react": 6.44561,
+          "transport": 13.08427,
+          "pack": 20.74497,
+          "solve": 41.71474,
+          "record": 146.17884,
+          "total": 187.90333
+        },
+        "solveTrials": [
+          41.30435,
+          37.41518,
+          49.52587,
+          42.12514
+        ],
+        "totalTrials": [
+          189.10141,
+          176.84689,
+          197.83022,
+          186.70525
+        ],
+        "pulseP95": 215.5342,
+        "pulseMax": 228.4124,
+        "maxSampledRss": 543682560
+      }
+    },
+    {
+      "config": {
+        "profile": "checker",
+        "side": 2048,
+        "steps": 8
+      },
+      "proof": {
+        "tip": "068986d33890ab744b72bfe27b23682f5e567109da2e52c1c3d8e05929b98bfd",
+        "trace": "ad4f423c1d4d0b0564893444451433fe8cb1028a1ba6ec0ff0b8455662278786",
+        "receiptBytes": 301989888,
+        "gridFixed": 176160774,
+        "adaptiveFixed": 202724699,
+        "grid": {
+          "checks": 0,
+          "decisions": 33554432,
+          "contacts": 67076096,
+          "aligned": 10485760,
+          "changed": 4194304,
+          "deposited": 4194304,
+          "released": 4194304,
+          "requested": 125724736,
+          "granted": 62914560,
+          "shortfall": 62810176,
+          "denied": 4190208,
+          "firstDecisions": 4194304,
+          "peakLive": 4194304,
+          "finalLive": 4194304,
+          "workHash": "f164d8ad174604c572b15261ee5f9616f1d7ba96dfae626353059ea7e04f1d39"
+        },
+        "adaptive": {
+          "checks": 34952533,
+          "decisions": 33554432,
+          "contacts": 67076096,
+          "aligned": 10485760,
+          "changed": 4194304,
+          "deposited": 4194304,
+          "released": 4194304,
+          "requested": 125724736,
+          "granted": 62914560,
+          "shortfall": 62810176,
+          "denied": 4190208,
+          "firstDecisions": 4194304,
+          "peakLive": 4194304,
+          "finalLive": 4194304,
+          "workHash": "2809e48fc629518a8dfbe08e27000cd3a38018caa1e75a72eb28fb716c6c954f"
+        }
+      },
+      "replayMs": [
+        1856.118,
+        1746.3527
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.0046,
+          "react": 110.25744,
+          "transport": 127.14824,
+          "pack": 0.00149,
+          "solve": 237.97288,
+          "record": 173.92047,
+          "total": 413.47203
+        },
+        "solveTrials": [
+          223.7568,
+          214.61209,
+          252.27095,
+          252.18896
+        ],
+        "totalTrials": [
+          401.08237,
+          388.05005,
+          426.461,
+          425.86168
+        ],
+        "pulseP95": 451.8025,
+        "pulseMax": 473.5491,
+        "maxSampledRss": 541589504
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 135.20263,
+          "react": 120.41899,
+          "transport": 149.02141,
+          "pack": 15.03474,
+          "solve": 421.07503,
+          "record": 176.43626,
+          "total": 597.77038
+        },
+        "solveTrials": [
+          419.03531,
+          416.80293,
+          423.11475,
+          429.10982
+        ],
+        "totalTrials": [
+          598.97826,
+          596.246,
+          596.56249,
+          601.48715
+        ],
+        "pulseP95": 661.5747,
+        "pulseMax": 678.1673,
+        "maxSampledRss": 569905152
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8,
+        "tile": 2
+      },
+      "proof": {
+        "tip": "48967e196ff4196729e369444ac4557870a589d4debc33702c50b30f4b44f5b6",
+        "trace": "5d87f2e8e48bf16bb2c56199178e416b6aa665deaf6dc43d483b94a751f2d645",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 164865,
+          "changed": 69602,
+          "deposited": 69602,
+          "released": 68596,
+          "requested": 961524,
+          "granted": 959621,
+          "shortfall": 1903,
+          "denied": 1,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "eaaf66ed097a668115e855d7ce37bdf6f081affd2c537334df13624fe5ea858e"
+        },
+        "adaptive": {
+          "checks": 155250,
+          "decisions": 149789,
+          "contacts": 545148,
+          "aligned": 164865,
+          "changed": 69602,
+          "deposited": 69602,
+          "released": 68596,
+          "requested": 961524,
+          "granted": 959621,
+          "shortfall": 1903,
+          "denied": 1,
+          "firstDecisions": 16384,
+          "peakLive": 20884,
+          "finalLive": 20884,
+          "workHash": "5e6d5507bf6d80a0abfa1df0a8c3a691eb482d6a3289413ab1436c8dbb1be18d"
+        }
+      },
+      "replayMs": [
+        23.8557,
+        25.3429
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00065,
+          "react": 1.55274,
+          "transport": 1.01682,
+          "pack": 0.00026,
+          "solve": 2.58231,
+          "record": 2.40207,
+          "total": 4.98153
+        },
+        "solveTrials": [
+          2.61149,
+          2.53361,
+          2.57956,
+          2.58506
+        ],
+        "totalTrials": [
+          5.44463,
+          4.93685,
+          4.97046,
+          4.99259
+        ],
+        "pulseP95": 5.7945,
+        "pulseMax": 7.4495,
+        "maxSampledRss": 70246400
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.85973,
+          "react": 1.63229,
+          "transport": 1.30062,
+          "pack": 0.37276,
+          "solve": 4.15757,
+          "record": 2.41486,
+          "total": 6.56708
+        },
+        "solveTrials": [
+          3.51022,
+          4.80492,
+          5.10256,
+          3.3826
+        ],
+        "totalTrials": [
+          5.90194,
+          7.23221,
+          7.51411,
+          5.82235
+        ],
+        "pulseP95": 15.3496,
+        "pulseMax": 16.1376,
+        "maxSampledRss": 72736768
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8,
+        "tile": 4
+      },
+      "proof": {
+        "tip": "39bbef5111f33a9322f44a9adf6ca8fb2e18f2f80dc22252d863e384b7d932a1",
+        "trace": "d9ecf28283ef46afd177c2c8542e29d8356f70a9f46efc824199b0186f47eadf",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 238330,
+          "changed": 214516,
+          "deposited": 214516,
+          "released": 214516,
+          "requested": 337428,
+          "granted": 289800,
+          "shortfall": 47628,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "b36b81c1c583ba49c19b08f64d927c198efeaeab58fa8261b63d7cd12d92d530"
+        },
+        "adaptive": {
+          "checks": 459593,
+          "decisions": 458228,
+          "contacts": 940016,
+          "aligned": 238330,
+          "changed": 214516,
+          "deposited": 214516,
+          "released": 214516,
+          "requested": 337428,
+          "granted": 289800,
+          "shortfall": 47628,
+          "denied": 0,
+          "firstDecisions": 4096,
+          "peakLive": 65524,
+          "finalLive": 64012,
+          "workHash": "8b6ec5398a6324c9b9e426466512c2b130eeb05511bc5b39de0892476ee5c0de"
+        }
+      },
+      "replayMs": [
+        28.6705,
+        22.0929
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00066,
+          "react": 1.73171,
+          "transport": 0.82711,
+          "pack": 0.0002,
+          "solve": 2.56903,
+          "record": 2.08929,
+          "total": 4.67206
+        },
+        "solveTrials": [
+          2.646,
+          2.5946,
+          2.54304,
+          2.54345
+        ],
+        "totalTrials": [
+          4.79954,
+          4.7698,
+          4.56372,
+          4.57433
+        ],
+        "pulseP95": 5.6658,
+        "pulseMax": 5.7268,
+        "maxSampledRss": 71135232
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 1.91761,
+          "react": 2.29774,
+          "transport": 1.65054,
+          "pack": 0.32558,
+          "solve": 6.21431,
+          "record": 2.09224,
+          "total": 8.54244
+        },
+        "solveTrials": [
+          4.95036,
+          7.52977,
+          7.47826,
+          4.70321
+        ],
+        "totalTrials": [
+          7.5647,
+          9.62881,
+          9.52019,
+          6.79643
+        ],
+        "pulseP95": 15.7378,
+        "pulseMax": 16.394,
+        "maxSampledRss": 72323072
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8,
+        "tile": 8
+      },
+      "proof": {
+        "tip": "0caea7f95f1f3339dc7255190373af2972447f42d7f03b2cdb41100b8c32d4cf",
+        "trace": "eb7b57154f379eaec5acd56a1b346e5bf546e9fa21f0bd3bd86bddb72d03596e",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 256378,
+          "changed": 250612,
+          "deposited": 250612,
+          "released": 250612,
+          "requested": 146196,
+          "granted": 134664,
+          "shortfall": 11532,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "10609fd24a8928aa8365f3de2792518fef02b3b53027045a4d22bf8bb1e0f42c"
+        },
+        "adaptive": {
+          "checks": 292669,
+          "decisions": 292328,
+          "contacts": 703440,
+          "aligned": 256378,
+          "changed": 250612,
+          "deposited": 250612,
+          "released": 250612,
+          "requested": 146196,
+          "granted": 134664,
+          "shortfall": 11532,
+          "denied": 0,
+          "firstDecisions": 1024,
+          "peakLive": 52456,
+          "finalLive": 27160,
+          "workHash": "d41c42128139a93ff77d1005a2c6cdd139a0053202ff62e518b95a3c121d0898"
+        }
+      },
+      "replayMs": [
+        27.4857,
+        20.9199
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00052,
+          "react": 1.64662,
+          "transport": 0.64928,
+          "pack": 0.00017,
+          "solve": 2.2932,
+          "record": 2.01851,
+          "total": 4.31641
+        },
+        "solveTrials": [
+          2.27635,
+          2.2908,
+          2.31395,
+          2.2956
+        ],
+        "totalTrials": [
+          4.31822,
+          4.31459,
+          4.32223,
+          4.31238
+        ],
+        "pulseP95": 4.8107,
+        "pulseMax": 4.8341,
+        "maxSampledRss": 70230016
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 1.24538,
+          "react": 2.04393,
+          "transport": 1.01534,
+          "pack": 0.331,
+          "solve": 4.6941,
+          "record": 2.03038,
+          "total": 6.78893
+        },
+        "solveTrials": [
+          3.75804,
+          5.44026,
+          5.44373,
+          3.94794
+        ],
+        "totalTrials": [
+          6.16203,
+          7.48434,
+          7.41584,
+          5.96996
+        ],
+        "pulseP95": 12.2882,
+        "pulseMax": 13.4749,
+        "maxSampledRss": 71983104
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8,
+        "tile": 16
+      },
+      "proof": {
+        "tip": "297be42bed1e1ab0d8e1973571729d22b7d16cf9cb33e60a2d3f4529ce1bd570",
+        "trace": "5050ca41552ec84df8b74dfeb515152f336f63f83f3187bbfff25bdafa81cf4d",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 260794,
+          "changed": 259444,
+          "deposited": 259444,
+          "released": 259444,
+          "requested": 65940,
+          "granted": 63240,
+          "shortfall": 2700,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "7aed0f7d8e77ea61ada938ccff44663f7a7302a43bbdbd29f2f81f2c2f8329a7"
+        },
+        "adaptive": {
+          "checks": 160689,
+          "decisions": 160604,
+          "contacts": 462224,
+          "aligned": 260794,
+          "changed": 259444,
+          "deposited": 259444,
+          "released": 259444,
+          "requested": 65940,
+          "granted": 63240,
+          "shortfall": 2700,
+          "denied": 0,
+          "firstDecisions": 256,
+          "peakLive": 33244,
+          "finalLive": 9124,
+          "workHash": "78f5eb538fc4472bb812859b7aad50cdba0d39d7086c46fcf49d24159d527eb2"
+        }
+      },
+      "replayMs": [
+        26.1968,
+        21.9632
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00068,
+          "react": 1.62955,
+          "transport": 0.56291,
+          "pack": 0.00014,
+          "solve": 2.19169,
+          "record": 2.04238,
+          "total": 4.25522
+        },
+        "solveTrials": [
+          2.25817,
+          2.22118,
+          2.16221,
+          2.15519
+        ],
+        "totalTrials": [
+          4.27075,
+          4.3472,
+          4.23969,
+          4.14069
+        ],
+        "pulseP95": 4.7058,
+        "pulseMax": 4.8584,
+        "maxSampledRss": 71294976
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.81391,
+          "react": 1.51072,
+          "transport": 0.84653,
+          "pack": 0.37012,
+          "solve": 3.63102,
+          "record": 2.06796,
+          "total": 5.98624
+        },
+        "solveTrials": [
+          2.87058,
+          4.49868,
+          4.39146,
+          2.61475
+        ],
+        "totalTrials": [
+          5.54056,
+          6.57785,
+          6.43191,
+          4.67786
+        ],
+        "pulseP95": 13.6522,
+        "pulseMax": 14.2489,
+        "maxSampledRss": 73285632
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8,
+        "tile": 32
+      },
+      "proof": {
+        "tip": "0c08781b7380f0def42151f613f4086b14cde3b11bd77512046afd513f9cb763",
+        "trace": "1687b40eb0276a54f434742df7b2ef34f4af9b5122f5e8f4209c8f8101fdcc62",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 261850,
+          "changed": 261556,
+          "deposited": 261556,
+          "released": 261556,
+          "requested": 29652,
+          "granted": 29064,
+          "shortfall": 588,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "1fdca2b0b327dadf7b6857e6735a5b240b2ac3753efa3094d1d27d824eb6e2b3"
+        },
+        "adaptive": {
+          "checks": 80165,
+          "decisions": 80144,
+          "contacts": 274960,
+          "aligned": 261850,
+          "changed": 261556,
+          "deposited": 261556,
+          "released": 261556,
+          "requested": 29652,
+          "granted": 29064,
+          "shortfall": 588,
+          "denied": 0,
+          "firstDecisions": 64,
+          "peakLive": 18064,
+          "finalLive": 2608,
+          "workHash": "bcbcaf83fae76ad2b8c3638482433ae15d6bd01b4bf17f3bdc89c41409479caf"
+        }
+      },
+      "replayMs": [
+        25.1808,
+        21.0588
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00046,
+          "react": 1.63189,
+          "transport": 0.50695,
+          "pack": 0.00014,
+          "solve": 2.13818,
+          "record": 2.00196,
+          "total": 4.15886
+        },
+        "solveTrials": [
+          2.09137,
+          2.18498,
+          2.18554,
+          2.07716
+        ],
+        "totalTrials": [
+          4.13547,
+          4.1956,
+          4.18225,
+          4.04445
+        ],
+        "pulseP95": 4.7961,
+        "pulseMax": 4.8176,
+        "maxSampledRss": 73007104
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.40989,
+          "react": 0.87471,
+          "transport": 0.65266,
+          "pack": 0.38725,
+          "solve": 2.33126,
+          "record": 1.97888,
+          "total": 4.53544
+        },
+        "solveTrials": [
+          1.79031,
+          2.8722,
+          3.02203,
+          1.68408
+        ],
+        "totalTrials": [
+          4.1967,
+          4.87417,
+          4.97987,
+          3.644
+        ],
+        "pulseP95": 9.3891,
+        "pulseMax": 10.3646,
+        "maxSampledRss": 73203712
+      }
+    },
+    {
+      "config": {
+        "profile": "blocks",
+        "side": 256,
+        "steps": 8,
+        "tile": 64
+      },
+      "proof": {
+        "tip": "1638daa1b1f743cb898fa396275d1f56173816e7fe2700681033d9d64865fb4f",
+        "trace": "255140853ce4ad79ee362742481b33902ac15e81678cd7dc30599bb5e24e9cb3",
+        "receiptBytes": 4718592,
+        "gridFixed": 2752518,
+        "adaptiveFixed": 3167579,
+        "grid": {
+          "checks": 0,
+          "decisions": 524288,
+          "contacts": 1044480,
+          "aligned": 262090,
+          "changed": 262036,
+          "deposited": 262036,
+          "released": 262036,
+          "requested": 12468,
+          "granted": 12360,
+          "shortfall": 108,
+          "denied": 0,
+          "firstDecisions": 65536,
+          "peakLive": 65536,
+          "finalLive": 65536,
+          "workHash": "4b84c1d26ed98e6973d2be117c5412b34a57741a9d552ed594dcd5d8adc8ac6c"
+        },
+        "adaptive": {
+          "checks": 35641,
+          "decisions": 35636,
+          "contacts": 145040,
+          "aligned": 262090,
+          "changed": 262036,
+          "deposited": 262036,
+          "released": 262036,
+          "requested": 12468,
+          "granted": 12360,
+          "shortfall": 108,
+          "denied": 0,
+          "firstDecisions": 16,
+          "peakLive": 8452,
+          "finalLive": 604,
+          "workHash": "f052661083bf2349c03ee99e94e3ce5561807c9e1f534573a39ee6293632201e"
+        }
+      },
+      "replayMs": [
+        27.0698,
+        20.9104
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00044,
+          "react": 1.69497,
+          "transport": 0.51336,
+          "pack": 0.00014,
+          "solve": 2.20899,
+          "record": 1.96962,
+          "total": 4.16534
+        },
+        "solveTrials": [
+          2.17795,
+          2.24002,
+          2.0257,
+          2.35995
+        ],
+        "totalTrials": [
+          4.19544,
+          4.13524,
+          3.95166,
+          4.57805
+        ],
+        "pulseP95": 5.555,
+        "pulseMax": 5.6682,
+        "maxSampledRss": 73072640
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.25783,
+          "react": 0.59418,
+          "transport": 0.50819,
+          "pack": 0.37917,
+          "solve": 1.73366,
+          "record": 2.00769,
+          "total": 3.9511
+        },
+        "solveTrials": [
+          1.11256,
+          2.3357,
+          1.13161,
+          2.58971
+        ],
+        "totalTrials": [
+          3.54891,
+          4.35329,
+          3.06861,
+          4.59183
+        ],
+        "pulseP95": 8.4245,
+        "pulseMax": 8.5263,
+        "maxSampledRss": 73056256
+      }
+    },
+    {
+      "config": {
+        "profile": "soak",
+        "side": 128,
+        "steps": 256
+      },
+      "proof": {
+        "tip": "ad9465fd6f5c732046f3f7677e8cf6be653c41674bfdd00e3cd18380d96b36e4",
+        "trace": "c06a3d2a25bf2d969fa58447103675345d17fa06d280be450f6c93df590778de",
+        "receiptBytes": 37748736,
+        "gridFixed": 688134,
+        "adaptiveFixed": 791899,
+        "grid": {
+          "checks": 0,
+          "decisions": 4194304,
+          "contacts": 8323072,
+          "aligned": 945996,
+          "changed": 314116,
+          "deposited": 289239,
+          "released": 289239,
+          "requested": 10487337,
+          "granted": 6438858,
+          "shortfall": 4048479,
+          "denied": 250678,
+          "firstDecisions": 16384,
+          "peakLive": 16384,
+          "finalLive": 16384,
+          "workHash": "d4e1e92e1229d3f2748a3db52572679d949bac33ca98342c94e7b6aa3e24d335"
+        },
+        "adaptive": {
+          "checks": 4044543,
+          "decisions": 4035427,
+          "contacts": 8067564,
+          "aligned": 945996,
+          "changed": 314116,
+          "deposited": 289239,
+          "released": 289239,
+          "requested": 10487337,
+          "granted": 6438858,
+          "shortfall": 4048479,
+          "denied": 250678,
+          "firstDecisions": 22,
+          "peakLive": 16384,
+          "finalLive": 15193,
+          "workHash": "a3db5aba954544d5b03bd308a5eec3b273e21465b2f4eb92353085ef212bd1cb"
+        }
+      },
+      "replayMs": [
+        215.5006,
+        209.7158
+      ],
+      "grid": {
+        "ms": {
+          "plan": 0.00287,
+          "react": 0.38169,
+          "transport": 0.49445,
+          "pack": 0.00013,
+          "solve": 0.87906,
+          "record": 0.70581,
+          "total": 1.58551
+        },
+        "solveTrials": [
+          0.873,
+          0.88444,
+          0.91773,
+          0.87369
+        ],
+        "totalTrials": [
+          1.58778,
+          1.5796,
+          1.6223,
+          1.58325
+        ],
+        "pulseP95": 1.9299,
+        "pulseMax": 5.7523,
+        "maxSampledRss": 103772160
+      },
+      "adaptive": {
+        "ms": {
+          "plan": 0.47792,
+          "react": 0.40436,
+          "transport": 0.58238,
+          "pack": 0.06083,
+          "solve": 1.53318,
+          "record": 0.70629,
+          "total": 2.24106
+        },
+        "solveTrials": [
+          1.54804,
+          1.50216,
+          1.51832,
+          1.54904
+        ],
+        "totalTrials": [
+          2.27073,
+          2.19999,
+          2.21503,
+          2.2671
+        ],
+        "pulseP95": 2.8043,
+        "pulseMax": 6.7938,
+        "maxSampledRss": 103641088
+      }
+    }
+  ]
+}

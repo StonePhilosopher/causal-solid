@@ -39,17 +39,22 @@ export function validateKey(key) {
 
 // On an integer square the closest x and y are attained together, as
 // are the farthest x and y. No sampling inside the square is needed.
+export function squareDistance(u,v,x,y,size,offset=0) {
+  const right=x+size-1,bottom=y+size-1
+  const lo=offset+Math.max(0,x-u,u-right)**2+Math.max(0,y-v,v-bottom)**2
+  const hi=offset+Math.max((u-x)**2,(u-right)**2)+Math.max((v-y)**2,(v-bottom)**2)
+  return {lo,hi}
+}
+
 function distanceBounds({focus,offset,drive},name) {
   const center=grid.indexOf(focus),first=grid.indexOf(areas[name][0])
-  const span=Math.sqrt(areas[name].length)-1
-  function axis(u,left) {
-    const right=left+span
-    return [Math.max(0,left-u,u-right)**2,Math.max((u-left)**2,(u-right)**2)]
-  }
-  const [x0,x1]=axis(center%4,first%4)
-  const [y0,y1]=axis(Math.floor(center/4),Math.floor(first/4))
-  return {lo:offset+x0+y0,hi:offset+x1+y1,minDrive:drive,maxDrive:drive}
+  const {lo,hi}=squareDistance(center%4,Math.floor(center/4),first%4,Math.floor(first/4),
+    Math.sqrt(areas[name].length),offset)
+  return {lo,hi,minDrive:drive,maxDrive:drive}
 }
+
+export const canShare=(surface,lo,hi,minDrive,maxDrive)=>
+  minDrive===maxDrive && (lo===hi || surface<lo || surface>hi)
 
 export const targetAt=(key,s)=>Object.hasOwn(key,'kind')?distanceBounds(key,s).lo:key[s].height
 
@@ -81,8 +86,7 @@ export function prepare({live,tip,step},key) {
     const n=live[source],surface=n.solid/n.area,broth=n.broth/n.volume
     const range=bounds(name),{lo,hi,minDrive,maxDrive}=range
     const sameDrive=minDrive===maxDrive
-    const outside=surface<lo || surface>hi
-    if (sameDrive && (lo===hi || outside)) {
+    if (canShare(surface,lo,hi,minDrive,maxDrive)) {
       const area=areas[name].length
       work[name]={source,range,proof:lo===hi?'uniform_key':'outside_range',
         area,volume:area,solid:surface*area,broth:broth*area}

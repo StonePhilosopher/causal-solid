@@ -30,7 +30,8 @@ grid, [adaptive computation on uniform patches](experiments/adaptive/README.md),
 [reversible subdivision with separate histories](experiments/resolution/README.md),
 [transport across a coarse–fine boundary](experiments/coarse-fine/README.md),
 [coupled growth and transport on an adaptive patch](experiments/coupled/README.md),
-and [subdivision guided by the incoming key](experiments/spatial-key/README.md).
+[subdivision guided by the incoming key](experiments/spatial-key/README.md),
+and a [connected-plane stress test](experiments/stress/README.md).
 All fixtures use invented rules. The production representation remains open.
 
 ## Project boundaries
@@ -61,6 +62,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Two fine neighbors, one coarse donor and exact packet ownership](experiments/coarse-fine/README.md)
 - [Where the next layer grows after reaction creates a gradient](experiments/coupled/README.md)
 - [Where a key asks a uniform surface to subdivide before reaction](experiments/spatial-key/README.md)
+- [When adaptive subdivision pays for itself under load](experiments/stress/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)
