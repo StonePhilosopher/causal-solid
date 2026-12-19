@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MVT 200 · Causal Solid</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f1e8;--dim:#abbaba;--mint:#8ae1cc;--line:#304043;--panel:#121d21;--tab:#203136;font:14px/1.45 "Segoe UI",Arial,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}
+body{background:#0a1318;margin:0}
+button,select,input{font:inherit;color:inherit;accent-color:var(--mint);cursor:pointer}
+button,select{background:#18272d;border:1px solid #37484e;border-radius:6px;padding:8px 10px}
+button:hover,select:hover{border-color:var(--mint);background:#243c41}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+#app{display:grid;grid-template-columns:304px 1fr;height:100dvh;overflow:hidden}
+aside{background:var(--panel);border-right:1px solid var(--line);overflow:auto;padding:26px 24px;display:flex;flex-direction:column;scrollbar-width:thin}
+section{border-top:1px solid var(--line);padding:17px 0}
+header{padding-bottom:21px}
+h1{font:normal 44px/1 Georgia,serif;letter-spacing:-1.4px;margin:22px 0 8px}
+h1 span{color:var(--mint);font-style:italic;font-size:39px}
+p{margin:0;color:var(--dim);font-size:13px}
+small,.cap,.mono,output{font:12px/1.4 Consolas,"Courier New",monospace;font-variant-numeric:tabular-nums}
+.cap{font-size:11px;letter-spacing:1.55px;text-transform:uppercase;color:#aec3c3}
+.logo{color:var(--mint);display:flex;gap:10px;align-items:center;letter-spacing:2.4px;font-weight:bold}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.modes{display:flex;padding:3px;background:#091418;border:1px solid #243639;border-radius:8px;margin-bottom:15px}
+.modes button{border:0;background:transparent;padding:7px 3px;flex:1;color:var(--dim);font-size:13px}
+.modes button[aria-pressed=true]{background:#314447;color:var(--ink);box-shadow:0 1px 3px #0006}
+.modes button:hover{color:var(--ink)}
+label{display:flex;align-items:center;gap:8px;cursor:pointer}
+input[type=range]{width:100%;height:16px;margin:8px 0 3px}
+input[type=checkbox]{width:16px;height:16px;margin:0}
+output,.num{color:var(--mint)}
+fieldset{padding:0;border:none;margin:0}
+fieldset:disabled{opacity:.42}
+select{width:100%;min-width:0;font-size:13px;margin:9px 0 12px}
+option{background:#162228}
+legend{padding:0}
+.options{margin-top:12px;display:flex;gap:10px 15px;flex-wrap:wrap;font-size:13px}
+.options label{gap:6px}
+.check{margin-top:9px;font-size:13px}
+#read{font-size:12px;color:var(--dim);min-height:35px}
+#read strong{color:var(--ink);font-weight:500}
+#slice,#next{padding:6px 10px;font-size:12px;flex:1}
+#slice[aria-pressed=true]{color:var(--mint);border-color:var(--mint)}
+#site{margin:12px 0 6px}
+footer{margin-top:auto;border-top:1px solid var(--line);padding-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+footer b{font:normal 20px/1.3 Georgia,serif;display:block;white-space:nowrap}
+footer small{color:var(--dim);font:12px/1.35 "Segoe UI",sans-serif}
+main{position:relative;overflow:hidden;min-width:0;min-height:0;isolation:isolate}
+canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
+#mesh{cursor:grab;touch-action:none}
+#mesh:active{cursor:grabbing}
+#path{pointer-events:none}
+#tools{position:absolute;top:22px;right:24px;display:flex;gap:6px}
+#tools button{width:36px;height:36px;padding:0;background:#0c191ed9;font-size:21px;font-family:Arial}
+#tools button:hover{background:#35474e}
+#tag{position:absolute;top:24px;left:26px;pointer-events:none;text-shadow:0 1px 5px #000,0 0 16px #000}
+#tag b{font-size:15px;font-weight:500;display:block;margin-bottom:3px}
+#tag.study{padding:8px 12px;border-radius:6px;background:#0a1419da}
+#tag p{color:#c7d5d2}
+#scale{position:absolute;bottom:28px;right:26px;text-align:center;font-size:11px;border:1px solid #c3d4d7;border-top:none;height:6px;text-shadow:0 1px 4px #000;pointer-events:none}
+#scale span{position:relative;top:-15px;color:#d0dddd;white-space:nowrap}
+#help{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:#0a1419ab;color:#bfc9cc;border-radius:50px;text-align:center;padding:6px 13px;font-size:12px;white-space:nowrap;pointer-events:none}
+#status{position:absolute;inset:0;display:grid;place-items:center;background:#0d181d;color:var(--mint);padding:40px;text-align:center}
+#status[hidden]{display:none}
+@media(max-height:790px) and (min-width:761px){aside{padding:16px 22px}h1{margin:14px 0 6px;font-size:37px}header{padding-bottom:14px}section{padding:12px 0}footer{padding-top:10px}.modes{margin-bottom:10px}}
+@media(max-width:760px){
+#app{display:flex;flex-direction:column;height:auto;overflow:visible}
+aside{order:2;padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;overflow:visible}
+header,footer{grid-column:1/-1}
+header{display:flex;gap:15px;align-items:center;padding-bottom:13px}
+h1{font-size:28px;white-space:nowrap;margin:0}
+h1 span{font-size:26px}
+.logo{display:none}
+section{min-width:0;padding:14px 0}
+main{position:sticky;top:0;z-index:2;height:55dvh;min-height:270px;background:#0a1318;border-bottom:1px solid var(--line)}
+#tag{top:14px;left:14px;max-width:58%}
+#tag b{font-size:13px}
+#tag p{font-size:11px}
+#help{display:none}
+#scale{bottom:15px;right:16px}
+#tools{top:12px;right:12px}
+#tools button{width:32px;height:32px}
+}
+@media(max-width:570px){aside{display:block}header p{font-size:12px}footer{padding-bottom:30px}}
+</style>
+</head>
+<body>
+<div id="app">
+<aside>
+<header>
+<div class="cap logo"><svg viewBox="0 0 32 34" width="26" height="28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 1 30 9v16l-14 8-14-8V9ZM2 9l14 8 14-8M16 17v16M9 13v8l7 4 7-4v-8M9 5l14 8M23 5 9 13"/></svg>Causal Solid</div>
+<h1>MVT <span>200</span></h1>
+<p>Mississippi Valley-type vug<br>Step 200 · Seed 42 · Geometry only</p>
+</header>
+<section>
+<div class="modes" role="group" aria-label="Visible surfaces"><button data-mode="0" aria-pressed="true">Section</button><button data-mode="1" aria-pressed="false">Crystals</button><button data-mode="2" aria-pressed="false">Wall</button></div>
+<fieldset id="cutGroup">
+<div class="flex"><label for="cut">Section depth</label><output for="cut" id="depth"></output></div>
+<input type="range" id="cut" min="-31" max="48" value="5" step=".25">
+</fieldset>
+<label class="cap" for="piece" style="margin-top:12px">Inspect crystals</label>
+<select id="piece" aria-label="Crystal or group">
+<option value="0">All 86 crystals</option>
+<optgroup label="Host studies"><option value="-1">#3, #5 &amp; #6 · Shared anchor</option><option value="-2">#5 &amp; #86 · Display contact</option><option value="-3">#57, #84 &amp; #85 · Barite</option></optgroup>
+<optgroup id="list" label="Individual records"></optgroup>
+</select>
+<label class="check"><input type="checkbox" id="buried">Include behind-wall surfaces</label>
+<label class="check"><input type="checkbox" id="bodies">Hide display satellites</label>
+<label class="check"><input type="checkbox" id="coats">Hide surface coatings</label>
+</section>
+<section>
+<div class="flex"><span class="cap">Hilbert volume</span><span class="mono">16 × 16 × 16</span></div>
+<div class="options"><label><input id="grid" type="checkbox">Grid</label><label title="Overlay the measured subdivision down to 1 mm"><input id="refine" type="checkbox">Subdivide</label><label><input id="curve" type="checkbox">3D path</label></div>
+<div class="flex" id="site"><label for="rank">Node <output id="address" for="rank">H1999</output></label><span id="coords" class="mono"></span></div>
+<input type="range" id="rank" value="1999" min="0" max="4095">
+<div id="read"></div>
+<div class="flex"><button id="next">Next occupied</button><button id="slice" aria-pressed="false">Isolate node</button></div>
+</section>
+<footer><div><b>1,076 / 4,096</b><small>nodes with surfaces</small></div><div><b>45 / 86</b><small>reach the cavity side</small></div></footer>
+</aside>
+<main>
+<canvas id="mesh" tabindex="0" aria-label="Interactive vug geometry. Drag to orbit, shift drag to pan, scroll to zoom, click to inspect. Arrow keys orbit."></canvas>
+<canvas id="path" aria-hidden="true"></canvas>
+<div id="tag"><b id="view">Cavity section</b><p id="hint"></p></div>
+<div id="tools"><button id="minus" title="Zoom out" aria-label="Zoom out">−</button><button id="plus" title="Zoom in" aria-label="Zoom in">+</button><button id="reset" title="Reset view" aria-label="Reset view">↺</button></div>
+<div id="help">Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Click a surface to inspect</div>
+<div id="scale"><span></span></div>
+<div id="status" role="status">Reconstructing 4,096 nodes…</div>
+</main>
+</div>
+<script id="archive" type="application/octet-stream">VOLUME_PAYLOAD</script>
+<script type="module">
+/*DECODE*/
+/*APP*/
+</script>
+</body>
+</html>
