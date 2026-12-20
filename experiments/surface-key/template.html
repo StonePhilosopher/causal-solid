@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One key, two surfaces · Causal Solid</title>
+<style>
+:root{color-scheme:dark;--paper:#f5efe2;--muted:#adbfbe;--mint:#93e2cf;--wheat:#f7c480;--line:#30434a;--panel:#132126;font:14px/1.45 'Segoe UI',Arial,sans-serif;background:#0a1317;color:var(--paper)}
+*{box-sizing:border-box}
+body{max-width:1360px;margin:auto;padding:26px clamp(16px,4vw,62px) 36px}
+header,nav,.row,.identity,.steps,.setting,.cardend,.meta,.amount{display:flex;align-items:center}
+header,nav,.row,.cardend,.meta{justify-content:space-between;gap:14px}
+.meta,.eyebrow,.mono,output{font:12px/1.35 Consolas,'Courier New',monospace}
+.meta,.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.65px}
+.identity{gap:10px;color:var(--mint);font-weight:bold}
+.meta{color:var(--muted);margin-bottom:16px}
+h1,h2,p{margin:0}
+h1,h2{font:normal 44px/1.1 Georgia,serif;letter-spacing:-1.3px}
+h1 em{color:var(--mint);font-weight:400}
+h2{font-size:27px;letter-spacing:-.5px}
+p{color:var(--muted);font-size:14px}
+#summary{margin-top:9px;color:#d2dcd6;min-height:21px}
+.stock{text-align:right}
+.stock p{font-size:13px;margin-top:5px}
+#packets{display:flex;gap:5px;justify-content:flex-end}
+#packets span{font:13px Consolas,monospace;display:block;padding:8px 11px;background:#26413d;border:1px solid #50887f;border-radius:6px;color:var(--mint)}
+#packets .used{background:none;border:1px dashed #526369;color:#8fa3a6}
+#packets .absent{opacity:.45;background:none;border:1px dotted #74817f;color:#a6b7b7}
+nav{margin:21px 0 17px;padding:11px 14px;background:#142328;border-radius:10px;border:1px solid var(--line);flex-wrap:wrap}
+button,input,select{cursor:pointer;accent-color:var(--mint);font:inherit;color:inherit}
+button{background:#1c3036;padding:7px 13px;border:1px solid #364950;border-radius:6px}
+button:hover{background:#29464a;border-color:#658b89}
+button:focus-visible,input:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.steps{padding:3px;border-radius:6px;background:#0a161a;gap:4px}
+.steps button{background:transparent;color:#bdccca;border:0}
+.steps button:hover{background:#263539}
+.steps button[aria-pressed=true]{background:var(--mint);color:#112523;font-weight:600}
+.setting{gap:17px;flex-wrap:wrap}
+label{display:flex;align-items:center;gap:7px;cursor:pointer;font-size:13px}
+input[type=checkbox]{height:16px;width:16px;margin:0}
+.amount{gap:6px;font-size:13px}
+.amount button{padding:2px 9px;font-size:17px}
+button:disabled{opacity:.4;cursor:default}
+#count{font-size:16px;width:16px;text-align:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{border:1px solid #31434a;background:var(--panel);border-radius:13px;overflow:hidden;min-width:0}
+.stage{position:relative;isolation:isolate}
+canvas{display:block;width:100%;height:clamp(310px,42vh,475px);cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.heading{position:absolute;top:18px;left:20px;pointer-events:none;text-shadow:0 2px 6px #000a}
+.heading .mono{color:#bfd2d1;margin-top:6px;display:block}
+.state{position:absolute;top:21px;right:18px;font:12px Consolas,monospace;color:var(--mint);border:1px solid #588d7e;background:#132d2cee;padding:5px 9px;border-radius:50px;pointer-events:none}
+.state[data-stop=true]{color:var(--wheat);background:#261e18e8;border-color:#9e7447}
+.bar{position:absolute;bottom:15px;right:21px;border:1px solid #d9e4dc;border-top:0;text-align:center;height:6px;pointer-events:none}
+.bar small{display:block;font:11px Consolas,monospace;position:relative;top:-15px;color:#e6efed;text-shadow:0 1px 3px #000;white-space:nowrap}
+.cardend{padding:13px 19px;border-top:1px solid var(--line);min-height:78px}
+.cardend strong{font-size:15px;font-weight:500}
+.cardend p{font-size:12px;margin-top:3px}
+.lineage{font:13px/1.7 Consolas,monospace;color:var(--wheat);white-space:nowrap;text-align:right}
+.lineage b{font-weight:400;display:block;color:var(--mint)}
+.tips{font-size:12px;margin-top:12px;color:var(--muted);flex-wrap:wrap}
+.dot{display:inline-block;height:9px;width:9px;border-radius:3px;margin:0 7px 0 16px;background:var(--mint)}
+.dot:first-child{margin-left:0;background:var(--wheat)}
+details{margin-top:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-size:15px;cursor:pointer;color:var(--paper)}
+summary span{float:right;color:var(--muted);font-size:13px}
+table{width:100%;text-align:left;border-collapse:collapse;font-size:13px;margin-top:13px}
+th{font-weight:500;color:var(--muted)}
+td,th{padding:7px 8px 7px 0;border-top:1px solid #2a393f}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px}
+footer p{font-size:13px;max-width:68ch}
+footer .eyebrow{color:var(--mint);margin-bottom:6px}
+#error{color:var(--wheat);padding:12px}
+@media(max-width:920px){
+nav{justify-content:flex-start}.setting{gap:12px}.heading{left:13px}.state{right:13px}.cardend{padding:12px}.cardend strong{font-size:13px}h1{font-size:36px}.meta{font-size:10px}
+}
+@media(max-width:710px){
+body{padding-top:16px}.pair,footer{grid-template-columns:1fr;gap:12px}h1{font-size:32px}.meta{letter-spacing:1px}.meta .version{font-size:10px;text-align:right}header{align-items:flex-start;flex-direction:column}
+.stock{display:flex;align-items:center;gap:12px}.stock p{margin:0}#packets span{padding:5px 8px}nav{margin:12px 0;padding:10px;gap:11px}
+.steps{width:100%}.steps button{flex:1;font-size:13px;padding:7px 4px}.setting{column-gap:15px;row-gap:11px}
+canvas{height:304px}.cardend{min-height:65px}#summary{font-size:13px}.tips{gap:6px}.tips span{display:block}summary span{display:none}table{font-size:12px}
+}
+</style></head>
+<body>
+<div class="meta"><div class="identity"><svg width="21" height="24" viewBox="0 0 28 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M14 1 27 8v16l-13 7-13-7V8ZM1 8l13 7 13-7M14 15v16M7 12v8l7 4 7-4v-8M7 5l14 7M21 5 7 12"/></svg>Causal&nbsp;Solid</div><div class="version">MVT 200 · 16³ HILBERT GRID</div></div>
+<header>
+<div><h1>One key, <em>two surfaces</em></h1><p id="summary" aria-live="polite"></p></div>
+<div class="stock"><div id="packets"></div><p id="stock"></p></div>
+</header>
+<nav aria-label="Experiment settings">
+<div class="steps" role="group" aria-label="Pulse"><button data-step="0">Before</button><button data-step="1">Pulse 1</button><button data-step="2">Pulse 2</button></div>
+<div class="setting"><div class="amount">Starting stock <button id="minus" aria-label="Remove a packet">−</button><output id="count">4</output><button id="plus" aria-label="Add a packet">+</button></div>
+<label><input id="drive" type="checkbox" checked>Drive on</label>
+<label><input id="cuts" type="checkbox">Show cuts</label>
+<label><input id="colors" type="checkbox">Trace colors</label>
+<button id="reset">Reset</button></div>
+</nav>
+<div id="error" hidden></div>
+<div class="pair" id="pair"></div>
+<div class="row tips"><span>Galena · PbS · 0.48 mm cubes &nbsp; <i class="dot"></i>Pulse 1<i class="dot"></i>Pulse 2</span><span>Drag either view to orbit both · Scroll to zoom · Same scale</span></div>
+<details><summary>Four blocked sites <span>View the reasons each failed</span></summary>
+<table><thead><tr><th>Surface tested</th><th>Source face</th><th>First obstruction</th><th>Spent</th></tr></thead><tbody id="blocked"></tbody></table>
+</details>
+<footer>
+<div><div class="eyebrow">One shared broth</div><p>Each clear face with an empty growth site can accept one packet. Both sites see the same starting stock. With one packet left, the lower source-face ID wins. Try reducing the stock to one.</p></div>
+<div><div class="eyebrow">Two local views</div><p>The round edges crop the original host surfaces. The darker points on the left are pre-existing anhydrite display pieces. Each new cube needs a clear path, support under its entire square base and room to grow. This tests geometry only.</p></div>
+</footer>
+<script type="module">
+const data=/*DATA*/null
+/*SCRIPT*/
+</script></body></html>

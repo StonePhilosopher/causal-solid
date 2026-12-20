@@ -1,0 +1,533 @@
+{
+  "source": "9f9f358dfb69896147f35c77000b6de9c0990580edee3a4bdd70c13c9f6ae2ec",
+  "seed": [
+    0,
+    0,
+    0
+  ],
+  "addresses": [
+    {
+      "id": "F022050",
+      "aim": [
+        13.81678216424488,
+        -19.550489844169807,
+        0.1353417475738552
+      ]
+    },
+    {
+      "id": "F070483",
+      "aim": [
+        -5.782567531568729,
+        0.6871467020774552,
+        -6.026879657829018
+      ]
+    },
+    {
+      "id": "F022567",
+      "aim": [
+        -17.169400616141633,
+        16.669624058664922,
+        0.6110557440414789
+      ]
+    },
+    {
+      "id": "F073355",
+      "aim": [
+        -11.60337394404143,
+        6.618552002905205,
+        -14.741844671075187
+      ]
+    },
+    {
+      "id": "F074054",
+      "aim": [
+        -18.457930274554194,
+        3.275633073674202,
+        -17.709373492407856
+      ]
+    },
+    {
+      "id": "F048289",
+      "aim": [
+        -1.4901761765482642,
+        -18.893717661693845,
+        -8.560428440919479
+      ]
+    }
+  ],
+  "initialKey": {
+    "species": "PbS",
+    "height": 0,
+    "drive": 1,
+    "packets": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ]
+  },
+  "commitment": "effb798c587ec7319462fad98ee06bbfa74b0f5ff5e4683a40715f51aa91f9df",
+  "controlHash": "2d4f145acfd3fedba6dc00f59ef0b39355bc90e994ebd691dda96d5158edc0d4",
+  "pulses": [
+    {
+      "number": 1,
+      "stock": [
+        "P3",
+        "P4"
+      ],
+      "events": [
+        {
+          "site": "F022050",
+          "host": -1,
+          "key_fit": true,
+          "reason": "permitted",
+          "blocker": null,
+          "packet": "P1",
+          "deposit": "G1"
+        },
+        {
+          "site": "F022567",
+          "host": -1,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "F245531",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F048289",
+          "host": 1,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "F051577",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F070483",
+          "host": 5,
+          "key_fit": true,
+          "reason": "permitted",
+          "blocker": null,
+          "packet": "P2",
+          "deposit": "G2"
+        },
+        {
+          "site": "F073355",
+          "host": 5,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "F070468",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F074054",
+          "host": 5,
+          "key_fit": false,
+          "reason": "behind_wall",
+          "blocker": null,
+          "packet": null,
+          "deposit": null
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "stock": [],
+      "events": [
+        {
+          "site": "F022050",
+          "host": -1,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "G1/1",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F022567",
+          "host": -1,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "F245531",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F048289",
+          "host": 1,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "F051577",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F070483",
+          "host": 5,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "G2/3",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F073355",
+          "host": 5,
+          "key_fit": false,
+          "reason": "path_blocked",
+          "blocker": "F070468",
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "F074054",
+          "host": 5,
+          "key_fit": false,
+          "reason": "behind_wall",
+          "blocker": null,
+          "packet": null,
+          "deposit": null
+        },
+        {
+          "site": "G1/1",
+          "host": "G1",
+          "key_fit": true,
+          "reason": "permitted",
+          "blocker": null,
+          "packet": "P3",
+          "deposit": "G3"
+        },
+        {
+          "site": "G2/1",
+          "host": "G2",
+          "key_fit": true,
+          "reason": "permitted",
+          "blocker": null,
+          "packet": "P4",
+          "deposit": "G4"
+        }
+      ]
+    }
+  ],
+  "ancestry": [
+    {
+      "deposit": "G1",
+      "material": {
+        "packet": "P1",
+        "source": "initial broth",
+        "step": 1
+      },
+      "support": [
+        {
+          "host": -1,
+          "surface": "F022050"
+        }
+      ],
+      "earlierHostHistory": "unavailable"
+    },
+    {
+      "deposit": "G2",
+      "material": {
+        "packet": "P2",
+        "source": "initial broth",
+        "step": 1
+      },
+      "support": [
+        {
+          "host": 5,
+          "surface": "F070483"
+        }
+      ],
+      "earlierHostHistory": "unavailable"
+    },
+    {
+      "deposit": "G3",
+      "material": {
+        "packet": "P3",
+        "source": "initial broth",
+        "step": 2
+      },
+      "support": [
+        {
+          "host": "G1",
+          "surface": "G1/1"
+        },
+        {
+          "host": -1,
+          "surface": "F022050"
+        }
+      ],
+      "earlierHostHistory": "unavailable"
+    },
+    {
+      "deposit": "G4",
+      "material": {
+        "packet": "P4",
+        "source": "initial broth",
+        "step": 2
+      },
+      "support": [
+        {
+          "host": "G2",
+          "surface": "G2/1"
+        },
+        {
+          "host": 5,
+          "surface": "F070483"
+        }
+      ],
+      "earlierHostHistory": "unavailable"
+    }
+  ],
+  "layouts": {
+    "reference": {
+      "maxDriftMm": 0,
+      "maxNormalDelta": 0,
+      "proof": {
+        "wallRayCrossings": [
+          1,
+          1,
+          1
+        ],
+        "checkedBodies": 4,
+        "trianglesPerBody": 314209,
+        "checkedFootprintCorners": 16
+      },
+      "contacts": [
+        {
+          "site": "F022050",
+          "packet": "P1",
+          "deposit": "G1",
+          "point": [
+            13.816782164244882,
+            -19.55048984416981,
+            0.1353417475738552
+          ],
+          "fraction": 1.0000000000000022,
+          "gap": 5.927983798281744e-15,
+          "fragments": [
+            "source"
+          ],
+          "supported": true
+        },
+        {
+          "site": "F070483",
+          "packet": "P2",
+          "deposit": "G2",
+          "point": [
+            -5.782567531568729,
+            0.6871467020774552,
+            -6.026879657829018
+          ],
+          "fraction": 1.0000000000000002,
+          "gap": 1.6653345369377348e-16,
+          "fragments": [
+            "source"
+          ],
+          "supported": true
+        },
+        {
+          "site": "G1/1",
+          "packet": "P3",
+          "deposit": "G3",
+          "point": [
+            13.546343820922644,
+            -19.15399725562279,
+            0.12780983623564118
+          ],
+          "fraction": 0.9999999999999936,
+          "gap": 1.1019830881142667e-15,
+          "fragments": [
+            "source"
+          ],
+          "supported": true
+        },
+        {
+          "site": "G2/1",
+          "packet": "P4",
+          "deposit": "G4",
+          "point": [
+            -5.761106545678208,
+            0.47226837323025217,
+            -5.598199439161955
+          ],
+          "fraction": 1.0000000000000002,
+          "gap": 1.1882855810441129e-15,
+          "fragments": [
+            "source"
+          ],
+          "supported": true
+        }
+      ]
+    },
+    "fixed": {
+      "maxDriftMm": 2.51165777669538e-7,
+      "maxNormalDelta": 1.7394931377989755e-8,
+      "proof": {
+        "wallRayCrossings": [
+          1,
+          1,
+          1
+        ],
+        "checkedBodies": 4,
+        "trianglesPerBody": 314209,
+        "checkedFootprintCorners": 16
+      },
+      "contacts": [
+        {
+          "site": "F022050",
+          "packet": "P1",
+          "deposit": "G1",
+          "point": [
+            13.816782118297647,
+            -19.550489779155328,
+            0.13534174712378086
+          ],
+          "fraction": 0.9999999999999938,
+          "gap": 3.3757718842508666e-15,
+          "fragments": [
+            "0:3713"
+          ],
+          "supported": true
+        },
+        {
+          "site": "F070483",
+          "packet": "P2",
+          "deposit": "G2",
+          "point": [
+            -5.782567527021035,
+            0.6871467015370494,
+            -6.0268796530891855
+          ],
+          "fraction": 1.0000000000000016,
+          "gap": 1.790234627208065e-15,
+          "fragments": [
+            "0:1575"
+          ],
+          "supported": true
+        },
+        {
+          "site": "G1/1",
+          "packet": "P3",
+          "deposit": "G3",
+          "point": [
+            13.546343768077636,
+            -19.15399719531319,
+            0.12780983578199182
+          ],
+          "fraction": 0.999999999999996,
+          "gap": 3.940424375681317e-15,
+          "fragments": [
+            "0:3713"
+          ],
+          "supported": true
+        },
+        {
+          "site": "G2/1",
+          "packet": "P4",
+          "deposit": "G4",
+          "point": [
+            -5.761106541420337,
+            0.4722683776815205,
+            -5.598199431905511
+          ],
+          "fraction": 0.9999999999999974,
+          "gap": 9.853229343548264e-16,
+          "fragments": [
+            "0:1575"
+          ],
+          "supported": true
+        }
+      ]
+    },
+    "refined": {
+      "maxDriftMm": 9.95211435957357e-8,
+      "maxNormalDelta": 1.7394931559646364e-8,
+      "proof": {
+        "wallRayCrossings": [
+          1,
+          1,
+          1
+        ],
+        "checkedBodies": 4,
+        "trianglesPerBody": 314209,
+        "checkedFootprintCorners": 16
+      },
+      "contacts": [
+        {
+          "site": "F022050",
+          "packet": "P1",
+          "deposit": "G1",
+          "point": [
+            13.816782152935081,
+            -19.55048982816665,
+            0.13534174746307048
+          ],
+          "fraction": 1.0000000454992177,
+          "gap": 3.8464845960716615e-8,
+          "fragments": [
+            "2:237670",
+            "2:237671",
+            "2:237672",
+            "2:237679"
+          ],
+          "supported": true
+        },
+        {
+          "site": "F070483",
+          "packet": "P2",
+          "deposit": "G2",
+          "point": [
+            -5.782567527021037,
+            0.6871467015370496,
+            -6.026879653089186
+          ],
+          "fraction": 1.0000000257916906,
+          "gap": 2.6615971426835472e-8,
+          "fragments": [
+            "1:12600",
+            "2:100858",
+            "2:100861"
+          ],
+          "supported": true
+        },
+        {
+          "site": "G1/1",
+          "packet": "P3",
+          "deposit": "G3",
+          "point": [
+            13.54634380271507,
+            -19.15399724432451,
+            0.1278098361212822
+          ],
+          "fraction": 0.9999999999999976,
+          "gap": 1.0061396160665481e-15,
+          "fragments": [
+            "2:237672",
+            "2:237679"
+          ],
+          "supported": true
+        },
+        {
+          "site": "G2/1",
+          "packet": "P4",
+          "deposit": "G4",
+          "point": [
+            -5.761106541420338,
+            0.47226837768152063,
+            -5.598199431905511
+          ],
+          "fraction": 0.9999999999999991,
+          "gap": 2.3592239273284576e-16,
+          "fragments": [
+            "1:12600",
+            "2:100861"
+          ],
+          "supported": true
+        }
+      ]
+    }
+  }
+}

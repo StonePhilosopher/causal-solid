@@ -64,6 +64,7 @@ No role assignment implies acceptance of future work. Contributions remain attri
 - [Where a key asks a uniform surface to subdivide before reaction](experiments/spatial-key/README.md)
 - [When adaptive subdivision pays for itself under load](experiments/stress/README.md)
 - [A 200-step MVT specimen in 4,096 Hilbert volumes](experiments/hilbert-volume/README.md)
+- [One broth key on a vug wall and an exposed crystal face](experiments/surface-key/README.md)
 - [Research questions](docs/RESEARCH-QUESTIONS.md)
 - [Research landscape](docs/RESEARCH-LANDSCAPE.md)
 - [Collaboration protocol](AGENTS.md)
