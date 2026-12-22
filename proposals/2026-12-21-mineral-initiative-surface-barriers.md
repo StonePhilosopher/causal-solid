@@ -17,6 +17,19 @@ The existing shared-surface experiment proves only a narrow geometric result: on
 
 This proposal asks how the same surface system could host a chemically meaningful initiative race without pretending that one guessed score is a physical law.
 
+## Observation must not become causation
+
+> **The resolution of our observation should never change the geology.**
+>
+> When finer observation reveals something genuinely new, the resulting change must be attributable to that new evidence.
+
+This separates two operations that an adaptive simulation must never confuse:
+
+- **Representation-only refinement** observes the same physical opportunity with more triangles, Hilbert leaves, voxels, samples, or numerical precision. It may improve an estimate, but it must conserve physical identity, measure, aggregate propensity, and the resolved event within the declared numerical contract.
+- **Evidence-bearing refinement** discovers a physically relevant distinction that the coarser state did not represent: separate exposed patches, a newly resolved defect or kink population, a coating, a blocker, a transport gradient, or another named fact. It may change eligibility or initiative, but the event testimony must identify the new evidence and the term it changed.
+
+Refinement is therefore not permission to change the answer. A changed answer needs a causal receipt.
+
 ## The central correction: reward and barrier are not one linear score
 
 For a candidate mineral `m`, the local broth gives a precipitation affinity:
@@ -72,6 +85,8 @@ a(m,s) = Σ_f ∫_f rate_density(m,s,x) dA
 ```
 
 Splitting or merging those fragments may improve the numerical estimate, but must preserve the opportunity identity, total represented area, and aggregate propensity within the declared tolerance. A hundred genuinely independent kink sites, defects, seeds, or separated exposed patches may collectively outrun one excellent site. Cutting one excellent patch into a hundred polygons does not create a hundred competitors.
+
+The numerical contract must be stronger than visually similar totals. Two physically equal footprints can acquire slightly different floating-point areas after subdivision, and a draw at an allocation boundary can then choose a different winner. The conserved physical measure is authoritative across representation-only refinement. Derived fragment measures must reconcile to it by a declared deterministic rule (for example exact/fixed-point measure, a residual assigned canonically, or another tested conservation scheme), and boundary comparisons must use one canonical ordering and precision policy. A tolerance that merely declares two totals “close” is not enough if those totals still enter the winner calculation differently.
 
 This is the same intensive/extensive distinction already used by Causal Solid's [measure-bearing Hilbert intervals](../docs/IDEA-EVOLUTION.md#10-variable-area-measure-bearing-hilbert-intervals): local rate density may be inherited or re-evaluated, while integrated propensity over unchanged physical measure is conserved under a representation-only refinement.
 
@@ -214,6 +229,8 @@ The chemistry cell is a projection, not the physical attachment. Several physica
 
 Likewise, a representation fragment is not automatically a physical opportunity. Refinement may divide `exposedPatch` and its measure among several fragments while retaining one `physicalOpportunity`. Independent opportunity multiplicity must come from an explicit physical model—such as separated patches, evidenced defects, or a declared site-density law—not from the number of polygons used to observe the surface.
 
+`representation.totalMeasure` is the conserved physical measure, not a fresh sum whose floating-point drift is allowed to alter allocation. If evidence-bearing refinement changes that measure or splits one opportunity into several, the trace must name the evidence and record the before/after opportunity identities.
+
 ### 2. Add a barrier ledger beside each candidate key fit
 
 The existing experiment records `key_fit`, `reason`, and `blocker`. Split that into:
@@ -238,6 +255,8 @@ Do not port the whole simulator. Export a frozen encounter packet from one Vugg 
 - explicit list of unmodeled barrier terms.
 
 Causal Solid then resolves the same packet on independently owned surfaces and returns an event trace. The adapter makes disagreements inspectable instead of silently replacing one model with another. The Vugg aggregate score may be used as a frozen comparison oracle, or its components may be translated once into Causal Solid terms; it must not be used as an input and then supplemented by duplicate surface-energy or competition modifiers.
+
+Aggregate equality is not proof of correct accounting. Two duplicated contributions can cancel—for example, applying `+1` surface energy and `-1` competition twice leaves the same final score. Each contribution therefore needs a stable term ID, source owner, signed value, application site, and application count. The adapter must verify the contribution multiset as well as the total.
 
 ## Required next experiment: the whole MVT-200 vugg
 
@@ -280,8 +299,8 @@ Only after those controls pass should mineral-specific literature values be intr
 10. **Replay:** identical state, configuration, and seed produce byte-identical event testimony.
 11. **Unknowns remain unknown:** removing an unmodeled barrier term cannot silently become evidence that the term is zero.
 12. **Vugg comparison:** the frozen adapter packet records whether Causal Solid matches or departs from the current Vugg initiative/allocation result and why.
-13. **Subdivision must not manufacture competitors:** evaluate the same MVT-200 surfaces before and after representation-only refinement. Preserve physical opportunity IDs and represented measure; aggregate initiative and the seeded winner must remain unchanged within declared numerical tolerance. As a regression fixture, a wall opportunity of initiative 4 split into four fragments must remain 4, not 16, and a galena opportunity of initiative 5 split into three fragments must remain 5, not 15.
-14. **Single-count modifier accounting:** every imported surface-energy and competition contribution has one declared owner in the adapter trace. Replaying a packet from raw Vugg components and comparing it with the frozen Vugg aggregate must expose, rather than silently apply, any duplicated term.
+13. **Subdivision must not manufacture competitors or numerical winners:** evaluate the same MVT-200 surfaces in at least three representation-only refinements. Preserve physical opportunity IDs and authoritative physical measure; aggregate initiative and the seeded winner must remain unchanged. As one regression fixture, a wall opportunity of initiative 4 split into four fragments must remain 4, not 16, and a galena opportunity of initiative 5 split into three fragments must remain 5, not 15. As a second fixture, two physically equal footprints whose derived fragment-area sums differ slightly must still resolve identically at an exact 50% allocation boundary by using the conserved measure and canonical boundary rule. A tolerance-only comparison does not pass if the winner changes.
+14. **Single-count modifier accounting, including canceling errors:** every imported surface-energy and competition contribution has one declared owner and one stable contribution record in the adapter trace. Replaying a packet from raw Vugg components must compare the contribution multiset—not only the frozen aggregate. A regression fixture with `+1` surface energy and `-1` competition must fail if both are applied twice, even though the duplicated errors cancel and reproduce the correct final score.
 
 ## Non-goals
 
