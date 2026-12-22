@@ -1,6 +1,6 @@
 # Mineral initiative through surface barriers
 
-**Status:** proposal and integration brief
+**Status:** implementation-ready proposal and integration brief
 **Date:** 2026-12-21
 **Scope:** Causal Solid experiment design, with an audit of what the Vugg Simulator already models
 **Depends on:** [One key, two surfaces](../experiments/surface-key/README.md), [Hilbert-volume MVT reconstruction](../experiments/hilbert-volume/README.md)
@@ -29,6 +29,18 @@ This separates two operations that an adaptive simulation must never confuse:
 - **Evidence-bearing refinement** discovers a physically relevant distinction that the coarser state did not represent: separate exposed patches, a newly resolved defect or kink population, a coating, a blocker, a transport gradient, or another named fact. It may change eligibility or initiative, but the event testimony must identify the new evidence and the term it changed.
 
 Refinement is therefore not permission to change the answer. A changed answer needs a causal receipt.
+
+The converse also matters:
+
+> **The answer can remain unchanged even when its causal explanation changes.**
+
+An exposed site may remain ineligible while evidence-bearing refinement reveals a different coating, blocker, or transport barrier. The unchanged outcome does not make the new evidence irrelevant. Outcome testimony and causal testimony are therefore separate products:
+
+- **outcome testimony** records whether the encounter was admitted, rejected, or allocated matter;
+- **causal testimony** records every currently evidenced cause that was sufficient to prevent or modify that outcome;
+- **counterfactual testimony** records what minimal physical changes would make the encounter eligible or change its allocation.
+
+Recording only the first obstruction encountered by one traversal is not a complete causal explanation. Removing it may merely expose another independently sufficient obstruction. A changed answer needs a causal receipt; a changed explanation needs one too.
 
 ## The central correction: reward and barrier are not one linear score
 
@@ -144,14 +156,29 @@ interface GrowthEncounter {
     exposedArea: number;
     transportFactor: number | null;
     geometryPermitted: boolean;
-    blocker: SurfaceSiteId | null;
+    blockers: BlockerReceipt[];
+    firstObservedBlocker: SurfaceSiteId | null;
   };
 
   propensity: number | null;
 }
 ```
 
+```typescript
+interface BlockerReceipt {
+  id: string;
+  kind: 'coating' | 'cover' | 'collision' | 'transport' | 'chemistry' | 'other';
+  source: SurfaceSiteId | CellAddress | EvidenceTag;
+  affectedTerm: string;
+  effect: 'denies-admission' | 'reduces-propensity' | 'changes-allocation';
+  evidence: EvidenceTag[];
+  removalAloneSufficient: boolean | null;
+}
+```
+
 Every term must carry an evidence status such as `measured`, `literature-calibrated`, `simulator-proxy`, `fixture-only`, or `unresolved`. Unknown physics should remain visible as unknown; it should not become an unexplained zero or bonus.
+
+`firstObservedBlocker` is evaluation testimony only. It may be useful for replay and short-circuit diagnostics, but it is not allowed to stand in for the complete blocker set. A blocker receipt should identify the physical cause, its evidence, the gate or propensity term it changed, and whether removing it alone would alter the outcome.
 
 ### Resolution loop
 
@@ -166,7 +193,7 @@ For one local chemistry cell and one pulse or reaction interval:
    - seeded stochastic reaction timing / weighted allocation for geological experiments.
 6. Consume the exact stoichiometric reagents of accepted events.
 7. Publish the new solid and its newly exposed faces.
-8. Mark covered sites unavailable, preserve the support chain, and recalculate every affected affinity and propensity.
+8. Mark covered sites unavailable, preserve the support chain, retain the complete evidenced blocker set, and recalculate every affected affinity and propensity.
 9. Continue until the interval ends, no event is eligible, or stock is exhausted.
 
 A Gillespie-style race is a good future candidate: select event `e` with probability `a_e / Σa`, advance time from the total propensity, consume its reagents, and recalculate. It is stochastic but exactly replayable from a declared seed. The first experiment does not need to commit to that scheduler; it does need to keep the event schema capable of representing one.
@@ -238,8 +265,31 @@ The existing experiment records `key_fit`, `reason`, and `blocker`. Split that i
 - **admission:** is this encounter chemically and geometrically possible?
 - **propensity:** if admitted, how strongly does it compete during this interval?
 - **allocation:** which finite packet or reagent quantity did it actually receive?
+- **causal explanation:** which evidenced causes currently prevent or modify the event, independent of traversal order?
+- **counterfactual repair:** what minimal change set would admit the event or change its allocation result?
 
 A passed geometry check must not imply fast chemistry. A failed stock contest must not be mislabeled as a bad surface fit.
+
+### 2a. Preserve unchanged outcomes with changing explanations
+
+A companion MVT-200 control held the broth and a synthetic allocation draw constant while progressively revealing four greenockite coatings at one wall location. With no coating revealed, the wall received the packet. Once any coating was revealed, galena received it in every reported row, but the first reported obstruction changed from surface 8 to 11, then 21, then 32 as additional physical evidence entered the evaluated state.
+
+| Coatings revealed | First obstruction | Packet recipient |
+|---|---:|---|
+| none | none | wall |
+| 8 | 8 | galena |
+| 8, 11 | 11 | galena |
+| 8, 11, 21 | 21 | galena |
+| 8, 11, 21, 32 | 32 | galena |
+
+The companion experiment reported 96 passing evaluations across three geometric representations, both traversal orders, and every coating combination, while the existing nine shared-surface tests also remained green. It used frozen MVT geometry and synthetic allocation, so it validates the testimony architecture rather than geological calibration.
+
+The control exposes two different queries:
+
+1. **Why did this encounter not grow?** Return the evidenced causes active in the evaluated state, not merely the first branch taken by the evaluator.
+2. **What would have needed to change for it to grow?** Return a minimal counterfactual change set under a declared model and frozen surrounding state.
+
+For independent hard blockers, removing one blocker is not sufficient if another remains. The counterfactual query must therefore search for a sufficient repair set rather than report the nearest or first obstruction. If several minimal repair sets exist, preserve all of them or apply a declared canonical ordering; do not imply uniqueness.
 
 ### 3. Build a narrow Vugg adapter
 
@@ -301,6 +351,8 @@ Only after those controls pass should mineral-specific literature values be intr
 12. **Vugg comparison:** the frozen adapter packet records whether Causal Solid matches or departs from the current Vugg initiative/allocation result and why.
 13. **Subdivision must not manufacture competitors or numerical winners:** evaluate the same MVT-200 surfaces in at least three representation-only refinements. Preserve physical opportunity IDs and authoritative physical measure; aggregate initiative and the seeded winner must remain unchanged. As one regression fixture, a wall opportunity of initiative 4 split into four fragments must remain 4, not 16, and a galena opportunity of initiative 5 split into three fragments must remain 5, not 15. As a second fixture, two physically equal footprints whose derived fragment-area sums differ slightly must still resolve identically at an exact 50% allocation boundary by using the conserved measure and canonical boundary rule. A tolerance-only comparison does not pass if the winner changes.
 14. **Single-count modifier accounting, including canceling errors:** every imported surface-energy and competition contribution has one declared owner and one stable contribution record in the adapter trace. Replaying a packet from raw Vugg components must compare the contribution multiset—not only the frozen aggregate. A regression fixture with `+1` surface energy and `-1` competition must fail if both are applied twice, even though the duplicated errors cancel and reproduce the correct final score.
+15. **Unchanged outcome, changing causal explanation:** reproduce the nested-coating MVT-200 control across at least three representation-only refinements, both traversal orders, and every coating combination. The wall must receive the packet when no coating is evidenced; galena must remain the recipient for every nonempty blocking combination in the frozen fixture even as the evidenced cause changes. The complete blocker set and first-observed diagnostic may change only when the revealed physical evidence changes, and traversal order must not change the complete causal account.
+16. **Counterfactual sufficiency:** for every rejected encounter, request the minimal physical change set needed to admit it under frozen broth and allocation state. Removing only one of several independently sufficient blockers must not be reported as enough. Applying a returned repair set must actually change admission or allocation as claimed; removing any member of a minimal set must make that set insufficient.
 
 ## Non-goals
 
@@ -316,7 +368,7 @@ This proposal does **not** claim:
 
 ## Recommendation
 
-Build the **surface-site contract and barrier ledger first**, then run the whole-vugg synthetic controls. Reuse Vugg's existing chemistry, competition, transport, and evidence machinery through a narrow adapter. Do not yet attempt a universal mineral-rate database.
+Begin implementation with the **surface-site contract, barrier ledger, and separate outcome/causal/counterfactual testimony**, then run the whole-vugg synthetic controls. Reuse Vugg's existing chemistry, competition, transport, and evidence machinery through a narrow adapter. Do not yet attempt a universal mineral-rate database.
 
 The architectural principle is already clear:
 
