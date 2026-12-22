@@ -59,7 +59,21 @@ This preserves two truths:
 1. one exceptionally favorable seed can dominate;
 2. hundreds of merely adequate sites can collectively outrun one perfect site.
 
-The minimum barrier is therefore a useful diagnostic—“best doorway”—but the event population decides the race.
+The minimum barrier is therefore a useful diagnostic—“best doorway”—but the population of **physically distinct opportunities** decides the race.
+
+### Subdivision must not manufacture doorways
+
+The index `s` above ranges over physical growth opportunities, not triangles, Hilbert leaves, voxels, or other computational fragments. Refining the representation of one unchanged surface must not multiply its initiative.
+
+If one physical opportunity is represented by fragments `f`, its propensity is an integral over conserved measure:
+
+```text
+a(m,s) = Σ_f ∫_f rate_density(m,s,x) dA
+```
+
+Splitting or merging those fragments may improve the numerical estimate, but must preserve the opportunity identity, total represented area, and aggregate propensity within the declared tolerance. A hundred genuinely independent kink sites, defects, seeds, or separated exposed patches may collectively outrun one excellent site. Cutting one excellent patch into a hundred polygons does not create a hundred competitors.
+
+This is the same intensive/extensive distinction already used by Causal Solid's [measure-bearing Hilbert intervals](../docs/IDEA-EVOLUTION.md#10-variable-area-measure-bearing-hilbert-intervals): local rate density may be inherited or re-evaluated, while integrated propensity over unchanged physical measure is conserved under a representation-only refinement.
 
 ## What can contribute to the effective barrier?
 
@@ -149,7 +163,7 @@ This audit compares the proposal with the current canonical Vugg Simulator imple
 | Capability | Current Vugg status | Reuse in Causal Solid |
 |---|---|---|
 | Mineral supersaturation and hard gates | **Implemented, uneven fidelity.** Mineral engines expose `sigma_crit`, temperature, pH, redox, and composition gates; selected families use activity/Ksp models. | Import as candidate-generation and affinity proxies with provenance. Do not call every `sigma` a thermodynamic `Ω`. |
-| Initiative | **Implemented as a simulator score.** `js/43-initiative.ts` combines sigma, temperature, categorical surface energy, shared-species competition, and cascade-ripple modifiers. | Useful baseline and regression oracle; not yet a physical event rate. |
+| Initiative | **Implemented as a simulator score.** `js/43-initiative.ts` combines sigma, temperature, categorical surface energy, shared-species competition, and cascade-ripple modifiers. | Useful baseline and regression oracle; not yet a physical event rate. Export both the aggregate and its component trace, but never apply the aggregate and the same surface-energy or competition terms again. |
 | Finite shared-reagent competition | **Implemented.** `js/44-graduated-competition.ts` rations per-cell stoichiometric demand using initiative-weighted power-law / winner-takes-most allocation and Liebig limitation. | Reuse the stoichiometric accounting and receipts. Treat the allocation law as a calibrated game proxy, not geology by default. |
 | Local transport and depletion | **Substantially implemented.** The cavity voxel field supports 3D diffusion, local depletion halos, feeders, and cell/ring chemistry. | Reuse as a transport/access input once cell identities map cleanly to surface sites. |
 | Heterogeneous nucleation | **Partially implemented.** A substrate-discount table exists, but only a narrow executable registry changes production behavior. | Import only executable pair evidence; keep literature-only associations inactive. |
@@ -182,11 +196,13 @@ Extend the current surface experiment into a reusable record:
 ```typescript
 interface SurfaceSite {
   id: SurfaceSiteId;
+  physicalOpportunity: SurfaceOpportunityId;
   owner: SolidId | 'wall';
   supportChain: SupportRef[];
   faceFrame: { point: Vec3; normal: Vec3; tangentU: Vec3; tangentV: Vec3 };
   exposedPatch: BoundedPatch;
   exposedArea: number;
+  representation: { fragments: FragmentRef[]; totalMeasure: number; refinement: string };
   chemistryCell: CellAddress;
   occupancy: 'open' | 'covered' | 'blocked' | 'behind-wall';
   blocker: SurfaceSiteId | null;
@@ -195,6 +211,8 @@ interface SurfaceSite {
 ```
 
 The chemistry cell is a projection, not the physical attachment. Several physical surfaces may legitimately read the same local broth without becoming the same surface.
+
+Likewise, a representation fragment is not automatically a physical opportunity. Refinement may divide `exposedPatch` and its measure among several fragments while retaining one `physicalOpportunity`. Independent opportunity multiplicity must come from an explicit physical model—such as separated patches, evidenced defects, or a declared site-density law—not from the number of polygons used to observe the surface.
 
 ### 2. Add a barrier ledger beside each candidate key fit
 
@@ -216,9 +234,10 @@ Do not port the whole simulator. Export a frozen encounter packet from one Vugg 
 - initiative modifier trace;
 - executable substrate relationship, if any;
 - enclosure/film/transport receipts;
+- a modifier-accounting trace that states which Vugg terms are already included in the aggregate initiative score and where, if anywhere, each term maps into the Causal Solid barrier ledger;
 - explicit list of unmodeled barrier terms.
 
-Causal Solid then resolves the same packet on independently owned surfaces and returns an event trace. The adapter makes disagreements inspectable instead of silently replacing one model with another.
+Causal Solid then resolves the same packet on independently owned surfaces and returns an event trace. The adapter makes disagreements inspectable instead of silently replacing one model with another. The Vugg aggregate score may be used as a frozen comparison oracle, or its components may be translated once into Causal Solid terms; it must not be used as an input and then supplemented by duplicate surface-energy or competition modifiers.
 
 ## Required next experiment: the whole MVT-200 vugg
 
@@ -240,7 +259,8 @@ The first whole-vugg integration should use declared synthetic barrier values ch
 
 - equal affinity, different surface barrier;
 - different affinity, equal surface barrier;
-- one excellent site versus many adequate sites;
+- one excellent site versus many genuinely independent adequate sites;
+- one unchanged site before and after representation-only subdivision;
 - same surface and chemistry, different transport access;
 - exact tie requiring a deterministic fixture rule.
 
@@ -250,7 +270,7 @@ Only after those controls pass should mineral-specific literature values be intr
 
 1. **Same key, different owner:** wall and crystal sites are evaluated through one code path.
 2. **Best-doorway control:** lower barrier wins when all other terms are equal.
-3. **Many-doorways control:** enough moderate sites can collectively outrun one best site.
+3. **Many-doorways control:** enough physically distinct moderate sites can collectively outrun one best site.
 4. **Finite-stock closure:** no accepted events consume more of any species than the shared local inventory provides.
 5. **Recalculation:** one accepted event changes the remaining candidates' affinities and propensities before the next event.
 6. **Obstruction:** covered and behind-wall sites cannot bid; the exact blocker is recorded.
@@ -260,6 +280,8 @@ Only after those controls pass should mineral-specific literature values be intr
 10. **Replay:** identical state, configuration, and seed produce byte-identical event testimony.
 11. **Unknowns remain unknown:** removing an unmodeled barrier term cannot silently become evidence that the term is zero.
 12. **Vugg comparison:** the frozen adapter packet records whether Causal Solid matches or departs from the current Vugg initiative/allocation result and why.
+13. **Subdivision must not manufacture competitors:** evaluate the same MVT-200 surfaces before and after representation-only refinement. Preserve physical opportunity IDs and represented measure; aggregate initiative and the seeded winner must remain unchanged within declared numerical tolerance. As a regression fixture, a wall opportunity of initiative 4 split into four fragments must remain 4, not 16, and a galena opportunity of initiative 5 split into three fragments must remain 5, not 15.
+14. **Single-count modifier accounting:** every imported surface-energy and competition contribution has one declared owner in the adapter trace. Replaying a packet from raw Vugg components and comparing it with the frozen Vugg aggregate must expose, rather than silently apply, any duplicated term.
 
 ## Non-goals
 
